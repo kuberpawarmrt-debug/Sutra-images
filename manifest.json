@@ -1,0 +1,594 @@
+{
+"harappa_site": {
+"name": "Harappa",
+"kind": "place",
+"article": "Harappa",
+"file": "img/harappa_site.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:View_of_Granary_and_Great_Hall_on_Mound_F_-_Archaeological_site_of_Harappa.jpg",
+"licence": "CC BY-SA 3.0",
+"artist": "Muhammad Bin Naveed",
+"credit": "Own work"
+},
+"bhimbetka": {
+"name": "Bhimbetka rock shelters",
+"kind": "place",
+"article": "Bhimbetka rock shelters",
+"file": "img/bhimbetka.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Rock_Shelter_8,_Bhimbetka_02.jpg",
+"licence": "CC BY-SA 3.0",
+"artist": "Bernard Gagnon",
+"credit": "Own work"
+},
+"mehrgarh": {
+"name": "Mehrgarh",
+"kind": "place",
+"article": "Mehrgarh",
+"file": "img/mehrgarh.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Mehrgarh_ruins.jpg",
+"licence": "CC BY-SA 3.0",
+"artist": "Ashish_Premier",
+"credit": "Wikimapia"
+},
+"harappa_civ": {
+"name": "Harappan Civilisation",
+"kind": "civilisation",
+"article": "Indus Valley Civilisation",
+"file": "img/harappa_civ.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Indus_Valley_Civilization,_Mature_Phase_(2600-1900_BCE).png",
+"licence": "CC BY-SA 3.0",
+"artist": "Avantiputra7",
+"credit": "Own work"
+},
+"mohenjodaro": {
+"name": "Mohenjo-daro",
+"kind": "place",
+"article": "Mohenjo-daro",
+"file": "img/mohenjodaro.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Mohenjodaro_-_view_of_the_stupa_mound.JPG",
+"licence": "CC BY-SA 3.0",
+"artist": "Saqib Qayyum",
+"credit": "Own work"
+},
+"dholavira": {
+"name": "Dholavira",
+"kind": "place",
+"article": "Dholavira",
+"file": "img/dholavira.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:DHOLAVIRA_SITE_(24).jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Lalit Gajjer",
+"credit": "Own work"
+},
+"lothal": {
+"name": "Lothal",
+"kind": "place",
+"article": "Lothal",
+"file": "img/lothal.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:The_drainage_system_at_Lothal_2.JPG",
+"licence": "CC BY-SA 3.0",
+"artist": "Abhilashdvbk",
+"credit": "Own work"
+},
+"kalibangan": {
+"name": "Kalibangan",
+"kind": "place",
+"article": "Kalibangan",
+"file": "img/kalibangan.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Westernmound.jpg",
+"licence": "Public domain",
+"artist": "Kk himalaya",
+"credit": "Own work"
+},
+"dancing_girl": {
+"name": "Dancing Girl",
+"kind": "symbol",
+"article": "Dancing Girl",
+"skip": "no image"
+},
+"gana_sangha": {
+"name": "Gana-sanghas",
+"kind": "institution",
+"article": "Gaṇasaṅgha",
+"skip": "no image"
+},
+"vaishali": {
+"name": "Vaisali",
+"kind": "place",
+"article": "Vaisali (film)",
+"skip": "no image"
+},
+"punch_marked": {
+"name": "Punch-marked coins",
+"kind": "symbol",
+"article": "Punch-marked coins",
+"file": "img/punch_marked.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Hoard_of_mostly_Mauryan_coins.jpg",
+"licence": "CC BY-SA 3.0",
+"artist": "CNG Coins",
+"credit": "CNG Coins Coin from CNG coins, the photo is here. Used with permission (CNG coin [1])."
+},
+"mahajanapadas": {
+"name": "Sixteen Mahajanapadas",
+"kind": "dynasty",
+"article": "Mahajanapadas",
+"file": "img/mahajanapadas.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Mahajanapadas_(c._500_BCE).png",
+"licence": "CC BY-SA 3.0",
+"artist": "Avantiputra7",
+"credit": "Own work"
+},
+"magadha": {
+"name": "Magadha",
+"kind": "dynasty",
+"article": "Magadha",
+"file": "img/magadha.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Mahajanapadas_(c._500_BCE).png",
+"licence": "CC BY-SA 3.0",
+"artist": "Avantiputra7",
+"credit": "Own work"
+},
+"bimbisara": {
+"name": "Bimbisara",
+"kind": "ruler",
+"article": "Bimbisara",
+"file": "img/bimbisara.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Bimbisara_with_his_royal_cortege_issuing_from_the_city_of_Rajagriha_to_visit_the_Buddha.jpg",
+"licence": "CC BY 3.0",
+"artist": "Biswarup Ganguly",
+"credit": "Detail of"
+},
+"tipitaka": {
+"name": "Tipitaka",
+"kind": "text",
+"article": "Buddhist canons",
+"skip": "no image"
+},
+"lumbini": {
+"name": "Lumbini",
+"kind": "place",
+"article": "Lumbini",
+"file": "img/lumbini.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:BRP_Lumbini_Mayadevi_temple.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Bibek Raj Pandeya",
+"credit": "Own work"
+},
+"kushinagar": {
+"name": "Kushinagar",
+"kind": "place",
+"article": "Kushinagar",
+"file": "img/kushinagar.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Kushinara1.jpg",
+"licence": "CC BY-SA 2.5",
+"artist": "myself",
+"credit": "Own work"
+},
+"bodh_gaya": {
+"name": "Bodh Gaya",
+"kind": "place",
+"article": "Bodh Gaya",
+"file": "img/bodh_gaya.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Mahabodhi_temple_at_Bodhgaya_in_Bihar_21.jpg",
+"licence": "CC BY 4.0",
+"artist": "Amitabha Gupta",
+"credit": "Own work"
+},
+"sarnath": {
+"name": "Sarnath",
+"kind": "place",
+"article": "Sarnath",
+"file": "img/sarnath.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Ancient_Buddhist_monasteries_near_Dhamekh_Stupa_Monument_Site,_Sarnath.jpg",
+"licence": "CC BY 2.0",
+"artist": "Yusuke Kawasaki",
+"credit": "originally posted to Flickr as Dhamekh Stupa Monument Site"
+},
+"bindusara": {
+"name": "Bindusara",
+"kind": "ruler",
+"article": "Bindusara",
+"file": "img/bindusara.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Lomas_Rishi_entrance.jpg",
+"licence": "CC BY 2.0",
+"artist": "Photo Dharma from Penang, Malaysia",
+"credit": "Clean up of this file:"
+},
+"kalinga": {
+"name": "Kalinga war",
+"kind": "battle",
+"article": "Kalinga War",
+"file": "img/kalinga.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Chandragupta_Maurya_Empire.png",
+"licence": "Public domain",
+"artist": "Jagged 85 at English Wikipedia",
+"credit": "Transferred from en.wikipedia to Commons."
+},
+"edicts": {
+"name": "Asoka's edicts",
+"kind": "text",
+"article": "Pillars of Ashoka",
+"file": "img/edicts.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Ashoka_pillar_at_Vaishali,_Bihar,_India.jpg",
+"licence": "CC BY-SA 2.5",
+"artist": "Bpilgrim (talk · contribs)",
+"credit": "Own work"
+},
+"brahmi": {
+"name": "Brahmi script",
+"kind": "text",
+"article": "Brahmi script",
+"file": "img/brahmi.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Brahmi_Varnamala.png",
+"licence": "CC0",
+"artist": "Symphonicallyu",
+"credit": "Own work"
+},
+"karikala": {
+"name": "Karikala Chola",
+"kind": "ruler",
+"article": "Karikala",
+"file": "img/karikala.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Karikalacholan_kallanai_trichy.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Abinayapalanichamy",
+"credit": "Own work"
+},
+"muziris": {
+"name": "Muziris",
+"kind": "place",
+"article": "Muziris",
+"file": "img/muziris.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:TabulaPeutingerianaMuziris.jpg",
+"licence": "Public domain",
+"artist": "Unknown authorUnknown author",
+"credit": "Commons Image Image:TabulaPeutingeriana.jpg"
+},
+"kanishka": {
+"name": "Kaniska",
+"kind": "ruler",
+"article": "Kanishka",
+"file": "img/kanishka.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:KanishkaCoin3.JPG",
+"licence": "Public domain",
+"artist": "No machine-readable author provided. World Imaging assumed (based on copyright claims).",
+"credit": "No machine-readable source provided. Own work assumed (based on copyright claims)."
+},
+"fourth_council": {
+"name": "Fourth Buddhist Council",
+"kind": "event",
+"article": "Buddhist councils",
+"skip": "no image"
+},
+"kushans": {
+"name": "Kusana empire",
+"kind": "dynasty",
+"article": "Kushan Empire",
+"file": "img/kushans.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Map_of_the_Kushan_Empire.png",
+"licence": "CC BY-SA 3.0",
+"artist": "Map created from DEMIS Mapserver, which are public domain. Koba-chan.\n\nReference: Schwartzberg Atlas, v. , p. 145. Map g",
+"credit": "This image has been extracted from another file"
+},
+"samudragupta": {
+"name": "Samudragupta",
+"kind": "ruler",
+"article": "Samudragupta",
+"file": "img/samudragupta.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:SamudraguptaCoin.png",
+"licence": "CC BY-SA 3.0",
+"artist": "PHGCOM",
+"credit": "File:SamudraguptaCoin.jpg"
+},
+"faxian": {
+"name": "Faxian",
+"kind": "person",
+"article": "Faxian",
+"file": "img/faxian.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Faxian_statue_in_Maritime_Experiential_Museum_%26_Aquarium_Singapore.jpg",
+"licence": "CC0",
+"artist": "Ms Sarah Welch",
+"credit": "Own work"
+},
+"chandragupta2": {
+"name": "Chandragupta II",
+"kind": "ruler",
+"article": "Chandragupta II",
+"file": "img/chandragupta2.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:ChandraguptaIIOnHorse.jpg",
+"licence": "CC BY-SA 3.0",
+"artist": "PHGCOM",
+"credit": "self-made, photographed at the British Museum"
+},
+"iron_pillar": {
+"name": "Iron Pillar, Delhi",
+"kind": "place",
+"article": "Iron pillar of Delhi",
+"file": "img/iron_pillar.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Iron_Pillar,_Delhi,_May_2008.jpg",
+"licence": "Public domain",
+"artist": "Photograph taken by Mark A. Wilson (Department of Geology, The College of Wooster).\n\n[1]",
+"credit": "Original photograph"
+},
+"vakatakas": {
+"name": "Vakatakas",
+"kind": "dynasty",
+"article": "Vakataka dynasty",
+"file": "img/vakatakas.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Ajanta_Padmapani.jpg",
+"licence": "Public domain",
+"artist": "Unknown authorUnknown author",
+"credit": "http://www.national-geographic.ru/ngm/200801/article_168/gallery_1394/"
+},
+"chalukyas": {
+"name": "Chalukyas of Badami",
+"kind": "dynasty",
+"article": "Chalukya dynasty",
+"file": "img/chalukyas.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Chalukyas_at_their_height.png",
+"licence": "CC0",
+"artist": "Map created from DEMIS Mapserver, which are public domain. Koba-chan.\nReference: [1]\n\nBorders by Rawn3012",
+"credit": "This image has been extracted from another file"
+},
+"pallavas": {
+"name": "Pallavas",
+"kind": "dynasty",
+"article": "Pallava dynasty",
+"file": "img/pallavas.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Greater_Pallavas.png",
+"licence": "CC BY 4.0",
+"artist": "Map created from DEMIS Mapserver, which are public domain. Koba-chan.\nReference: [1] \n\nBorders by Rawn3012",
+"credit": "This image has been extracted from another file"
+},
+"kanchipuram": {
+"name": "Kanchipuram",
+"kind": "place",
+"article": "Kanchipuram",
+"file": "img/kanchipuram.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Parameswara_Vinnagaram.JPG",
+"licence": "CC BY-SA 3.0",
+"artist": "Sridhar.selvaraj",
+"credit": "Own work"
+},
+"mamallapuram": {
+"name": "Mamallapuram",
+"kind": "place",
+"article": "Mamallapuram",
+"file": "img/mamallapuram.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:A_collage_of_Mamallapuram_town_Tamil_Nadu_India.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Ms Sarah Welch",
+"credit": "Own work"
+},
+"cholas": {
+"name": "Chola empire",
+"kind": "dynasty",
+"article": "Chola Empire",
+"file": "img/cholas.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Chola_Empire_Map_(1).svg",
+"licence": "CC0",
+"artist": "Nikel3012",
+"credit": "Map showing the extent of the Chola empire during Rajendra Chola I (c. 1030 CE)\nper http://cw.routledge.com/textbooks/9780415485432/15.asp \"THE CŌḶAS\" by K. A. "
+},
+"rajaraja": {
+"name": "Rajaraja Chola I",
+"kind": "ruler",
+"article": "Rajaraja I",
+"file": "img/rajaraja.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Raraja_detail.png",
+"licence": "Public domain",
+"artist": "No machine-readable author provided. Venu62~commonswiki assumed (based on copyright claims).",
+"credit": "No machine-readable source provided. Own work assumed (based on copyright claims)."
+},
+"brihadeeswara": {
+"name": "Brhadisvara temple, Thanjavur",
+"kind": "place",
+"article": "Brihadisvara Temple",
+"file": "img/brihadeeswara.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Brihadisvara_Temple_during_Maha_Shivaratri-WUS03611_(edit).jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Original:  Rainer Halama\nDerivative work:  UnpetitproleX",
+"credit": "This file was derived from:  Brihadisvara Temple during Maha Shivaratri-WUS03611.jpg"
+},
+"rajendra": {
+"name": "Rajendra Chola I",
+"kind": "ruler",
+"article": "Rajendra I",
+"file": "img/rajendra.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Rajendra_Chola_(cropped).JPG",
+"licence": "Public domain",
+"artist": "David George",
+"credit": "Own work"
+},
+"brahmagupta": {
+"name": "Brahmagupta",
+"kind": "person",
+"article": "Brahmagupta",
+"skip": "no image"
+},
+"prithviraj": {
+"name": "Prthviraj Chauhan",
+"kind": "ruler",
+"article": "Jaya Chandrika",
+"skip": "no image"
+},
+"hoysalas": {
+"name": "Hoysalas",
+"kind": "dynasty",
+"article": "Hoysala Kingdom",
+"file": "img/hoysalas.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Map_of_Hoysala_Kingdom_at_its_apex.png",
+"licence": "CC0",
+"artist": "Borders by Rawn3012 using Gimp",
+"credit": "This image has been extracted from another file"
+},
+"tarain": {
+"name": "Battles of Tarain",
+"kind": "battle",
+"article": "Second Battle of Tarain",
+"file": "img/tarain.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:The_last_stand_of_Rajputs_against_Muhammadans.jpg",
+"licence": "Public domain",
+"artist": "Allan Stewart",
+"credit": "Internet Archive identifier: hutchinsonsstory00londuoft p.155"
+},
+"bakhtiyar": {
+"name": "Bakhtiyar Khalji",
+"kind": "person",
+"article": "Muhammad Bakhtiyar Khalji",
+"file": "img/bakhtiyar.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:The_end_of_Buddhist_Monks,_A.D._1193_(cropped).jpg",
+"licence": "Public domain",
+"artist": "Margaret Dovaston",
+"credit": "Internet Archive identifier: hutchinsonsstory00londuoft p.168"
+},
+"timur": {
+"name": "Timur's sack of Delhi",
+"kind": "event",
+"article": "Sack of Delhi (1398)",
+"file": "img/timur.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Timur_pursues_the_Indians,_led_by_Sultan_Mahmud-Khan_Tughluq,_back_into_Delhi,_17_December_1398._Zafarnama_of_Ibrahim_Sultan,_Timurid_Shiraz,_1436._Folio_290v.jpg",
+"licence": "Public domain",
+"artist": "1435-26 artist",
+"credit": "[1]"
+},
+"vijayanagara": {
+"name": "Vijayanagara empire",
+"kind": "dynasty",
+"article": "Vijayanagara Empire",
+"file": "img/vijayanagara.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Vijayanagara_Empire_c.1485.png",
+"licence": "CC0",
+"artist": "Avantiputra7",
+"credit": "It is according to Burton Stein's History of India (2nd ed., 2010) p.135, Map 8"
+},
+"hampi": {
+"name": "Hampi",
+"kind": "place",
+"article": "Hampi",
+"file": "img/hampi.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Wide_angle_of_Galigopuram_of_Virupaksha_Temple,_Hampi_(04)_(cropped).jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "iMahesh",
+"credit": "Own work"
+},
+"krishnadevaraya": {
+"name": "Krsnadevaraya",
+"kind": "ruler",
+"article": "Vallabha",
+"file": "img/krishnadevaraya.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Shri_mahaprabhuji.jpg",
+"licence": "CC BY-SA 3.0",
+"artist": "User:Madhurtanwani",
+"credit": "own work by the original uploader"
+},
+"kakatiyas": {
+"name": "Kakatiyas",
+"kind": "dynasty",
+"article": "Kakatiya dynasty",
+"file": "img/kakatiyas.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Map_of_the_Kakatiyas.png",
+"licence": "CC BY-SA 3.0",
+"artist": "Map created from DEMIS Mapserver, which are public domain. Koba-chan.\n\nReference: [1]",
+"credit": "This image has been extracted from another file"
+},
+"chaitanya": {
+"name": "Chaitanya Mahaprabhu",
+"kind": "person",
+"article": "Chaitanya Mahaprabhu",
+"file": "img/chaitanya.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Chaitanya_dances_with_followers.jpg",
+"licence": "Public domain",
+"artist": "Unknown authorUnknown author",
+"credit": "Kronos Collections, temporarily held in the Metropolitan Museum of Art in New York City."
+},
+"vasco": {
+"name": "Vasco da Gama",
+"kind": "person",
+"article": "Vasco da Gama",
+"file": "img/vasco.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Ignoto_portoghese,_ritratto_di_un_cavaliere_dell%27ordine_di_cristo,_1525-50_ca._02.jpg",
+"licence": "CC BY 3.0",
+"artist": "Sailko",
+"credit": "Own work"
+},
+"goa_portuguese": {
+"name": "Portuguese Goa",
+"kind": "event",
+"article": "Portuguese India",
+"file": "img/goa_portuguese.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Portugal_(official).svg",
+"licence": "Public domain",
+"artist": "Original: Columbano Bordalo Pinheiro Vector:  Vítor Luís Rodrigues, António Martins-Tuválkin",
+"credit": "Símbolos Nacionais"
+},
+"mirabai": {
+"name": "Mirabai",
+"kind": "person",
+"article": "Mirabai",
+"file": "img/mirabai.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Kangra_painting_of_Mirabai,_the_female_Bhakti_saint.jpg",
+"licence": "Public domain",
+"artist": "Unknown authorUnknown author",
+"credit": "[5]"
+},
+"rana_kumbha": {
+"name": "Rana Kumbha",
+"kind": "ruler",
+"article": "Rana Kumbha",
+"file": "img/rana_kumbha.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Kumbha_of_Mewar.jpg",
+"licence": "Public domain",
+"artist": "Asiatic society of UK",
+"credit": "Asiatic society of UK"
+},
+"abul_fazl": {
+"name": "Abul Fazl",
+"kind": "person",
+"article": "Abul Fazl",
+"file": "img/abul_fazl.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Abul_Fazl_cropped.png",
+"licence": "Public domain",
+"artist": "Govardhan",
+"credit": "Transferred from ru.wikipedia to Commons by The Deceiver using CommonsHelper."
+},
+"haldighati": {
+"name": "Battle of Haldighati",
+"kind": "battle",
+"article": "Battle of Haldighati",
+"file": "img/haldighati.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Chokha,_Battle_of_Haldighati,_painted_1822.jpg",
+"licence": "Public domain",
+"artist": "Chokha",
+"credit": "page 93 of: Milo Cleveland Beach, Rawat Nahar Singh II (2005). Rajasthani Painters. Bagta and Chokha: Master Artists at Devgarh. Artibus Asiae. Supplementum. 46"
+},
+"pratap": {
+"name": "Maharana Pratap",
+"kind": "ruler",
+"article": "Maharana Pratap",
+"file": "img/pratap.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Maharana_Pratap_By_Surendra_Singh_Shaktawat.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Surendra Singh Shaktawat (Semliyaheera)",
+"credit": "Own work"
+},
+"tansen": {
+"name": "Tansen",
+"kind": "person",
+"article": "Tansen",
+"file": "img/tansen.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Tansen_of_Gwalior._(11.8x6.7cm)_Mughal._1585-90._National_Museum,_New_Delhi..jpg",
+"licence": "Public domain",
+"artist": "AnonymousUnknown author",
+"credit": "Self-scanned"
+},
+"fatehpur": {
+"name": "Fatehpur Sikri",
+"kind": "place",
+"article": "Fatehpur Sikri",
+"file": "img/fatehpur.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Fatehput_Sikiri_Buland_Darwaza_gate_2010.jpg",
+"licence": "CC BY-SA 3.0",
+"artist": "Marcin Białek",
+"credit": "Own work"
+}
+}
