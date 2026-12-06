@@ -2,23 +2,28 @@
 # For each line of list.tsv (id, kind, name) it finds the best-matching English
 # Wikipedia article, takes that article's lead image, and keeps it only if the file
 # lives on Commons (so no "fair use" pictures). People get 500px, header pictures 1280px. Saves img/<id>.jpg|png and manifest.json.
-import json, os, re, sys, time, urllib.parse, urllib.request, html
+import json, os, re, sys, time, urllib.error, urllib.parse, urllib.request, html
 
-UA = "SutraImageFetcher/1.0 (Indian Chronicle history site; via GitHub Actions)"
+UA = "SutraImageFetcher/1.1 (https://github.com/kuberpawarmrt-debug/Sutra-images; Indian Chronicle history site)"
 os.makedirs("img", exist_ok=True)
 man = json.load(open("manifest.json")) if os.path.exists("manifest.json") else {}
 
 
-def get(url, tries=4):
+def get(url, tries=8):
     for i in range(tries):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA})
             with urllib.request.urlopen(req, timeout=40) as r:
+                time.sleep(1)  # Wikimedia rate-limits bursts (HTTP 429); stay well under it
                 return r.read()
-        except Exception as e:
+        except urllib.error.HTTPError as e:
+            if i == tries - 1 or e.code not in (429, 500, 502, 503, 504):
+                raise
+            time.sleep(int(e.headers.get("Retry-After") or 0) or 15 * (i + 1))
+        except Exception:
             if i == tries - 1:
                 raise
-            time.sleep(3 * (i + 1))
+            time.sleep(5 * (i + 1))
 
 
 def api(host, **p):
@@ -80,7 +85,7 @@ def one(row):
 
 
 todo = [r for r in lines if r[0] not in man][:200]  # one batch of 200 entries per run
-with cf.ThreadPoolExecutor(4) as ex:
+with cf.ThreadPoolExecutor(1) as ex:
     for n, fut in enumerate(cf.as_completed([ex.submit(one, r) for r in todo]), 1):
         try:
             id_, rec = fut.result()
