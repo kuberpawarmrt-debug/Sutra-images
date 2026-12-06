@@ -1,11 +1,10 @@
 # Fetches one freely licensed Wikimedia Commons picture per Sūtra entry.
 # For each line of list.tsv (id, kind, name) it finds the best-matching English
 # Wikipedia article, takes that article's lead image, and keeps it only if the file
-# lives on Commons (so no "fair use" pictures). Saves img/<id>.jpg|png and manifest.json.
+# lives on Commons (so no "fair use" pictures). People get 500px, header pictures 1280px. Saves img/<id>.jpg|png and manifest.json.
 import json, os, re, sys, time, urllib.parse, urllib.request, html
 
 UA = "SutraImageFetcher/1.0 (Indian Chronicle history site; via GitHub Actions)"
-WIDTH = 480
 os.makedirs("img", exist_ok=True)
 man = json.load(open("manifest.json")) if os.path.exists("manifest.json") else {}
 
@@ -41,9 +40,12 @@ def lead_image(name):
     return p.get("title"), p.get("pageimage")
 
 
-def commons_info(fname):
+PEOPLE = {"person", "ruler", "athlete"}
+
+
+def commons_info(fname, width):
     r = api("commons.wikimedia.org", action="query", titles="File:" + fname, prop="imageinfo",
-            iiprop="url|extmetadata|mime", iiurlwidth=WIDTH)
+            iiprop="url|extmetadata|mime", iiurlwidth=width)
     p = r["query"]["pages"][0]
     if p.get("missing") or "imageinfo" not in p:
         return None  # not on Commons: a local, usually non-free, file
@@ -58,7 +60,7 @@ for n, (id_, kind, name) in enumerate(lines, 1):
     try:
         title, img = lead_image(name)
         rec = {"name": name, "kind": kind, "article": title}
-        info = commons_info(img) if img else None
+        info = commons_info(img, 500 if kind in PEOPLE else 1280) if img else None
         if not info:
             rec["skip"] = "no free lead image" if img else "no image"
         else:
