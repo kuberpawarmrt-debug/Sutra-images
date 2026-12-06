@@ -1,0 +1,87 @@
+# Fetches one freely licensed Wikimedia Commons picture per Sūtra entry.
+# For each line of list.tsv (id, kind, name) it finds the best-matching English
+# Wikipedia article, takes that article's lead image, and keeps it only if the file
+# lives on Commons (so no "fair use" pictures). Saves img/<id>.jpg|png and manifest.json.
+import json, os, re, sys, time, urllib.parse, urllib.request, html
+
+UA = "SutraImageFetcher/1.0 (Indian Chronicle history site; via GitHub Actions)"
+WIDTH = 480
+os.makedirs("img", exist_ok=True)
+man = json.load(open("manifest.json")) if os.path.exists("manifest.json") else {}
+
+
+def get(url, tries=4):
+    for i in range(tries):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=40) as r:
+                return r.read()
+        except Exception as e:
+            if i == tries - 1:
+                raise
+            time.sleep(3 * (i + 1))
+
+
+def api(host, **p):
+    p.update(format="json", formatversion="2")
+    return json.loads(get(f"https://{host}/w/api.php?" + urllib.parse.urlencode(p)))
+
+
+def clean(s):
+    return html.unescape(re.sub(r"<[^>]+>", "", s or "")).strip()
+
+
+def lead_image(name):
+    r = api("en.wikipedia.org", action="query", generator="search", gsrsearch=name,
+            gsrlimit=1, prop="pageimages", piprop="name")
+    pages = r.get("query", {}).get("pages", [])
+    if not pages:
+        return None, None
+    p = pages[0]
+    return p.get("title"), p.get("pageimage")
+
+
+def commons_info(fname):
+    r = api("commons.wikimedia.org", action="query", titles="File:" + fname, prop="imageinfo",
+            iiprop="url|extmetadata|mime", iiurlwidth=WIDTH)
+    p = r["query"]["pages"][0]
+    if p.get("missing") or "imageinfo" not in p:
+        return None  # not on Commons: a local, usually non-free, file
+    return p["imageinfo"][0]
+
+
+lines = [l.rstrip("\n").split("\t") for l in open("list.tsv", encoding="utf8") if l.strip()]
+done = 0
+for n, (id_, kind, name) in enumerate(lines, 1):
+    if id_ in man:
+        continue
+    try:
+        title, img = lead_image(name)
+        rec = {"name": name, "kind": kind, "article": title}
+        info = commons_info(img) if img else None
+        if not info:
+            rec["skip"] = "no free lead image" if img else "no image"
+        else:
+            md = info.get("extmetadata", {})
+            lic = clean(md.get("LicenseShortName", {}).get("value"))
+            if re.search(r"fair use|non-free", lic, re.I):
+                rec["skip"] = "non-free: " + lic
+            else:
+                thumb = info.get("thumburl") or info["url"]
+                ext = ".png" if thumb.lower().endswith((".png", ".svg.png")) else ".jpg"
+                path = f"img/{id_}{ext}"
+                open(path, "wb").write(get(thumb))
+                rec.update(file=path, commons=info.get("descriptionurl"), licence=lic,
+                           artist=clean(md.get("Artist", {}).get("value"))[:160],
+                           credit=clean(md.get("Credit", {}).get("value"))[:160])
+                done += 1
+        man[id_] = rec
+    except Exception as e:
+        print("error", id_, name, e, file=sys.stderr)
+    if n % 50 == 0:
+        json.dump(man, open("manifest.json", "w"), ensure_ascii=False, indent=0)
+        print(n, "checked,", done, "new pictures", flush=True)
+    time.sleep(0.3)
+
+json.dump(man, open("manifest.json", "w"), ensure_ascii=False, indent=0)
+print("finished:", sum(1 for r in man.values() if "file" in r), "pictures of", len(lines))

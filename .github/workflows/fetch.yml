@@ -1,0 +1,19 @@
+name: fetch
+on:
+  workflow_dispatch:
+  push:
+    paths: [list.tsv, fetch.py]
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 fetch.py
+      - run: |
+          git config user.name "sutra-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add img manifest.json
+          git commit -m "Commons pictures" && git push || echo "nothing new"
