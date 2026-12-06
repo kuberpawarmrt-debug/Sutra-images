@@ -6582,5 +6582,739 @@
 "licence": "CC BY-SA 3.0",
 "artist": "Gppande",
 "credit": "Own work"
+},
+"bjd": {
+"name": "Biju Janata Dal",
+"kind": "institution",
+"article": "Biju Janata Dal",
+"file": "img/bjd.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Biju_Janata_Dal_logo.svg",
+"licence": "CC BY-SA 4.0",
+"artist": "VNC200",
+"credit": "Own work"
+},
+"tmc": {
+"name": "All India Trinamool Congress",
+"kind": "institution",
+"article": "Trinamool Congress",
+"file": "img/tmc.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:All_India_Trinamool_Congress_logo_(3).svg",
+"licence": "Public domain",
+"artist": "VNC200",
+"credit": "Own work"
+},
+"nda": {
+"name": "National Democratic Alliance",
+"kind": "institution",
+"article": "National Democratic Alliance",
+"file": "img/nda.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Logo_of_the_Bharatiya_Janata_Party.svg",
+"licence": "Public domain",
+"artist": "SantoUY",
+"credit": "Original image was found on Bharatiya Janata Party (icon).svg."
+},
+"ncp": {
+"name": "Nationalist Congress Party",
+"kind": "institution",
+"article": "Nationalist Congress Party",
+"file": "img/ncp.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Ncp-logo.png",
+"licence": "CC0",
+"artist": "Sg9655",
+"credit": "Own work"
+},
+"pdp": {
+"name": "Jammu and Kashmir Peoples Democratic Party",
+"kind": "institution",
+"article": "Jammu and Kashmir People's Democratic Party",
+"file": "img/pdp.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Indian_Election_Symbol_Ink_Pot_and_Pen.png",
+"licence": "CC BY-SA 4.0",
+"artist": "Abilngeorge",
+"credit": "Own work"
+},
+"trs_brs": {
+"name": "Bharat Rashtra Samithi",
+"kind": "institution",
+"article": "Bharat Rashtra Samithi",
+"file": "img/trs_brs.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Indian_Election_Symbol_Car.png",
+"licence": "CC0",
+"artist": "Cheif Electoral Office",
+"credit": "https://ceojk.nic.in/PDF/ELECTION_SYMBOL_2014.pdf"
+},
+"jdu": {
+"name": "Janata Dal",
+"kind": "institution",
+"article": "Janata Dal",
+"file": "img/jdu.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Janata_Dal_symbol.svg",
+"licence": "CC BY-SA 3.0",
+"artist": "Furfur",
+"credit": "Own work"
+},
+"upa": {
+"name": "United Progressive Alliance",
+"kind": "institution",
+"article": "United Progressive Alliance",
+"file": "img/upa.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:United_Progressive_Alliance.png",
+"licence": "CC BY-SA 4.0",
+"artist": "TerminatorMan2712",
+"credit": "Own work"
+},
+"ysrcp": {
+"name": "YSR Congress Party",
+"kind": "institution",
+"article": "YSR Congress Party",
+"file": "img/ysrcp.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:YSRCPLOGO.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Veekthedragon",
+"credit": "Own work based on File:Indian Election Symbol Ceiling Fan.svg"
+},
+"aap": {
+"name": "Aam Aadmi Party",
+"kind": "institution",
+"article": "Aam Aadmi Party",
+"file": "img/aap.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Aam_Aadmi_Party_logo_(English).svg",
+"licence": "Public domain",
+"artist": "Aam Aadmi Party",
+"credit": "Aam Aadmi Party"
+},
+"aimim": {
+"name": "AIMIM",
+"kind": "institution",
+"article": "All India Majlis-e-Ittehadul Muslimeen",
+"file": "img/aimim.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:All_India_Majlis-e-Ittehadul_Muslimeen_logo.svg",
+"licence": "CC BY-SA 4.0",
+"artist": "VNC200",
+"credit": "Own work"
+},
+"jknc": {
+"name": "Jammu and Kashmir National Conference",
+"kind": "institution",
+"article": "Jammu & Kashmir National Conference",
+"file": "img/jknc.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Jammu_and_Kashmir_(1936-1953).svg",
+"licence": "Public domain",
+"artist": "Germenfer",
+"credit": "Own work"
+},
+"india_bloc": {
+"name": "INDIA bloc",
+"kind": "institution",
+"article": "Indian National Developmental Inclusive Alliance",
+"file": "img/india_bloc.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:INDIA_Bloc.svg",
+"licence": "Public domain",
+"artist": "User:ZDRX (vectorized by Deltaspace42)",
+"credit": "File:INDIA Bloc.png"
+},
+"sheikh_abdullah": {
+"name": "Sheikh Abdullah",
+"kind": "person",
+"article": "Sheikh Abdullah",
+"file": "img/sheikh_abdullah.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Sheikh_Abdullah_1988_stamp_of_India.jpg",
+"licence": "GODL-India",
+"artist": "India Post, Government of India",
+"credit": "[1] [2]"
+},
+"syama_prasad": {
+"name": "Syama Prasad Mookerjee",
+"kind": "person",
+"article": "Shyama Prasad Mukherjee",
+"file": "img/syama_prasad.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Dr._Syama_Prasad_Mookerjee.jpg",
+"licence": "CC BY-SA 2.5",
+"artist": "NFAI Digital Archives",
+"credit": "NFAI Digital Archives"
+},
+"kamaraj": {
+"name": "K. Kamaraj",
+"kind": "person",
+"article": "K. Kamaraj",
+"file": "img/kamaraj.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Kamarajar.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Unknown authorUnknown author",
+"credit": "https://www.thehindu.com/opinion/open-page/the-kamaraj-legacy/article6646815.ece"
+},
+"lohia": {
+"name": "Ram Manohar Lohia",
+"kind": "person",
+"article": "Ram Manohar Lohia",
+"file": "img/lohia.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Ram_Manohar_Lohia_1977_stamp_of_India.jpg",
+"licence": "GODL-India",
+"artist": "India Post, Government of India",
+"credit": "[1] [2]"
+},
+"nanda": {
+"name": "Gulzarilal Nanda",
+"kind": "person",
+"article": "Gulzarilal Nanda",
+"file": "img/nanda.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Gulzarilal_Nanda_1.jpg",
+"licence": "CC BY-SA 3.0",
+"artist": "Unknown authorUnknown author",
+"credit": "https://pa.m.wikipedia.org/wiki/%E0%A8%A4%E0%A8%B8%E0%A8%B5%E0%A9%80%E0%A8%B0:Gulzarilal_Nanda.jpg#mw-jump-to-license"
+},
+"deendayal": {
+"name": "Deendayal Upadhyaya",
+"kind": "person",
+"article": "Deendayal Upadhyaya",
+"file": "img/deendayal.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Deendayal_Upadhyaya_2018_stamp_of_India_(cropped).jpg",
+"licence": "GODL-India",
+"artist": "India Post, Government of India",
+"credit": "http://postagestamps.gov.in/Stampofyear.aspx?uid=2018"
+},
+"samyukta_maharashtra": {
+"name": "Samyukta Maharashtra and Mahagujarat",
+"kind": "movement",
+"article": "Samyukta Maharashtra Samiti",
+"skip": "no image"
+},
+"punjab_1966": {
+"name": "Punjab reorganised",
+"kind": "event",
+"article": "Punjab Reorganisation Act, 1966",
+"file": "img/punjab_1966.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Punjab_1956-66.svg",
+"licence": "CC BY-SA 4.0",
+"artist": "MPGuy2824",
+"credit": "Own work, adapted from File:Punjab 1951-66.svg"
+},
+"elections1967": {
+"name": "1967 elections",
+"kind": "event",
+"article": "1967 Indian general election",
+"file": "img/elections1967.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Indira_Gandhi_1966(cropped).jpg",
+"licence": "Public domain",
+"artist": "Unknown, dedicated to Bettmann Archive",
+"credit": "https://www.gettyimages.ca/detail/news-photo/indian-prime-minister-indira-gandhi-at-the-carlyle-hotel-news-photo/515516530"
+},
+"annadurai": {
+"name": "C. N. Annadurai",
+"kind": "person",
+"article": "C. N. Annadurai",
+"file": "img/annadurai.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:CN_Annadurai.jpg",
+"licence": "GODL-India",
+"artist": "India Post, Government of India",
+"credit": "[1] [2]"
+},
+"congress_split": {
+"name": "Congress split of 1969",
+"kind": "event",
+"article": "Indian National Congress (Requisitionists)",
+"file": "img/congress_split.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Cow_and_Calf_INC.svg",
+"licence": "Public domain",
+"artist": "self made copy",
+"credit": "http://guruprasad.net/posts/the-story-behind-congress-hand-symbol/"
+},
+"karunanidhi": {
+"name": "M. Karunanidhi",
+"kind": "person",
+"article": "M. Karunanidhi",
+"file": "img/karunanidhi.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:M._Karunanidhi_.jpg",
+"licence": "GODL-India",
+"artist": "Government of Tamil Nadu",
+"credit": "http://www.tn.gov.in/tnassembly/ministers.htm"
+},
+"bal_thackeray": {
+"name": "Bal Thackeray",
+"kind": "person",
+"article": "Bal Thackeray",
+"file": "img/bal_thackeray.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Bal_Thackeray_(3x4_cropped).jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Shivraj1980",
+"credit": "Own work"
+},
+"mgr": {
+"name": "M. G. Ramachandran",
+"kind": "person",
+"article": "M. G. Ramachandran",
+"file": "img/mgr.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:MGR_portrait,_from_2017_Stamp.jpg",
+"licence": "GODL-India",
+"artist": "India Post, Government of India",
+"credit": "Derived from File:MG Ramachandran 2017 stamp of India.jpg"
+},
+"jyoti_basu": {
+"name": "Jyoti Basu",
+"kind": "person",
+"article": "Jyoti Basu",
+"file": "img/jyoti_basu.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Jyoti_Basu_-_Calcutta_1996-12-21_089_Cropped.png",
+"licence": "CC BY 3.0",
+"artist": "Biswarup Ganguly",
+"credit": "Own work"
+},
+"advani": {
+"name": "L. K. Advani",
+"kind": "person",
+"article": "L. K. Advani",
+"file": "img/advani.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Lalkrishna_Advani.jpg",
+"licence": "GODL-India",
+"artist": "Prime Minister's Office",
+"credit": "This file or its source was published by Press Information Bureau on behalf of Ministry of Finance, Government of India under the ID 190713 and CNR 168256. (dir"
+},
+"kanshi_ram": {
+"name": "Kanshi Ram",
+"kind": "person",
+"article": "Kanshi Ram",
+"file": "img/kanshi_ram.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Kanshiram.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Deoriaamit",
+"credit": "Own work"
+},
+"ntr": {
+"name": "N. T. Rama Rao",
+"kind": "person",
+"article": "N. T. Rama Rao",
+"file": "img/ntr.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:N._T._Rama_Rao,_1952.jpg",
+"licence": "Public domain",
+"artist": "Unknown authorUnknown author",
+"credit": "Andhra Patrika, December 1952 (Telugu Monthly, Andhra, India)"
+},
+"lalu": {
+"name": "Lalu Prasad Yadav",
+"kind": "person",
+"article": "Lalu Prasad Yadav",
+"file": "img/lalu.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:The_Union_Minister_for_Railways,_Shri_Lalu_Prasad_addressing_the_Media_to_announce_a_policy_matter_in_New_Delhi_on_September_12,_2004.jpg",
+"licence": "GODL-India",
+"artist": "Government of India",
+"credit": "This file or its source was published by Press Information Bureau  under the ID 1718 and CNR 5564. (direct link)\nThis tag does not indicate the copyright status"
+},
+"chandra_shekhar": {
+"name": "Chandra Shekhar",
+"kind": "person",
+"article": "Chandra Shekhar",
+"file": "img/chandra_shekhar.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:PM_Chandra_Shekhar_at_ThakurJi_Pathak_home(cropped).jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "CoastShine",
+"credit": "File:PM_Chandra_Shekhar_at_ThakurJi_Pathak_home.jpg"
+},
+"mayawati": {
+"name": "Mayawati",
+"kind": "person",
+"article": "Mayawati",
+"file": "img/mayawati.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Mayawati_in_2016.jpg",
+"licence": "CC BY-SA 2.0",
+"artist": "BSP Supremo Mayawati",
+"credit": "[1]"
+},
+"jayalalithaa": {
+"name": "J. Jayalalithaa",
+"kind": "person",
+"article": "J. Jayalalithaa",
+"file": "img/jayalalithaa.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:J_Jayalalithaa.jpg",
+"licence": "GODL-India",
+"artist": "Prime Minister's Office",
+"credit": "This file or its source was published by Press Information Bureau on behalf of Prime Minister's Office, Government of India under the ID 68312 and CNR 70983. (d"
+},
+"mulayam": {
+"name": "Mulayam Singh Yadav",
+"kind": "person",
+"article": "Mulayam Singh Yadav",
+"file": "img/mulayam.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Uttar_Pradesh_Chief_Minister_Shri.Mulayam_Singh_Yadav,_addressing_at_the_National_Development_Council_52nd_Meeting,_at_Vigyan_Bhawan,_New_Delhi_on_December_9,_2006.jpg",
+"licence": "GODL-India",
+"artist": "Planning Commission",
+"credit": "This file or its source was published by Press Information Bureau on behalf of Planning Commission, Government of India under the ID 11510 and CNR 14893. (direc"
+},
+"deve_gowda": {
+"name": "H. D. Deve Gowda",
+"kind": "person",
+"article": "H. D. Deve Gowda",
+"file": "img/deve_gowda.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:H._D._Deve_Gowda.jpg",
+"licence": "GFDL 1.2",
+"artist": "Prathyush Thomas",
+"credit": "Own work"
+},
+"gujral": {
+"name": "I. K. Gujral",
+"kind": "person",
+"article": "Inder Kumar Gujral",
+"file": "img/gujral.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Inder_Kumar_Gujral_(cropped).jpg",
+"licence": "GODL-India",
+"artist": "Prime Minister's Office",
+"credit": "Official portrait of Shri I K Gujral as Prime Minister of India"
+},
+"sharad_pawar": {
+"name": "Sharad Pawar",
+"kind": "person",
+"article": "Sharad Pawar",
+"file": "img/sharad_pawar.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:The_Union_Minister_for_Agriculture_and_Food_Processing_Industries,_Shri_Sharad_Pawar_addressing_at_the_launch_of_the_Sahana_Group%E2%80%99s_New_Marathi_Channel_%E2%80%9CJai_Maharashtra%E2%80%9D,_in_Mumbai_on_April_27,_2013_(cropped).jpg",
+"licence": "GODL-India",
+"artist": "Ministry of Agriculture and Farmers' Welfare",
+"credit": "This file or its source was published by Press Information Bureau on behalf of Ministry of Agriculture & Farmers Welfare, Government of India under the ID 46933"
+},
+"mamata": {
+"name": "Mamata Banerjee",
+"kind": "person",
+"article": "Mamata Banerjee",
+"file": "img/mamata.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Mamata_Banerjee.jpg",
+"licence": "CC BY 1.0",
+"artist": "Chief Minister's Office, Government of West Bengal",
+"credit": "Direct link , Archived on: 19 June, 2022"
+},
+"supreme_court": {
+"name": "Supreme Court of India",
+"kind": "institution",
+"article": "Supreme Court of India",
+"file": "img/supreme_court.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Emblem_of_the_Supreme_Court_of_India.svg",
+"licence": "EdictGov-India",
+"artist": "Supreme Court of India Website",
+"credit": "http://www.supremecourtofindia.nic.in/courtnews/2009_issue_1.pdfSupreme Court of India, administrative document(The sources use this emblem File:Emblem of the S"
+},
+"upsc": {
+"name": "Union Public Service Commission",
+"kind": "institution",
+"article": "Union Public Service Commission",
+"file": "img/upsc.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Dholpur_House.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Ramesh lalwani",
+"credit": "Own work"
+},
+"finance_commission": {
+"name": "Finance Commission",
+"kind": "institution",
+"article": "Finance Commission",
+"skip": "no image"
+},
+"parliament": {
+"name": "Parliament of India",
+"kind": "institution",
+"article": "Parliament of India",
+"file": "img/parliament.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:RSJune22,2026Partywise.svg",
+"licence": "Public domain",
+"artist": "Komalium",
+"credit": "Own work"
+},
+"cag": {
+"name": "Comptroller and Auditor General",
+"kind": "institution",
+"article": "Comptroller and Auditor General of India",
+"file": "img/cag.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Comptroller_and_Auditor_General_of_India.png",
+"licence": "GODL-India",
+"artist": "Comptroller and Auditor General of India, Government of India",
+"credit": "https://cag.gov.in/en"
+},
+"niti_aayog": {
+"name": "NITI Aayog",
+"kind": "institution",
+"article": "NITI Aayog",
+"skip": "no image"
+},
+"nathuram_godse": {
+"name": "Nathuram Godse",
+"kind": "person",
+"article": "Nathuram Godse",
+"file": "img/nathuram_godse.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Nathuram_godse.jpg",
+"licence": "Public domain",
+"artist": "Indian Government work",
+"credit": "http://photodivision.gov.in/waterMarkdetails.asp?id=3686.jpg"
+},
+"tito": {
+"name": "Josip Broz Tito",
+"kind": "person",
+"article": "Josip Broz Tito",
+"file": "img/tito.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Josip_Broz_Tito_uniform_portrait.jpg",
+"licence": "Public domain",
+"artist": "Unknown authorUnknown author",
+"credit": "This image is available from the Digital Library of Slovenia under the reference number MJVNDGTF \nThis tag does not indicate the copyright status of the attache"
+},
+"nasser": {
+"name": "Gamal Abdel Nasser",
+"kind": "person",
+"article": "Gamal Abdel Nasser",
+"file": "img/nasser.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Stevan_Kragujevic,_Gamal_Abdel_Naser_u_Beogradu,_1962_(cropped).jpg",
+"licence": "CC BY-SA 3.0",
+"artist": "Stevan Kragujević",
+"credit": "Transferred from sr.wikipedia to Commons."
+},
+"nkrumah": {
+"name": "Kwame Nkrumah",
+"kind": "person",
+"article": "Kwame Nkrumah",
+"file": "img/nkrumah.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Kwame_Nkrumah_Portrait,_The_National_Archives_UK.jpg",
+"licence": "OGL v1.0",
+"artist": "The National Archives UK - Flickr account",
+"credit": "This file is from the collections of The National Archives (United Kingdom), catalogued under document record CO1069/50.  For high quality reproductions of any "
+},
+"ajmal_kasab": {
+"name": "Ajmal Kasab",
+"kind": "person",
+"article": "Ajmal Kasab",
+"skip": "no image"
+},
+"dawood_ibrahim": {
+"name": "Dawood Ibrahim",
+"kind": "person",
+"article": "Dawood Ibrahim",
+"file": "img/dawood_ibrahim.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Dawood_ibrahim.png",
+"licence": "Public domain",
+"artist": "United States Department of Treasury",
+"credit": "https://ofac.treasury.gov/media/15166/download?inline"
+},
+"keeravani": {
+"name": "M. M. Keeravani",
+"kind": "person",
+"article": "M. M. Keeravani",
+"file": "img/keeravani.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:M._M._Keeravani_at_Inji_Iduppazhagi_Audio_Launch_(cropped).jpg",
+"licence": "CC BY-SA 3.0",
+"artist": "Silverscreen Media Inc. (https://silverscreen.in)",
+"credit": "https://silverscreen.in/tamil/media/inji-iduppazhagi-audio-launch-report-hq-photos/#gallery/dae782596ac84ea8207a44bfa9e5d5e7/127948"
+},
+"chandrabose": {
+"name": "Chandrabose",
+"kind": "person",
+"article": "Chandrabose (lyricist)",
+"file": "img/chandrabose.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Chandrabose_with_Academy_Award_2023.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Kishorekasturi",
+"credit": "Own work"
+},
+"abhijeet_dipke": {
+"name": "Abhijeet Dipke",
+"kind": "person",
+"article": "Abhijeet Dipke",
+"file": "img/abhijeet_dipke.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Abhijeet_Dipke_during_an_interview_with_LetsUpp_Marathi_on_YouTube_(in_Marathi)_(3x4_cropped).jpg",
+"licence": "CC BY 4.0",
+"artist": "LetsUpp Marathi on YouTube",
+"credit": "https://www.youtube.com/watch?v=4hOYcPXcNRs"
+},
+"ashok_kumar": {
+"name": "Ashok Kumar",
+"kind": "athlete",
+"article": "Ashok Kumar",
+"file": "img/ashok_kumar.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Ashok_Kumar_Saab.jpg",
+"licence": "Public domain",
+"artist": "FilmIndia magazine, February 1942",
+"credit": "https://archive.org/details/filmindiafeb19420000unse/page/n39/mode/1up?q=Bhudo&view=theater"
+},
+"lakshya_sen": {
+"name": "Lakshya Sen",
+"kind": "athlete",
+"article": "Lakshya Sen",
+"file": "img/lakshya_sen.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Lakshya_Sen_in_2018.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Sandro Halank, Wikimedia Commons",
+"credit": "Self-photographed"
+},
+"satwik_chirag": {
+"name": "Satwiksairaj Rankireddy and Chirag Shetty",
+"kind": "athlete",
+"article": "Satwiksairaj Rankireddy",
+"file": "img/satwik_chirag.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Satwiksairaj_Rankireddy_interacting_with_PM_Narendra_Modi_after_the_Commonwealth_Games_in_August_2022_(cropped).jpg",
+"licence": "GODL-India",
+"artist": "Prime Minister's Office",
+"credit": "This file or its source was published by Press Information Bureau on behalf of Prime Minister's Office, Government of India under the ID 116134. (direct link)\nT"
+},
+"kidambi_srikanth": {
+"name": "Kidambi Srikanth",
+"kind": "athlete",
+"article": "Srikanth Kidambi",
+"file": "img/kidambi_srikanth.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Yonex_IFB_2013_-_Eightfinal_-_Boonsak_Ponsana_%E2%80%94_K._Srikanth_01.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Pierre-Yves Beaudouin",
+"credit": "Own work"
+},
+"praggnanandhaa": {
+"name": "R. Praggnanandhaa",
+"kind": "athlete",
+"article": "R Praggnanandhaa",
+"file": "img/praggnanandhaa.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Praggnanandhaa_R,_Tata_Steel_chess_tournament_2025,_Round_1_(02)_(cropped_v2).jpg",
+"licence": "CC BY-SA 2.0",
+"artist": "Frans Peeters",
+"credit": "https://www.flickr.com/photos/suspeeters/54275361768/"
+},
+"arjun_erigaisi": {
+"name": "Arjun Erigaisi",
+"kind": "athlete",
+"article": "Arjun Erigaisi",
+"file": "img/arjun_erigaisi.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Arjun_Erigaisi_Uzchess_cup_3_masters_(cropped).jpg",
+"licence": "CC0",
+"artist": "TheBoburshokh",
+"credit": "Own work"
+},
+"harika": {
+"name": "Harika Dronavalli",
+"kind": "athlete",
+"article": "Harika Dronavalli",
+"file": "img/harika.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Harika_Dronavalli_(cropped).jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Artsmith.concepts",
+"credit": "Own work"
+},
+"fakhar_zaman": {
+"name": "Fakhar Zaman",
+"kind": "athlete",
+"article": "Fakhar Zaman (cricketer)",
+"file": "img/fakhar_zaman.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Fakhar_Zaman,_Pakistan_vs_Sri_Lanka,_1st_ODI,_2017.jpg",
+"licence": "CC BY 3.0",
+"artist": "Pakistan Cricket Board",
+"credit": "This image has been extracted from another file"
+},
+"sarfaraz_ahmed": {
+"name": "Sarfaraz Ahmed",
+"kind": "athlete",
+"article": "Sarfaraz Ahmed",
+"file": "img/sarfaraz_ahmed.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Sarfaraz_Ahmed_(1).jpg",
+"licence": "CC BY 3.0",
+"artist": "CRICKETNEXT",
+"credit": "YouTube: Youtube video – View/save archived versions on archive.org"
+},
+"arshad_nadeem": {
+"name": "Arshad Nadeem",
+"kind": "athlete",
+"article": "Arshad Nadeem",
+"file": "img/arshad_nadeem.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Arshad_Nadeem_Budapest_2023_(cropped).jpg",
+"licence": "GFDL",
+"artist": "Erik van Leeuwen, attribution: Erik van Leeuwen (bron: Wikipedia).",
+"credit": "Zenfolio - Erki Pictures"
+},
+"muhammad_ali_jauhar": {
+"name": "Muhammad Ali Jauhar",
+"kind": "person",
+"article": "Mohammad Ali Jauhar",
+"file": "img/muhammad_ali_jauhar.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Molana-Muhammad-Ali.jpg",
+"licence": "Public domain",
+"artist": "Unknown but due to the age image in Public domain",
+"credit": "[1]"
+},
+"shaukat_ali": {
+"name": "Shaukat Ali",
+"kind": "person",
+"article": "Shaukat Ali (politician)",
+"file": "img/shaukat_ali.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Mshaukat.jpg",
+"licence": "Public domain",
+"artist": "",
+"credit": ""
+},
+"rajguru": {
+"name": "Shivaram Rajguru",
+"kind": "person",
+"article": "Shivaram Rajguru",
+"file": "img/rajguru.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Martyr_Shivram_Hari_Rajguru.jpg",
+"licence": "Public domain",
+"artist": "UnknownUnknown",
+"credit": "Own work"
+},
+"sukhdev_thapar": {
+"name": "Sukhdev Thapar",
+"kind": "person",
+"article": "Sukhdev Thapar",
+"file": "img/sukhdev_thapar.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Martyr_Sukhdev_Thapar.jpg",
+"licence": "Public domain",
+"artist": "UnknownUnknown",
+"credit": "Own work"
+},
+"lord_irwin": {
+"name": "Lord Irwin",
+"kind": "person",
+"article": "Edward Wood, 1st Earl of Halifax",
+"file": "img/lord_irwin.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:1st_Earl_of_Halifax_1947.jpg",
+"licence": "CC BY-SA 3.0 nl",
+"artist": "Yousuf Karsh",
+"credit": "[1] Dutch National Archives, The Hague, Fotocollectie Algemeen Nederlands Persbureau (ANEFO), 1945-1989 bekijk toegang 2.24.01.04 Bestanddeelnummer 902-2067"
+},
+"bhulabhai_desai": {
+"name": "Bhulabhai Desai",
+"kind": "person",
+"article": "Bhulabhai Desai",
+"file": "img/bhulabhai_desai.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Nehru_bhulabhaidesai_rajendraprasd_aicc.png",
+"licence": "Public domain",
+"artist": "Hindu photo archives",
+"credit": "http://www.thehinduimages.com/hindu/photoDetail.do?photoId=1690142"
+},
+"narayana_murthy": {
+"name": "N. R. Narayana Murthy",
+"kind": "person",
+"article": "N. R. Narayana Murthy",
+"file": "img/narayana_murthy.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Narayana_Murthy_CIF_(cropped).JPG",
+"licence": "CC BY-SA 4.0",
+"artist": "ps482207",
+"credit": "Own work"
+},
+"st_jammu_and_kashmir": {
+"name": "Jammu and Kashmir",
+"kind": "place",
+"article": "Jammu and Kashmir (union territory)",
+"file": "img/st_jammu_and_kashmir.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Pahalgam_Valley.jpg",
+"licence": "CC BY-SA 3.0",
+"artist": "KennyOMG",
+"credit": "Own work"
+},
+"st_ladakh": {
+"name": "Ladakh",
+"kind": "place",
+"article": "Ladakh",
+"file": "img/st_ladakh.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Road_Padum_Zanskar_Range_Jun24_A7CR_00818.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "This Photo was taken by Timothy A. Gonsalves.  Feel free to use my photos, but please mention me as the author.  I would much appreciate if you send me an email",
+"credit": "Own work"
+},
+"st_himachal_pradesh": {
+"name": "Himachal Pradesh",
+"kind": "place",
+"article": "Himachal Pradesh",
+"file": "img/st_himachal_pradesh.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Kullu_Valley_near_Manali,_Himachal_Pradesh,_India.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "UnpetitproleX",
+"credit": "Own work"
 }
 }
