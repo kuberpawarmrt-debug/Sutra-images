@@ -7316,5 +7316,1841 @@
 "licence": "CC BY-SA 4.0",
 "artist": "UnpetitproleX",
 "credit": "Own work"
+},
+"st_punjab": {
+"name": "Punjab",
+"kind": "place",
+"article": "Punjab",
+"file": "img/st_punjab.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Punjab_map_(topographic)_with_cities.png",
+"licence": "CC BY-SA 3.0",
+"artist": "Apuldram",
+"credit": "Own work"
+},
+"st_chandigarh": {
+"name": "Chandigarh",
+"kind": "place",
+"article": "Chandigarh",
+"file": "img/st_chandigarh.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Open_Hand_monument,_Chandigarh.jpg",
+"licence": "CC BY-SA 2.0",
+"artist": "Raakesh Blokhra",
+"credit": "Flickr"
+},
+"st_haryana": {
+"name": "Haryana",
+"kind": "place",
+"article": "Haryana",
+"file": "img/st_haryana.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Cyber_City_View.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Tarun4u",
+"credit": "Own work"
+},
+"st_delhi": {
+"name": "Delhi",
+"kind": "place",
+"article": "Delhi",
+"file": "img/st_delhi.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Jama_Masjid_2011.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Marcin Białek",
+"credit": "Own work"
+},
+"st_uttarakhand": {
+"name": "Uttarakhand",
+"kind": "place",
+"article": "Uttarakhand",
+"file": "img/st_uttarakhand.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Kedarnath_Temple_in_Rainy_season.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Shivam Kumar 766",
+"credit": "Own work"
+},
+"st_uttar_pradesh": {
+"name": "Uttar Pradesh",
+"kind": "place",
+"article": "Uttar Pradesh",
+"file": "img/st_uttar_pradesh.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_(Edited).jpeg",
+"licence": "CC BY-SA 4.0",
+"artist": "Yann; edited by Jim Carter",
+"credit": "Edited version of File:Taj Mahal, Agra, India.jpg"
+},
+"st_rajasthan": {
+"name": "Rajasthan",
+"kind": "place",
+"article": "Rajasthan",
+"file": "img/st_rajasthan.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Thar_Khuri.jpg",
+"licence": "CC BY-SA 3.0",
+"artist": "",
+"credit": "Own work"
+},
+"st_gujarat": {
+"name": "Gujarat",
+"kind": "place",
+"article": "Gujarat",
+"file": "img/st_gujarat.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Rani_ki_vav_02.jpg",
+"licence": "CC BY-SA 3.0",
+"artist": "Bernard Gagnon",
+"credit": "Own work"
+},
+"st_dadra_and_nagar_haveli_and_daman_and_diu": {
+"name": "Dadra and Nagar Haveli and Daman and Diu",
+"kind": "place",
+"article": "Dadra and Nagar Haveli and Daman and Diu",
+"file": "img/st_dadra_and_nagar_haveli_and_daman_and_diu.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Vanganga_Garden,_Silvassa_(32345632184).jpg",
+"licence": "CC BY 2.0",
+"artist": "Ashish Gupta from Noida, India",
+"credit": "Vanganga Garden, Silvassa"
+},
+"st_madhya_pradesh": {
+"name": "Madhya Pradesh",
+"kind": "place",
+"article": "Madhya Pradesh",
+"file": "img/st_madhya_pradesh.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:India-5749_-_Visvanatha_Temple_-_Flickr_-_archer10_(Dennis).jpg",
+"licence": "CC BY-SA 2.0",
+"artist": "Dennis G. Jarvis",
+"credit": "India-5749 - Visvanatha Temple"
+},
+"st_chhattisgarh": {
+"name": "Chhattisgarh",
+"kind": "place",
+"article": "Chhattisgarh",
+"file": "img/st_chhattisgarh.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Bhoramdeo_Temple,_Kawardha.jpg",
+"licence": "CC BY-SA 3.0",
+"artist": "Pankaj Oudhia",
+"credit": "Own work"
+},
+"st_maharashtra": {
+"name": "Maharashtra",
+"kind": "place",
+"article": "Maharashtra",
+"file": "img/st_maharashtra.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Gateway_of_India_-Mumbai.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Jawahar Soneji",
+"credit": "Own work"
+},
+"st_goa": {
+"name": "Goa",
+"kind": "place",
+"article": "Goa",
+"file": "img/st_goa.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:BeachFun.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Sam 8393",
+"credit": "Own work"
+},
+"st_bihar": {
+"name": "Bihar",
+"kind": "place",
+"article": "Bihar",
+"file": "img/st_bihar.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Temple_No.-_3,_Nalanda_Archaeological_Site.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Odantapuribs",
+"credit": "Own work"
+},
+"st_jharkhand": {
+"name": "Jharkhand",
+"kind": "place",
+"article": "Jharkhand",
+"file": "img/st_jharkhand.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Views_of_Shikharji_on_way_to_Anantnatha_Tonk_3.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Nizil Shah",
+"credit": "Own work"
+},
+"st_west_bengal": {
+"name": "West Bengal",
+"kind": "place",
+"article": "West Bengal",
+"file": "img/st_west_bengal.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Howrah_bridge_betwixt_Lights.jpg",
+"licence": "CC BY-SA 3.0",
+"artist": "Shubhankar.sengupta19",
+"credit": "Own work"
+},
+"st_odisha": {
+"name": "Odisha",
+"kind": "place",
+"article": "Odisha",
+"file": "img/st_odisha.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Konarka_Temple.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Subham9423",
+"credit": "Own work"
+},
+"st_sikkim": {
+"name": "Sikkim",
+"kind": "place",
+"article": "Sikkim",
+"file": "img/st_sikkim.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Gurudongmar_Lake_Sikkim,_India_(edit).jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Original:  Yoghya\n\nDerivative work:  UnpetitproleX",
+"credit": "This file was derived from:  Gurudongmar Lake Sikkim, India.jpg"
+},
+"st_assam": {
+"name": "Assam",
+"kind": "place",
+"article": "Assam",
+"file": "img/st_assam.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Beauty_of_Kaziranga_National_Park.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Diganta Talukdar",
+"credit": "Own work"
+},
+"st_arunachal_pradesh": {
+"name": "Arunachal Pradesh",
+"kind": "place",
+"article": "Arunachal Pradesh",
+"file": "img/st_arunachal_pradesh.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:TawangMonastery-ArunachalPradesh-1.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Arkadipta Chandra",
+"credit": "Own work"
+},
+"st_meghalaya": {
+"name": "Meghalaya",
+"kind": "place",
+"article": "Meghalaya",
+"file": "img/st_meghalaya.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Dawki_River,_Meghalaya,_India.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Madhumita Das",
+"credit": "Own work"
+},
+"st_nagaland": {
+"name": "Nagaland",
+"kind": "place",
+"article": "Nagaland",
+"file": "img/st_nagaland.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Kapamodzu.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Suduvelu Rhakho",
+"credit": "Own work"
+},
+"st_manipur": {
+"name": "Manipur",
+"kind": "place",
+"article": "Manipur",
+"file": "img/st_manipur.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Pumlenpat_Lake.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Emkayluwang",
+"credit": "Own work"
+},
+"st_mizoram": {
+"name": "Mizoram",
+"kind": "place",
+"article": "Mizoram",
+"file": "img/st_mizoram.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Embossed_Figures_Kawtchhuah_Ropui_Vangchhia_Mapuia_Hnamte_(1).JPG",
+"licence": "CC BY-SA 3.0",
+"artist": "Mapuia Hnamte",
+"credit": "Own work"
+},
+"st_tripura": {
+"name": "Tripura",
+"kind": "place",
+"article": "Tripura",
+"file": "img/st_tripura.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Ujjayanta_palace_Tripura_State_Museum_Agartala_India.jpg",
+"licence": "CC BY 2.0",
+"artist": "Sharada Prasad CS",
+"credit": "Flickr: Tripura State Museum"
+},
+"st_andhra_pradesh": {
+"name": "Andhra Pradesh",
+"kind": "place",
+"article": "Andhra Pradesh",
+"file": "img/st_andhra_pradesh.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Tirumala_090615.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Nikhilb239",
+"credit": "Own work"
+},
+"st_telangana": {
+"name": "Telangana",
+"kind": "place",
+"article": "Telangana",
+"file": "img/st_telangana.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:A_typical_charminar_evening.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Vivekanand pokala",
+"credit": "Own work"
+},
+"st_karnataka": {
+"name": "Karnataka",
+"kind": "place",
+"article": "Karnataka",
+"file": "img/st_karnataka.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Hampi_virupaksha_temple.jpg",
+"licence": "CC BY-SA 3.0",
+"artist": "Apadegal",
+"credit": "https://www.flickr.com/photos/adarsh-padegal/4464119350/"
+},
+"st_kerala": {
+"name": "Kerala",
+"kind": "place",
+"article": "Kerala",
+"file": "img/st_kerala.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Boathouse_(7063399547).jpg",
+"licence": "CC BY-SA 2.0",
+"artist": "Saad Faruque from Bangalore, India",
+"credit": "Boathouse"
+},
+"st_tamil_nadu": {
+"name": "Tamil Nadu",
+"kind": "place",
+"article": "Tamil Nadu",
+"file": "img/st_tamil_nadu.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Mamallapuram_view.jpg",
+"licence": "CC BY-SA 2.0",
+"artist": "https://www.flickr.com/photos/pnglife/",
+"credit": "https://www.flickr.com/photos/pnglife/2945896671/sizes/o/"
+},
+"st_puducherry": {
+"name": "Puducherry",
+"kind": "place",
+"article": "Puducherry (union territory)",
+"file": "img/st_puducherry.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Pondicherry-Rock_beach_aerial_view.jpg",
+"licence": "CC BY-SA 3.0",
+"artist": "Karthik Easvur",
+"credit": "Own work"
+},
+"st_lakshadweep": {
+"name": "Lakshadweep",
+"kind": "place",
+"article": "Lakshadweep",
+"file": "img/st_lakshadweep.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:A_beach_side_resort_at_Kadmat_Island,_Lakshadweep.jpg",
+"licence": "CC BY-SA 2.0",
+"artist": "Manvendra Bhangui from Chennai, India",
+"credit": "Kadmat Island"
+},
+"st_andaman_and_nicobar_islands": {
+"name": "Andaman and Nicobar Islands",
+"kind": "place",
+"article": "Andaman and Nicobar Islands",
+"file": "img/st_andaman_and_nicobar_islands.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:The_Coral_Reef_at_the_Andaman_Islands.jpg",
+"licence": "CC BY-SA 3.0",
+"artist": "Ritiks",
+"credit": "Own work"
+},
+"independence_act": {
+"name": "Indian Independence Act passed",
+"kind": "event",
+"article": "Indian Independence Act 1947",
+"file": "img/independence_act.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_United_Kingdom_(1901%E2%80%931952).svg",
+"licence": "CC BY-SA 3.0",
+"artist": "Sodacan",
+"credit": "Own work"
+},
+"war_1947": {
+"name": "First India-Pakistan war",
+"kind": "battle",
+"article": "India–Pakistan war of 1947–1948",
+"file": "img/war_1947.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Indian_soldiers_landing_at_Srinagar_airfield_during_the_1947%E2%80%931948_war.jpg",
+"licence": "Public domain",
+"artist": "Government of India",
+"credit": "Image Link: https://pakistanarmy.gov.pk/images/gallery/war/war-1948/war-1948-3.jpg\n\nArticle Link: https://pakistanarmy.gov.pk/war-image-gallery.php"
+},
+"election_2014": {
+"name": "BJP wins a majority; Narendra Modi becomes Prime Minister",
+"kind": "event",
+"article": "Narendra Modi",
+"file": "img/election_2014.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:The_official_portrait_of_Shri_Narendra_Modi,_the_Prime_Minister_of_the_Republic_of_India.jpg",
+"licence": "GODL-India",
+"artist": "Prime Minister's Office",
+"credit": "PM India Gallery link Direct link"
+},
+"election_2019": {
+"name": "Modi re-elected with a larger majority",
+"kind": "event",
+"article": "Results of the 2024 Indian general election",
+"file": "img/election_2019.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Emblem_of_India.svg",
+"licence": "Public domain",
+"artist": "Government of India",
+"credit": "Extracted from PDF version of 'ACT NO. 50 OF 2005' (direct PDF URL THE STATE EMBLEM OF INDIA (PROHIBITION OF IMPROPER USE) ACT, 2005 ACT NO. 50 OF 2005 (2005-12"
+},
+"chandrayaan_2": {
+"name": "Chandrayaan-2 lander lost",
+"kind": "event",
+"article": "Chandrayaan-3",
+"file": "img/chandrayaan_2.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Chandrayaan-3_%E2%80%93_Image_of_Vikram_lander_on_lunar_surface_taken_by_Pragyan_rover_navcam_at_1104_IST,_30_August_2023_from_15_meters_away_(with_text).webp",
+"licence": "GODL-India",
+"artist": "Indian Space Research Organisation",
+"credit": "https://www.isro.gov.in/chandrayaan3_gallery.html"
+},
+"tarapur": {
+"name": "Tarapur, India's first nuclear power station",
+"kind": "event",
+"article": "Tarapur Atomic Power Station",
+"file": "img/tarapur.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Glimpses_of_the_Unit_III_dome_and_the_project_site_of_Tarapur_Atomic_Power_Project_(TAPP)_near_Mumbai.jpg",
+"licence": "GODL-India",
+"artist": "Department of Atomic Energy",
+"credit": "This file or its source was published by Press Information Bureau on behalf of Department of Atomic Energy, Government of India under the ID 8706 and CNR 12180."
+},
+"agni_v": {
+"name": "Agni-V's first test flight",
+"kind": "event",
+"article": "Agni-V",
+"file": "img/agni_v.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Advanced_Agni_Missile.jpg",
+"licence": "GODL-India",
+"artist": "DRDO",
+"credit": "https://x.com/DRDO_India/status/2053069194749706652?s=20"
+},
+"polio_free": {
+"name": "India certified polio-free",
+"kind": "event",
+"article": "Pulse Polio",
+"file": "img/polio_free.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Pulse_Polio_Day,_Gwalior,_January_2014.jpg",
+"licence": "CC BY-SA 3.0",
+"artist": "Shobhit Gosain",
+"credit": "I clicked this picture during the Pulse Polio Day\n\nPreviously published: http://soulsteer.com/mayor-sameeksha-gupta-inaugrates-polio-campaign/"
+},
+"tsunami_2004": {
+"name": "Indian Ocean tsunami",
+"kind": "event",
+"article": "2004 Indian Ocean earthquake and tsunami",
+"file": "img/tsunami_2004.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:US_Navy_050102-N-9593M-040_A_village_near_the_coast_of_Sumatra_lays_in_ruin_after_the_Tsunami_that_struck_South_East_Asia.jpg",
+"licence": "Public domain",
+"artist": "U.S. Navy photo by Photographer's Mate 2nd Class Philip A. McDaniel",
+"credit": "This image was released by the United States Navy with the ID 050102-N-9593M-040 (next).\nThis tag does not indicate the copyright status of the attached work. A"
+},
+"t20_wc_2024": {
+"name": "India wins the 2024 T20 World Cup",
+"kind": "match",
+"article": "2024 Men's T20 World Cup",
+"skip": "no image"
+},
+"champions_trophy_2025": {
+"name": "India wins the 2025 Champions Trophy",
+"kind": "match",
+"article": "2025 Champions Trophy",
+"skip": "no image"
+},
+"womens_wc_2025": {
+"name": "India wins the 2025 Women's Cricket World Cup",
+"kind": "match",
+"article": "2025 Women's Cricket World Cup",
+"file": "img/womens_wc_2025.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:2025_Women%27s_Cricket_World_Cup_logo_text_only.png",
+"licence": "Public domain",
+"artist": "International Cricket Council",
+"credit": "https://www.icc-cricket.com/tournaments/womens-cricket-worldcup-2025"
+},
+"hockey_wc_1975": {
+"name": "India wins the 1975 Hockey World Cup",
+"kind": "match",
+"article": "India–Pakistan field hockey rivalry",
+"file": "img/hockey_wc_1975.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:XIX_Commonwealth_Games-2010_Delhi_Hockey_(Men%60s)_Saravanjit_Singh_of_India_scoring_a_goal_against_Pakistan,_at_Dhayan_Chand_National_Stadium,_in_New_Delhi_on_October_10_2010.jpg",
+"licence": "GODL-India",
+"artist": "Ministry of Youth Affairs and Sports",
+"credit": "This file or its source was published by Press Information Bureau on behalf of Ministry of Youth Affairs and Sports, Government of India under the ID 30911 and "
+},
+"anand_2000": {
+"name": "Viswanathan Anand becomes world chess champion",
+"kind": "match",
+"article": "Viswanathan Anand",
+"file": "img/anand_2000.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Viswanathan_Anand_(2016)_(cropped).jpeg",
+"licence": "CC BY 2.0",
+"artist": "Wolfgang Jekel",
+"credit": "London_Chess_Classic_2016_Day5-2"
+},
+"thomas_cup_2022": {
+"name": "India wins the Thomas Cup",
+"kind": "match",
+"article": "2014 Thomas & Uber Cup",
+"skip": "no image"
+},
+"asian_games_2023": {
+"name": "India passes 100 medals at the Asian Games",
+"kind": "match",
+"article": "1951 Asian Games",
+"file": "img/asian_games_2023.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Asian_Games_1951_logo.png",
+"licence": "Public domain",
+"artist": "Asian Games",
+"credit": "http://www.ocasia.org/Game/GHAFDetails?q=XHreq1g4oYTZIf3o6y9FFnqM2dRSqvYYhXjZCBRetpMg2hmp5uVaAxHRkMs4mIg5wZca9Z/ErYhym90AgnoNmg=="
+},
+"paralympics_2024": {
+"name": "India's best Paralympics, at Paris",
+"kind": "match",
+"article": "India at the Paralympics",
+"file": "img/paralympics_2024.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Flag_of_India.svg",
+"licence": "Public domain",
+"artist": "Government of India",
+"credit": "Own work, based on \n\nFlag Code of India (2002)\nSpecification for the National Flag of India (Cotton Khadi) (amended in 1979)\nCONSTRUCTION SHEET: \n\n\nFlag of Indi"
+},
+"chess_olympiad_2024": {
+"name": "India wins both golds at the Chess Olympiad",
+"kind": "match",
+"article": "46th Chess Olympiad",
+"skip": "no image"
+},
+"gukesh_champion": {
+"name": "Gukesh becomes the youngest world chess champion",
+"kind": "match",
+"article": "Gukesh Dommaraju",
+"file": "img/gukesh_champion.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Gukesh_in_2025_(cropped).jpg",
+"licence": "CC BY-SA 2.0",
+"artist": "Frans Peeters",
+"credit": "https://www.flickr.com/photos/suspeeters/54275358184/"
+},
+"indus_waters_treaty": {
+"name": "Indus Waters Treaty signed",
+"kind": "event",
+"article": "Indus Waters Treaty",
+"file": "img/indus_waters_treaty.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Indus_river.svg",
+"licence": "CC BY 3.0",
+"artist": "Kmhkmh",
+"credit": "Own work"
+},
+"naatu_naatu_oscar": {
+"name": "\"Naatu Naatu\" wins the Oscar for Best Original Song",
+"kind": "event",
+"article": "Naatu Naatu",
+"skip": "no image"
+},
+"mv_1988_coup": {
+"name": "Coup attempt foiled by Indian troops",
+"kind": "event",
+"article": "List of coups and coup attempts",
+"file": "img/mv_1988_coup.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Bouchot_-_Le_general_Bonaparte_au_Conseil_des_Cinq-Cents.jpg",
+"licence": "Public domain",
+"artist": "François Bouchot",
+"credit": "www.histoire-image.org (direct link)"
+},
+"en_article_370_film": {
+"name": "Article 370 wins Best Feature Film at the 72nd National Film Awards",
+"kind": "event",
+"article": "Article 370 (film)",
+"skip": "no image"
+},
+"en_iffi_2026": {
+"name": "International Film Festival of India, Goa",
+"kind": "event",
+"article": "International Film Festival of India",
+"skip": "no image"
+},
+"en_alam_ara": {
+"name": "Alam Ara, India's first sound film",
+"kind": "event",
+"article": "Alam Ara",
+"file": "img/en_alam_ara.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Alam_Ara_poster,_1931.jpg",
+"licence": "Public domain",
+"artist": "Unknown authorUnknown author",
+"credit": "http://www.hindustantimes.com/Images/2013/4/eb8e6be0-96c7-4981-a175-7fff2fa7834cWallpAutoWallpaper2.JPG"
+},
+"en_india_radio": {
+"name": "Radio broadcasting begins in India",
+"kind": "event",
+"article": "BBC",
+"skip": "no image"
+},
+"en_first_filmfare": {
+"name": "The first Filmfare Awards",
+"kind": "event",
+"article": "70th Filmfare Awards",
+"skip": "no image"
+},
+"en_sholay": {
+"name": "Sholay is released",
+"kind": "event",
+"article": "Sholay",
+"skip": "no image"
+},
+"en_baahubali_2": {
+"name": "Baahubali 2 and the rise of pan-India films",
+"kind": "event",
+"article": "S. S. Rajamouli",
+"file": "img/en_baahubali_2.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:SS_Rajamouli,_2021.jpg",
+"licence": "CC BY-SA 3.0",
+"artist": "Dani Charles Silverscreen Media Inc. (https://silverscreen.in)",
+"credit": "https://silverscreenindia.com/photos/ram-charan-junior-ntr-alia-bhatt-at-the-rrr-press-meet-in-chennai/#gallery=1&slide=6"
+},
+"ganges_treaty": {
+"name": "Ganges water-sharing treaty with India",
+"kind": "event",
+"article": "Ganges water dispute",
+"file": "img/ganges_treaty.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:River_Ganges_and_tributaries.png",
+"licence": "CC BY-SA 3.0",
+"artist": "",
+"credit": ""
+},
+"land_boundary": {
+"name": "Land boundary agreement with India",
+"kind": "event",
+"article": "Bangladesh–India border",
+"file": "img/land_boundary.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Chickensneckindia.jpg",
+"licence": "CC BY-SA 3.0",
+"artist": "Ankur; Additions to original map by uploader.",
+"credit": "This file was derived from:  IndiaMap.png"
+},
+"lahore_declaration": {
+"name": "Lahore Declaration",
+"kind": "event",
+"article": "Lahore Declaration",
+"file": "img/lahore_declaration.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Taking_down_the_flags,_Wagah_Border.jpg",
+"licence": "CC BY-SA 3.0",
+"artist": "Daniel Hauptstein",
+"credit": "Own work"
+},
+"earthquake_2005": {
+"name": "2005 Kashmir earthquake",
+"kind": "event",
+"article": "2005 Kashmir earthquake",
+"file": "img/earthquake_2005.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:US_Navy_051021-F-9085B-053_Pakistani_soldiers_unload_disaster_relief_supplies_from_a_U.S._Navy_MH-53_Sea_Dragon_helicopter_at_Balakot,_Pakistan.jpg",
+"licence": "Public domain",
+"artist": "U.S. Navy photo",
+"credit": "This image was released by the United States Navy with the ID 051021-F-9085B-053 (next).\nThis tag does not indicate the copyright status of the attached work. A"
+},
+"ct_2017": {
+"name": "Pakistan beats India in the 2017 Champions Trophy final",
+"kind": "match",
+"article": "2017 Champions Trophy",
+"skip": "no image"
+},
+"arshad_gold": {
+"name": "Arshad Nadeem wins Olympic javelin gold",
+"kind": "match",
+"article": "Arshad Nadeem",
+"file": "img/arshad_gold.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Arshad_Nadeem_Budapest_2023_(cropped).jpg",
+"licence": "GFDL",
+"artist": "Erik van Leeuwen, attribution: Erik van Leeuwen (bron: Wikipedia).",
+"credit": "Zenfolio - Erki Pictures"
+},
+"in_servants_of_india": {
+"name": "Gokhale founds the Servants of India Society",
+"kind": "event",
+"article": "Gopal Krishna Gokhale",
+"file": "img/in_servants_of_india.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:GKGokhale.jpg",
+"licence": "Public domain",
+"artist": "Unknown authorUnknown author",
+"credit": "The Indian National Congress, containing an account of its origin and growth, full text of all the presidential addresses, reprint of all the Congress resolutio"
+},
+"in_tata_steel": {
+"name": "Tata Iron and Steel Company founded",
+"kind": "event",
+"article": "Tata Steel",
+"skip": "no image"
+},
+"in_direct_action_day": {
+"name": "Direct Action Day and the Calcutta killings",
+"kind": "event",
+"article": "Direct Action Day",
+"file": "img/in_direct_action_day.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Calcutta_1946_riot.jpg",
+"licence": "Public domain",
+"artist": "Unknown authorUnknown author",
+"credit": "Kolkataweb"
+},
+"in_anti_hindi_1965": {
+"name": "Anti-Hindi agitation in Madras State",
+"kind": "movement",
+"article": "Anti-Hindi agitations of Tamil Nadu",
+"skip": "no image"
+},
+"in_triple_talaq": {
+"name": "Supreme Court strikes down instant 'triple talaq'",
+"kind": "event",
+"article": "Triple talaq in India",
+"file": "img/in_triple_talaq.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:ALFiqh.png",
+"licence": "Public domain",
+"artist": "Mdktb",
+"credit": "Own work"
+},
+"nvs_03_launch_2026": {
+"name": "ISRO launches NVS-03 to restore the NavIC navigation system",
+"kind": "event",
+"article": "NavIC",
+"file": "img/nvs_03_launch_2026.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Globe_Atlantic.svg",
+"licence": "Public domain",
+"artist": "U.S. Government",
+"credit": "Extracted from PDF version of the Vol 26-4 2004 DISAM Journal (direct PDF URL [1])"
+},
+"cyclone_arnab_2026": {
+"name": "Cyclone Arnab hits Andhra Pradesh",
+"kind": "event",
+"article": "Cyclone Arnab",
+"file": "img/cyclone_arnab_2026.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Arnab_2026-10-27_0805Z.png",
+"licence": "Public domain",
+"artist": "VIIRS imagery from NOAA's NOAA-21 satellite",
+"credit": "https://registry.opendata.aws/noaa-jpss/"
+},
+"kolkata_durga_puja_stampede_2026": {
+"name": "Stampede at a Durga Puja pavilion in Kolkata kills 19",
+"kind": "event",
+"article": null,
+"skip": "no image"
+},
+"nppa_cancer_drug_margins_2026": {
+"name": "India caps trade margins on 137 cancer drugs",
+"kind": "event",
+"article": "Bayer",
+"file": "img/nppa_cancer_drug_margins_2026.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Logo_Bayer.svg",
+"licence": "Public domain",
+"artist": "Bayer AG",
+"credit": "Bayer as it appears on the investor.bayer.de Website."
+},
+"in_nz_fta_in_force": {
+"name": "India-New Zealand free trade agreement takes effect",
+"kind": "event",
+"article": "Free trade agreements of India",
+"file": "img/in_nz_fta_in_force.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Free_Trade_Regions_of_India.svg",
+"licence": "CC0",
+"artist": "LakhnawiNawab",
+"credit": "Own work"
+},
+"chinmay_sutar_400": {
+"name": "Chinmay Sutar scores 400 not out in the Ranji Trophy",
+"kind": "match",
+"article": "List of Ranji Trophy triple centuries",
+"skip": "no image"
+},
+"asian_para_games_2026_india": {
+"name": "India wins a record 114 medals at the Asian Para Games",
+"kind": "match",
+"article": "India at the 2026 Commonwealth Games",
+"file": "img/asian_para_games_2026_india.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Flag_of_India.svg",
+"licence": "Public domain",
+"artist": "Government of India",
+"credit": "Own work, based on \n\nFlag Code of India (2002)\nSpecification for the National Flag of India (Cotton Khadi) (amended in 1979)\nCONSTRUCTION SHEET: \n\n\nFlag of Indi"
+},
+"india_bloc_dilli_chalo_2026": {
+"name": "INDIA bloc's \"Dilli Chalo\" march against the voter-roll revision",
+"kind": "event",
+"article": "2026 anti-CEC protests",
+"file": "img/india_bloc_dilli_chalo_2026.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Protesters_being_detained_in_2026_anti-cec_protests_at_Jantar_Mantar.png",
+"licence": "CC BY 4.0",
+"artist": "News18 Punjab on YouTube",
+"credit": "https://www.youtube.com/watch?v=gvtPZ4LnVbE"
+},
+"kaziranga_bus_crash_2026": {
+"name": "Bus and truck collide near Kaziranga in Assam, killing 23",
+"kind": "event",
+"article": "List of traffic collisions (2000–present)",
+"skip": "no image"
+},
+"in_delimitation_women_quota_2026": {
+"name": "Parliament passes bills to enlarge the Lok Sabha and reserve a third of seats for women",
+"kind": "event",
+"article": "Syed Hussain Imam",
+"file": "img/in_delimitation_women_quota_2026.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Syed_Hussain_Imam_portrait.png",
+"licence": "CC0",
+"artist": "Sulj2003",
+"credit": "Own work"
+},
+"cjp_phase_0": {
+"name": "CJP Phase 0: the CJI's \"cockroaches\" remark",
+"kind": "event",
+"article": null,
+"skip": "no image"
+},
+"cjp_phase_1": {
+"name": "CJP Phase 1: online explosion",
+"kind": "event",
+"article": "2020s",
+"file": "img/cjp_phase_1.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Covid-19_SP_-_Santo_Andre%27s_hospital_at_peak_of_pandemic_(cropped).jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Gustavo Basso",
+"credit": "Covid-19 SP: Santo Andre's hospitals at peak of pandemic"
+},
+"cjp_phase_2": {
+"name": "CJP Phase 2: street protests end in education minister's resignation",
+"kind": "movement",
+"article": "Gen Z protests in Asia",
+"file": "img/cjp_phase_2.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:The_victory_celebration_of_Bangladeshi_student%27s_one_point_movement.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Rayhan9d",
+"credit": "Own work"
+},
+"cjp_phase_3": {
+"name": "CJP Phase 3: interlude and scrutiny of AAP links",
+"kind": "event",
+"article": null,
+"skip": "no image"
+},
+"cjp_phase_4": {
+"name": "CJP Phase 4: campaign against the Chief Election Commissioner",
+"kind": "event",
+"article": "2026 anti-CEC protests",
+"file": "img/cjp_phase_4.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Protesters_being_detained_in_2026_anti-cec_protests_at_Jantar_Mantar.png",
+"licence": "CC BY 4.0",
+"artist": "News18 Punjab on YouTube",
+"credit": "https://www.youtube.com/watch?v=gvtPZ4LnVbE"
+},
+"en_tiger_shroff_shooting": {
+"name": "Gunmen fire on actor Tiger Shroff's car in Mumbai",
+"kind": "event",
+"article": "Tiger Shroff",
+"file": "img/en_tiger_shroff_shooting.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Tiger_Shroff_in_2019.jpg",
+"licence": "CC BY 3.0",
+"artist": "Bollywood Hungama",
+"credit": "Tara Sutaria, Tiger Shroff and Ananya Pandey snapped at Cinepolis event"
+},
+"en_jailer_2_opening": {
+"name": "Rajinikanth's Jailer 2 opens big",
+"kind": "event",
+"article": "Jailer (2023 Tamil film)",
+"skip": "no image"
+},
+"en_ramayana_part_1": {
+"name": "Ramayana: Part 1 opens in cinemas",
+"kind": "event",
+"article": "Ramayana (2026 film)",
+"skip": "no image"
+},
+"cjp": {
+"name": "Cockroach Janta Party",
+"kind": "movement",
+"article": "Cockroach Janta Party",
+"file": "img/cjp.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Cockroach_Janta_Party_logo.svg",
+"licence": "Public domain",
+"artist": "Cockroach Janta Party",
+"credit": "https://cockroachjantaparty.org/ (Archive)"
+},
+"cricket_india": {
+"name": "Cricket in India",
+"kind": "sport",
+"article": "Cricket in India",
+"file": "img/cricket_india.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Narendra_modi_stadium_2023_Final_between_India_and_Australia.jpg",
+"licence": "CC0",
+"artist": "Ishi6181",
+"credit": "File:Narendra Modi Stadium Ahmedabad.jpg"
+},
+"hockey_india": {
+"name": "Hockey in India",
+"kind": "sport",
+"article": "Hockey India",
+"file": "img/hockey_india.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Hockey_India_Logo.svg",
+"licence": "Public domain",
+"artist": "Swapnil1101",
+"credit": "https://www.hockeyindia.org/static-assets/waf-images/UploadFile/f6/91/36/Media-Accreditation-Form.pdf"
+},
+"football_india": {
+"name": "Football in India",
+"kind": "sport",
+"article": "Football in India",
+"file": "img/football_india.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Yuva_Bharati_Krirangan.png",
+"licence": "CC BY-SA 4.0",
+"artist": "Soumyadityac",
+"credit": "Own work"
+},
+"chess_india": {
+"name": "Chess in India",
+"kind": "sport",
+"article": "Chess in India",
+"file": "img/chess_india.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:44th_Chess_Olympiad_2022_stamp_of_India.jpg",
+"licence": "GODL-India",
+"artist": "India Post, Government of India",
+"credit": "https://colnect.com/en/stamps/stamp/1255917-44th_FIDE_Chess_Olympiad_Chennai-India"
+},
+"badminton_india": {
+"name": "Badminton in India",
+"kind": "sport",
+"article": "Badminton in India",
+"file": "img/badminton_india.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Badminton_pictogram.svg",
+"licence": "Public domain",
+"artist": "Thadius856 (SVG conversion) & Parutakupiu (original image)",
+"credit": "Own work"
+},
+"wrestling_india": {
+"name": "Wrestling in India",
+"kind": "sport",
+"article": "Wrestling in India",
+"file": "img/wrestling_india.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:U.S._Army_Sgt._Kevin_Ahearn_wrestles_Atakishiyev_Eldar,_from_Azerbaijan,_wrestling_in_India.jpg",
+"licence": "CC BY 2.0",
+"artist": "expertinfantry",
+"credit": "https://www.flickr.com/photos/expertinfantry/5458711165/sizes/m/in/photostream/"
+},
+"boxing_india": {
+"name": "Boxing in India",
+"kind": "sport",
+"article": "Boxing in India",
+"file": "img/boxing_india.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Indian_Professional_Boxing_Association_(IPBA).jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Shahe Ali",
+"credit": "Indian Professional Boxing Association, www.ipbaboxing.com"
+},
+"shooting_india": {
+"name": "Shooting in India",
+"kind": "sport",
+"article": "Shooting sports in India",
+"file": "img/shooting_india.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:National_Rifle_Association_of_India.svg",
+"licence": "Public domain",
+"artist": "Vikassinghhhh",
+"credit": "Own work"
+},
+"athletics_india": {
+"name": "Athletics in India",
+"kind": "sport",
+"article": "Athletics in India",
+"skip": "no image"
+},
+"tennis_india": {
+"name": "Tennis in India",
+"kind": "sport",
+"article": "Tennis in India",
+"skip": "no image"
+},
+"weightlifting_india": {
+"name": "Weightlifting in India",
+"kind": "sport",
+"article": "Weightlifting in India",
+"skip": "no image"
+},
+"archery_india": {
+"name": "Archery in India",
+"kind": "sport",
+"article": "Archery in India",
+"skip": "no image"
+},
+"kabaddi": {
+"name": "Kabaddi",
+"kind": "sport",
+"article": "Kabaddi",
+"file": "img/kabaddi.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Iran_men%27s_national_kabaddi_team_13970602000432636707284535394012_98208.jpg",
+"licence": "CC BY 4.0",
+"artist": "Amir Hosseini",
+"credit": "https://www.farsnews.com/photo/13970602000630/"
+},
+"kho_kho": {
+"name": "Kho-kho",
+"kind": "sport",
+"article": "Kho kho",
+"file": "img/kho_kho.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Kho_Kho_game_at_a_Government_school_in_Haryana,_India.jpg",
+"licence": "CC BY 2.0",
+"artist": "Mester Jagels (Jasper van't Veen)",
+"credit": "https://www.flickr.com/photos/mesterjagels/4034813140/in/photostream/"
+},
+"chaturanga": {
+"name": "Chaturanga",
+"kind": "sport",
+"article": "Chaturanga",
+"file": "img/chaturanga.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Radha-Krishna_chess.jpg",
+"licence": "Public domain",
+"artist": "Darkness1089 at English Wikipedia",
+"credit": "Transferred from en.wikipedia to Commons by Laurens using CommonsHelper."
+},
+"pachisi": {
+"name": "Pachisi and chaupar",
+"kind": "sport",
+"article": "Pachisi",
+"file": "img/pachisi.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Pachisi-real.jpg",
+"licence": "Attribution",
+"artist": "Micha L. Rieser",
+"credit": "Own work"
+},
+"gyan_chaupar": {
+"name": "Gyan chaupar",
+"kind": "sport",
+"article": "Gyan chauper",
+"file": "img/gyan_chaupar.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Gyan_Chaupar_National_Museum_India.JPG",
+"licence": "CC BY-SA 3.0",
+"artist": "Nomu420",
+"credit": "Own work"
+},
+"polo_manipur": {
+"name": "Polo",
+"kind": "sport",
+"article": "Polo",
+"file": "img/polo_manipur.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Varsity_Polo_2013.jpg",
+"licence": "CC BY-SA 3.0",
+"artist": "Andreas Polo",
+"credit": "Polo Varsity 2013\n\nPreviously published: www.oxforduniversitypoloclub.com"
+},
+"kalaripayattu": {
+"name": "Kalaripayattu",
+"kind": "sport",
+"article": "Kalaripayattu",
+"file": "img/kalaripayattu.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Kalari_Pattu.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "The pixelwriter2309",
+"credit": "Own work"
+},
+"mallakhamb": {
+"name": "Mallakhamb",
+"kind": "sport",
+"article": "Mallakhamba",
+"file": "img/mallakhamb.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Malakhambha_pradarshana_Nudisir_2015_02.JPG",
+"licence": "CC BY-SA 4.0",
+"artist": "Manjunathgvt88",
+"credit": "Own work"
+},
+"jallikattu": {
+"name": "Jallikattu",
+"kind": "sport",
+"article": "Jallikattu",
+"file": "img/jallikattu.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Jallikattu.game_madurai.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Sundaram Perumal",
+"credit": "Own work"
+},
+"vallam_kali": {
+"name": "Vallam kali",
+"kind": "sport",
+"article": "Vallam kali",
+"file": "img/vallam_kali.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Boat_race_chundan.jpg",
+"licence": "CC BY-SA 3.0",
+"artist": "Challiyan at Malayalam Wikipedia",
+"credit": "Transferred from ml.wikipedia to Commons by Sreejithk2000 using CommonsHelper."
+},
+"snooker_india": {
+"name": "Snooker and billiards",
+"kind": "sport",
+"article": "English billiards",
+"file": "img/snooker_india.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Billiards_match_-_Spencer_Diggle.jpg",
+"licence": "Public domain",
+"artist": "Unknown authorUnknown author",
+"credit": "Scanned from The History of the City of Sheffield 1843-1993: Images ISBN 1-85075-431-4"
+},
+"golf_india": {
+"name": "Golf in India",
+"kind": "sport",
+"article": "Golf in India",
+"file": "img/golf_india.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Fontana_Vienna_Euro_PGA_2008_(8).JPG",
+"licence": "Public domain",
+"artist": "Gryffindor",
+"credit": "Own work"
+},
+"bcci": {
+"name": "Board of Control for Cricket in India",
+"kind": "sport",
+"article": "Board of Control for Cricket in India",
+"file": "img/bcci.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Board_of_Control_for_Cricket_in_India_Logo_(2024).svg",
+"licence": "Public domain",
+"artist": "Board of Control for Cricket in India",
+"credit": "Official website"
+},
+"ioa": {
+"name": "Indian Olympic Association",
+"kind": "sport",
+"article": "Indian Olympic Association",
+"file": "img/ioa.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Indian_Olympic_Association_logo.svg",
+"licence": "Public domain",
+"artist": "Indian Olympic Association",
+"credit": "https://www.ocasia.org/news/922-indian-olympic-association-reveals-new-logo.html"
+},
+"sai": {
+"name": "Sports Authority of India",
+"kind": "sport",
+"article": "Sports Authority of India",
+"file": "img/sai.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Sports_Authority_of_India.png",
+"licence": "CC BY-SA 4.0",
+"artist": "Sports Authority Of India",
+"credit": "Own work"
+},
+"nis_patiala": {
+"name": "Netaji Subhas National Institute of Sports, Patiala",
+"kind": "sport",
+"article": "Netaji Subhas National Institute of Sports",
+"file": "img/nis_patiala.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:MotiBaghPalace.jpg",
+"licence": "CC BY 3.0",
+"artist": "Rohit Markande / Markande at en.wikipedia",
+"credit": "self-made"
+},
+"aiff": {
+"name": "All India Football Federation",
+"kind": "sport",
+"article": "All India Football Federation",
+"file": "img/aiff.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:All_India_Football_Federation_logo_(with_wordmark).svg",
+"licence": "Public domain",
+"artist": "All India Football Federation",
+"credit": "https://www.the-aiff.com/media/uploads/2019/12/strategic-plan-aiff.pdf"
+},
+"sports_governance_act": {
+"name": "National Sports Governance Act, 2025",
+"kind": "sport",
+"article": "National Sports Governance Act, 2025",
+"file": "img/sports_governance_act.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Emblem_of_India.svg",
+"licence": "Public domain",
+"artist": "Government of India",
+"credit": "Extracted from PDF version of 'ACT NO. 50 OF 2005' (direct PDF URL THE STATE EMBLEM OF INDIA (PROHIBITION OF IMPROPER USE) ACT, 2005 ACT NO. 50 OF 2005 (2005-12"
+},
+"khelo_india": {
+"name": "Khelo India",
+"kind": "sport",
+"article": "Khelo India",
+"skip": "no free lead image"
+},
+"fit_india": {
+"name": "Fit India Movement",
+"kind": "sport",
+"article": "Fit India Movement",
+"file": "img/fit_india.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Fitindia.png",
+"licence": "CC BY 4.0",
+"artist": "Fit India",
+"credit": "https://fitindia.gov.in/"
+},
+"tops": {
+"name": "Target Olympic Podium Scheme",
+"kind": "sport",
+"article": "Target Olympic Podium Scheme",
+"skip": "no image"
+},
+"khel_ratna": {
+"name": "Major Dhyan Chand Khel Ratna",
+"kind": "sport",
+"article": "Khel Ratna Award",
+"file": "img/khel_ratna.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:The_President,_Shri_Ram_Nath_Kovind_presenting_the_Rajiv_Gandhi_Khel_Ratna_Award,_2018_to_Shri_Virat_Kohli_for_Cricket,_in_a_glittering_ceremony,_at_Rashtrapati_Bhavan,_in_New_Delhi_on_September_25,_2018.JPG",
+"licence": "GODL-India",
+"artist": "President's Secretariat",
+"credit": "This file or its source was published by Press Information Bureau on behalf of President's Secretariat, Government of India under the ID 131265 and CNR 118690. "
+},
+"arjuna_award": {
+"name": "Arjuna Award",
+"kind": "sport",
+"article": "Arjuna Award",
+"file": "img/arjuna_award.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Mohammed_Shami_Arjuna_Award.jpg",
+"licence": "GODL-India",
+"artist": "President's Secretariat",
+"credit": "This file or its source was published by Press Information Bureau on behalf of President's Secretariat, Government of India under the ID 149128. (direct link)\nT"
+},
+"national_sports_day": {
+"name": "National Sports Day",
+"kind": "sport",
+"article": "National Sports Day",
+"skip": "no image"
+},
+"ipl": {
+"name": "Indian Premier League",
+"kind": "sport",
+"article": "Indian Premier League",
+"skip": "no image"
+},
+"wpl": {
+"name": "Women's Premier League",
+"kind": "sport",
+"article": "Women's Premier League (cricket)",
+"skip": "no image"
+},
+"pkl": {
+"name": "Pro Kabaddi League",
+"kind": "sport",
+"article": "Pro Kabaddi League",
+"skip": "no image"
+},
+"isl": {
+"name": "Indian Super League",
+"kind": "sport",
+"article": "Indian Super League",
+"skip": "no image"
+},
+"ranji_trophy": {
+"name": "Ranji Trophy",
+"kind": "sport",
+"article": "Ranji Trophy",
+"skip": "no image"
+},
+"durand_cup": {
+"name": "Durand Cup",
+"kind": "sport",
+"article": "Durand Cup",
+"skip": "no image"
+},
+"hockey_india_league": {
+"name": "Hockey India League",
+"kind": "sport",
+"article": "Hockey India League",
+"skip": "no image"
+},
+"india_olympics": {
+"name": "India at the Olympics",
+"kind": "sport",
+"article": "India at the Olympics",
+"file": "img/india_olympics.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Flag_of_India.svg",
+"licence": "Public domain",
+"artist": "Government of India",
+"credit": "Own work, based on \n\nFlag Code of India (2002)\nSpecification for the National Flag of India (Cotton Khadi) (amended in 1979)\nCONSTRUCTION SHEET: \n\n\nFlag of Indi"
+},
+"india_paralympics": {
+"name": "India at the Paralympics",
+"kind": "sport",
+"article": "India at the Paralympics",
+"file": "img/india_paralympics.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Flag_of_India.svg",
+"licence": "Public domain",
+"artist": "Government of India",
+"credit": "Own work, based on \n\nFlag Code of India (2002)\nSpecification for the National Flag of India (Cotton Khadi) (amended in 1979)\nCONSTRUCTION SHEET: \n\n\nFlag of Indi"
+},
+"asian_games_1951": {
+"name": "First Asian Games, New Delhi 1951",
+"kind": "match",
+"article": "1951 Asian Games",
+"file": "img/asian_games_1951.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Asian_Games_1951_logo.png",
+"licence": "Public domain",
+"artist": "Asian Games",
+"credit": "http://www.ocasia.org/Game/GHAFDetails?q=XHreq1g4oYTZIf3o6y9FFnqM2dRSqvYYhXjZCBRetpMg2hmp5uVaAxHRkMs4mIg5wZca9Z/ErYhym90AgnoNmg=="
+},
+"asiad_1982": {
+"name": "Asian Games, Delhi 1982",
+"kind": "match",
+"article": "1982 Asian Games",
+"skip": "no image"
+},
+"cwg_2010": {
+"name": "Commonwealth Games, Delhi 2010",
+"kind": "match",
+"article": "2010 Commonwealth Games",
+"skip": "no image"
+},
+"cwg_2030": {
+"name": "Commonwealth Games 2030, Ahmedabad",
+"kind": "match",
+"article": "2030 Commonwealth Games",
+"file": "img/cwg_2030.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:2030_Commonwealth_Games_holding_logo.png",
+"licence": "Public domain",
+"artist": "Indian Olympic Association (IOA)",
+"credit": "https://resources.cwg-qbr.pulselive.com/photo-resources/2025/11/26/63a87e85-4442-433b-b424-b00b0f0580ab/2030-HOLDING-LOGO.jpg?width=4000&height=2000"
+},
+"olympic_bid_2036": {
+"name": "India's bid for the 2036 Olympics",
+"kind": "match",
+"article": "Bids for the 2036 Summer Olympics",
+"file": "img/olympic_bid_2036.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Olympic_rings_without_rims.svg",
+"licence": "Public domain",
+"artist": "Original author: Pierre de Coubertin (1863-1937)",
+"credit": "Own work using: https://olympics.com/images/static/b2p-images/logo_color.svg"
+},
+"ioc_session_mumbai": {
+"name": "IOC Session, Mumbai 2023",
+"kind": "match",
+"article": "141st IOC Session",
+"skip": "no image"
+},
+"eden_gardens": {
+"name": "Eden Gardens",
+"kind": "sport",
+"article": "Eden Gardens",
+"file": "img/eden_gardens.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:%E0%A6%87%E0%A6%A1%E0%A7%87%E0%A6%A8_%E0%A6%97%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A1%E0%A7%87%E0%A6%A8%E0%A7%87_%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6_%E0%A6%93_%E0%A6%AA%E0%A6%BE%E0%A6%95%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0_%E0%A6%96%E0%A7%87%E0%A6%B2%E0%A6%BE_%E0%A7%AB.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "শরদিন্দু ভট্টাচার্য্য",
+"credit": "Own work"
+},
+"narendra_modi_stadium": {
+"name": "Narendra Modi Stadium",
+"kind": "sport",
+"article": "Narendra Modi Stadium",
+"file": "img/narendra_modi_stadium.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Narendra_Modi_Stadium_view_from_the_gallery.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "A Cricket Premi",
+"credit": "Own work"
+},
+"wankhede": {
+"name": "Wankhede Stadium",
+"kind": "sport",
+"article": "Wankhede Stadium",
+"file": "img/wankhede.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Wankhede_ICC_WCF.jpg",
+"licence": "CC BY-SA 3.0",
+"artist": "G patkar",
+"credit": "Own work"
+},
+"ranjitsinhji": {
+"name": "K. S. Ranjitsinhji",
+"kind": "athlete",
+"article": "Ranjitsinhji",
+"file": "img/ranjitsinhji.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Ranjitsinhji_c1908.jpg",
+"licence": "Public domain",
+"artist": "Unknown authorUnknown author",
+"credit": "[1]"
+},
+"ck_nayudu": {
+"name": "C. K. Nayudu",
+"kind": "athlete",
+"article": "C. K. Nayudu",
+"file": "img/ck_nayudu.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:CK_Nayudu_1930s.jpg",
+"licence": "Public domain",
+"artist": "Unknown authorUnknown author",
+"credit": "[1]"
+},
+"lala_amarnath": {
+"name": "Lala Amarnath",
+"kind": "athlete",
+"article": "Lala Amarnath",
+"file": "img/lala_amarnath.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Lala_Amarnath_at_Lord%27s_1936.jpg",
+"licence": "Public domain",
+"artist": "Unknown authorUnknown author",
+"credit": "forum.santabanta.com"
+},
+"vinoo_mankad": {
+"name": "Vinoo Mankad",
+"kind": "athlete",
+"article": "Vinoo Mankad",
+"file": "img/vinoo_mankad.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Vinoo_Mankad_1996_stamp_of_India.jpg",
+"licence": "GODL-India",
+"artist": "India Post, Government of India",
+"credit": "[1]"
+},
+"mak_pataudi": {
+"name": "Mansur Ali Khan Pataudi",
+"kind": "athlete",
+"article": "Mansoor Ali Khan Pataudi",
+"skip": "no image"
+},
+"bishan_bedi": {
+"name": "Bishan Singh Bedi",
+"kind": "athlete",
+"article": "Bishan Singh Bedi",
+"file": "img/bishan_bedi.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Major_Ahluwalia_with_Mr._Bishan_Singh_Bedi.jpg",
+"licence": "CC BY-SA 3.0",
+"artist": "Majorahluwalia",
+"credit": "Own work"
+},
+"gavaskar": {
+"name": "Sunil Gavaskar",
+"kind": "athlete",
+"article": "Sunil Gavaskar",
+"file": "img/gavaskar.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Anu_Ranjan,_Amruta_Fadnavis,_Sunil_Gavaskar,_Shashi_Ranjan_graces_the_Gr8_Beti_event_(02)_(cropped_-_Gavaskar).jpg",
+"licence": "CC BY 3.0",
+"artist": "Bollywood Hungama",
+"credit": "bollywoodhungama.com direct link"
+},
+"azharuddin": {
+"name": "Mohammad Azharuddin",
+"kind": "athlete",
+"article": "Mohammad Azharuddin",
+"file": "img/azharuddin.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Mohammad_Azharuddin_(1).jpg",
+"licence": "CC BY 3.0",
+"artist": "BBC News اردو",
+"credit": "YouTube – View/save archived versions on archive.org"
+},
+"anil_kumble": {
+"name": "Anil Kumble",
+"kind": "athlete",
+"article": "Anil Kumble",
+"file": "img/anil_kumble.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Anil_Kumble_(1).jpg",
+"licence": "CC BY 3.0",
+"artist": "CRICKETNEXT",
+"credit": "YouTube: Youtube video – View/save archived versions on archive.org"
+},
+"rahul_dravid": {
+"name": "Rahul Dravid",
+"kind": "athlete",
+"article": "Rahul Dravid",
+"file": "img/rahul_dravid.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Rahul_Dravid_in_2024.jpg",
+"licence": "GODL-India",
+"artist": "Prime Minister's Office",
+"credit": "This file or its source was published by Press Information Bureau on behalf of Prime Minister's Office, Government of India under the ID 162109. (direct link)\nT"
+},
+"sourav_ganguly": {
+"name": "Sourav Ganguly",
+"kind": "athlete",
+"article": "Sourav Ganguly",
+"file": "img/sourav_ganguly.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Sourav_Ganguly_(late_2010s).jpg",
+"licence": "CC BY 3.0",
+"artist": "Times Of India",
+"credit": "YouTube: January 28: Top Sports Updates (Time: 03.58) – View/save archived versions on archive.org"
+},
+"vvs_laxman": {
+"name": "V. V. S. Laxman",
+"kind": "athlete",
+"article": "VVS Laxman",
+"file": "img/vvs_laxman.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:VVS_Laxman99.jpg",
+"licence": "CC BY 2.0",
+"artist": "Kalyan Chakravarthy",
+"credit": "Flickr"
+},
+"virender_sehwag": {
+"name": "Virender Sehwag",
+"kind": "athlete",
+"article": "Virender Sehwag",
+"file": "img/virender_sehwag.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Virender_Sehwag_at_the_NDTV_Marks_for_Sports_event_13.jpg",
+"licence": "CC BY 3.0",
+"artist": "Bollywood Hungama",
+"credit": "http://www.bollywoodhungama.com/more/photos/view/stills/parties-and-events/id/1469671"
+},
+"harbhajan_singh": {
+"name": "Harbhajan Singh",
+"kind": "athlete",
+"article": "Harbhajan Singh",
+"file": "img/harbhajan_singh.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Shri_Harbhajan_Singh_2015.jpg",
+"licence": "GODL-India",
+"artist": "Prime Minister's Office",
+"credit": "This file or its source was published by Press Information Bureau on behalf of Prime Minister's Office, Government of India under the ID 71839 and CNR 73503. (d"
+},
+"yuvraj_singh": {
+"name": "Yuvraj Singh",
+"kind": "athlete",
+"article": "Yuvraj Singh",
+"file": "img/yuvraj_singh.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Yuvraj_Singh_appointed_as_Ulysse_Nardin_watch_brand_ambassador.jpeg",
+"licence": "CC BY 3.0",
+"artist": "Bollywood Hungama",
+"credit": "https://www.bollywoodhungama.com/more/photos/view/stills/parties-and-events/id/1395880"
+},
+"jasprit_bumrah": {
+"name": "Jasprit Bumrah",
+"kind": "athlete",
+"article": "Jasprit Bumrah",
+"file": "img/jasprit_bumrah.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Jasprit_Bumrah_in_PMO_New_Delhi.jpg",
+"licence": "GODL-India",
+"artist": "Prime Minister's Office",
+"credit": "This file or its source was published by Press Information Bureau on behalf of Prime Minister's Office, Government of India under the ID 162101. (direct link)\nT"
+},
+"r_ashwin": {
+"name": "R. Ashwin",
+"kind": "athlete",
+"article": "Ravichandran Ashwin",
+"file": "img/r_ashwin.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:The_Minister_of_State_for_Youth_Affairs_and_Sports_(Independent_Charge),_Shri_Sarbananda_Sonowal_conferring_the_Arjuna_Award_on_cricketer_Ravichandran_Ashwin,_in_New_Delhi_on_July_31,_2015_cropped.jpg",
+"licence": "GODL-India",
+"artist": "Ministry of Youth Affairs and Sports",
+"credit": "This file or its source was published by Press Information Bureau on behalf of Ministry of Youth Affairs and Sports, Government of India under the ID 68159 and "
+},
+"shubman_gill": {
+"name": "Shubman Gill",
+"kind": "athlete",
+"article": "Shubman Gill",
+"file": "img/shubman_gill.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Shubman_Gill_2023_(cropped).jpg",
+"licence": "CC BY 3.0",
+"artist": "Bollywood Hungama",
+"credit": "https://www.bollywoodhungama.com/news/parties-and-events/photos-celebs-attend-divyaj-foundations-global-peace-honours-event/photos-celebs-attend-divyaj-foundati"
+},
+"smriti_mandhana": {
+"name": "Smriti Mandhana",
+"kind": "athlete",
+"article": "Smriti Mandhana",
+"file": "img/smriti_mandhana.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Smriti_Mandhana.jpg",
+"licence": "GODL-India",
+"artist": "Prime Minister's Office",
+"credit": "This file or its source was published by Press Information Bureau on behalf of Prime Minister's Office, Government of India under the ID 195206. (direct link)\nT"
+},
+"jaipal_singh_munda": {
+"name": "Jaipal Singh Munda",
+"kind": "athlete",
+"article": "Jaipal Singh Munda",
+"skip": "no free lead image"
+},
+"balbir_singh": {
+"name": "Balbir Singh Sr",
+"kind": "athlete",
+"article": "Balbir Singh Sr.",
+"file": "img/balbir_singh.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:1956-_Melbourne_Olympic_Victory_Ceremony.jpg",
+"licence": "Public domain",
+"artist": "Balbir Singh (Senior)",
+"credit": "ISBN 0706905423, The Golden Hat-Trick - The Autobiography of Balbir Singh (Senior) 1977, http://www.bharatiyahockey.org/granthalaya/hattrick/"
+},
+"dhanraj_pillay": {
+"name": "Dhanraj Pillay",
+"kind": "athlete",
+"article": "Dhanraj Pillay",
+"file": "img/dhanraj_pillay.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Dhanraj_Pillay.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Atul Kamle",
+"credit": "Mid-day newspaper"
+},
+"harmanpreet_singh": {
+"name": "Harmanpreet Singh",
+"kind": "athlete",
+"article": "Harmanpreet Singh",
+"file": "img/harmanpreet_singh.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Shri_Harmanpreet_Singh.jpg",
+"licence": "GODL-India",
+"artist": "President's Secretariat",
+"credit": "This file or its source was published by Press Information Bureau on behalf of President's Secretariat, Government of India under the ID 175264. (direct link)\nT"
+},
+"rani_rampal": {
+"name": "Rani Rampal",
+"kind": "athlete",
+"article": "Rani Rampal",
+"file": "img/rani_rampal.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Rani_Rampal.png",
+"licence": "CC BY 3.0",
+"artist": "Patrika News",
+"credit": "https://www.youtube.com/watch?v=RM4vBe8iK6Y (3:13)"
+},
+"sunil_chhetri": {
+"name": "Sunil Chhetri",
+"kind": "athlete",
+"article": "Sunil Chhetri",
+"file": "img/sunil_chhetri.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:The_President,_Shri_Ram_Nath_Kovind_presenting_the_Major_Dhyan_Chand_Khel_Ratna_Award,_2021_to_Shri_Sunil_Chhetri_for_Football,_at_Rashtrapati_Bhavan,_in_New_Delhi_on_13_November_2021_(cropped).jpg",
+"licence": "GODL-India",
+"artist": "President's Secretariat",
+"credit": "This file or its source was published by Press Information Bureau on behalf of President's Secretariat, Government of India under the ID 171473 and CNR 151932. "
+},
+"bhaichung_bhutia": {
+"name": "Bhaichung Bhutia",
+"kind": "athlete",
+"article": "Bhaichung Bhutia",
+"file": "img/bhaichung_bhutia.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Bhaichung_Bhutia_at_the_NDTV_Marks_for_Sports_event_21.jpg",
+"licence": "CC BY 3.0",
+"artist": "Bollywood Hungama",
+"credit": "bollywoodhungama.com/more/photos/view/stills/parties-and-events/id/1469679 (archived copy)"
+},
+"syed_abdul_rahim": {
+"name": "Syed Abdul Rahim",
+"kind": "athlete",
+"article": "Syed Abdul Rahim",
+"file": "img/syed_abdul_rahim.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Syed_Abdul_Rahim,_India_Football_Coach.jpg",
+"licence": "Public domain",
+"artist": "The Hindu \n\n(Life time: not known)",
+"credit": "Original publication: https://www.thehindu.com/news/cities/Hyderabad/forgotten-soccer-sorcerer-to-be-brought-alive/article24422152.ece\n\nImmediate source: https:"
+},
+"norman_pritchard": {
+"name": "Norman Pritchard",
+"kind": "athlete",
+"article": "Norman Pritchard",
+"file": "img/norman_pritchard.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Norman_Gilbert_Pritchard_(1877%E2%80%931929).png",
+"licence": "Public domain",
+"artist": "Unknown authorUnknown author",
+"credit": "The Sketch, Vol. XXIX, No. 370, February 28, 1900, page 266"
+},
+"milkha_singh": {
+"name": "Milkha Singh",
+"kind": "athlete",
+"article": "Milkha Singh",
+"file": "img/milkha_singh.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Milkha_Singh.jpg",
+"licence": "CC BY-SA 3.0",
+"artist": "Sanyam Bahga",
+"credit": "Own work"
+},
+"pt_usha": {
+"name": "P. T. Usha",
+"kind": "athlete",
+"article": "P. T. Usha",
+"skip": "no image"
+},
+"anju_bobby_george": {
+"name": "Anju Bobby George",
+"kind": "athlete",
+"article": "Anju Bobby George",
+"file": "img/anju_bobby_george.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:15Anju-Bobby-George1_(cropped).jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Jyothishvijay",
+"credit": "Own work"
+},
+"hima_das": {
+"name": "Hima Das",
+"kind": "athlete",
+"article": "Hima Das",
+"file": "img/hima_das.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Hima_Das_Salutes_India.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Sesuajd",
+"credit": "Own work"
+},
+"rajyavardhan_rathore": {
+"name": "Rajyavardhan Singh Rathore",
+"kind": "athlete",
+"article": "Rajyavardhan Singh Rathore",
+"file": "img/rajyavardhan_rathore.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:The_Minister_of_State_for_Youth_Affairs_and_Sports_(IC)_and_Information_%26_Broadcasting,_Col._Rajyavardhan_Singh_Rathore_addressing_after_felicitating_the_winners_of_the_World_Youth_Boxing_Championship_2017,_at_a_function_(cropped).jpg",
+"licence": "GODL-India",
+"artist": "Ministry of Youth Affairs and Sports",
+"credit": "This file or its source was published by Press Information Bureau on behalf of Ministry of Youth Affairs and Sports, Government of India under the ID 119089 and"
+},
+"gagan_narang": {
+"name": "Gagan Narang",
+"kind": "athlete",
+"article": "Gagan Narang",
+"file": "img/gagan_narang.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:XIX_Commonwealth_Games-2010_Delhi_Gagan_Narang_won_the_Gold_medal_in_(Men%E2%80%99s)_Shooting_Rifle_50m_pairs_(cropped).jpg",
+"licence": "GODL-India",
+"artist": "Ministry of Youth Affairs and Sports",
+"credit": "This file or its source was published by Press Information Bureau on behalf of Ministry of Youth Affairs and Sports, Government of India under the ID 30874 and "
+},
+"vijay_kumar": {
+"name": "Vijay Kumar",
+"kind": "athlete",
+"article": "K. Vijay Kumar",
+"file": "img/vijay_kumar.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:The_DG,_CRPF,_Shri_K._Vijay_Kumar_addressing_the_recruits_after_reviewing_the_Passing_Out-_cum_-Attestation_Parade_of_664_recruits,_at_RTC_%E2%80%93_AVADI,_CRPF,_in_Chennai_on_August_31,_2012_(cropped).jpg",
+"licence": "GODL-India",
+"artist": "Ministry of Home Affairs",
+"credit": "This file or its source was published by Press Information Bureau on behalf of Ministry of Home Affairs, Government of India under the ID 42030 and CNR 44937. ("
+},
+"manu_bhaker": {
+"name": "Manu Bhaker",
+"kind": "athlete",
+"article": "Manu Bhaker",
+"file": "img/manu_bhaker.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Paris_Olympics_double_bronze_medalist_Manu_Bhaker_in_August_2024.jpg",
+"licence": "GODL-India",
+"artist": "Prime Minister's Office",
+"credit": "This file or its source was published by Press Information Bureau on behalf of Prime Minister's Office, Government of India under the ID 164274. (direct link)\nT"
+},
+"kd_jadhav": {
+"name": "K. D. Jadhav",
+"kind": "athlete",
+"article": "K. D. Jadhav",
+"file": "img/kd_jadhav.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:M.S._Gill_unveiling_the_plaque_to_Re-christen_the_Wrestling_Stadium_as_K.D._Jadhav_Stadium_in_the_memory_of_Late_Khashaba_Dadasaheb_Jadhav.jpg",
+"licence": "GODL-India",
+"artist": "Ministry of Youth Affairs and Sports",
+"credit": "This file or its source was published by Press Information Bureau on behalf of Ministry of Youth Affairs and Sports, Government of India under the ID 29334 and "
+},
+"gama_pehlwan": {
+"name": "Gama Pehlwan",
+"kind": "athlete",
+"article": "The Great Gama",
+"file": "img/gama_pehlwan.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Gama1916.jpg",
+"licence": "Public domain",
+"artist": "",
+"credit": "Downloaded from this web site by Pahari Sahib on the 11th of October 2007."
+},
+"sushil_kumar": {
+"name": "Sushil Kumar",
+"kind": "athlete",
+"article": "Sushil Kumar",
+"file": "img/sushil_kumar.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Sushil_Kumar_(wrestler)_in_2014_CWG.png",
+"licence": "CC BY 3.0",
+"artist": "Ten Sports",
+"credit": "YouTube: https://www.youtube.com/watch?v=6mtI2q7Hekc – View/save archived versions on archive.org"
+},
+"yogeshwar_dutt": {
+"name": "Yogeshwar Dutt",
+"kind": "athlete",
+"article": "Yogeshwar Dutt",
+"file": "img/yogeshwar_dutt.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:XIX_Commonwealth_Games-2010_Delhi_Yogeshwar_Dutt_of_India_won_the_gold_medal_in_(Men%E2%80%99s)_Wrestling_60Kg_Freestyle,_at_Indira_Gandhi_Stadium,_in_New_Delhi_on_October_09,_2010.jpg",
+"licence": "GODL-India",
+"artist": "Ministry of Youth Affairs and Sports",
+"credit": "This file or its source was published by Press Information Bureau on behalf of Ministry of Youth Affairs and Sports, Government of India under the ID 30894 and "
+},
+"sakshi_malik": {
+"name": "Sakshi Malik",
+"kind": "athlete",
+"article": "Sakshi Malik",
+"file": "img/sakshi_malik.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Sakshi_Malik_in_2016.jpg",
+"licence": "CC BY 3.0",
+"artist": "Bollywood Hungama",
+"credit": "http://www.bollywoodhungama.com/news/parties-and-events/sonakshi-sinha-sakshi-malik-grace-promotions-whisper-likeagirl-campaign/sonakshi-sakshi-grace-the-promot"
+},
+"vinesh_phogat": {
+"name": "Vinesh Phogat",
+"kind": "athlete",
+"article": "Vinesh Phogat",
+"file": "img/vinesh_phogat.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Vinesh_Phogat.jpg",
+"licence": "GODL-India",
+"artist": "Prime Minister's Office",
+"credit": "This file or its source was published by Press Information Bureau on behalf of Prime Minister's Office, Government of India under the ID 116185. (direct link)\nT"
+},
+"bajrang_punia": {
+"name": "Bajrang Punia",
+"kind": "athlete",
+"article": "Bajrang Punia",
+"file": "img/bajrang_punia.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Bajrang_Punia_receiving_Arjuna_Award-2015_(cropped).jpg",
+"licence": "GODL-India",
+"artist": "President's Secretariat",
+"credit": "This file or its source was published by Press Information Bureau on behalf of President's Secretariat, Government of India under the ID 69078 and CNR 71748. (d"
+},
+"ravi_dahiya": {
+"name": "Ravi Kumar Dahiya",
+"kind": "athlete",
+"article": "Ravi Kumar Dahiya",
+"skip": "no image"
+},
+"aman_sehrawat": {
+"name": "Aman Sehrawat",
+"kind": "athlete",
+"article": "Aman Sehrawat",
+"file": "img/aman_sehrawat.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Aman_Sehrawat_in_August_2024_with_his_Paris_Olympics_bronze_medal.jpg",
+"licence": "GODL-India",
+"artist": "Prime Minister's Office",
+"credit": "This file or its source was published by Press Information Bureau on behalf of Prime Minister's Office, Government of India under the ID 164276. (direct link)\nT"
+},
+"vijender_singh": {
+"name": "Vijender Singh",
+"kind": "athlete",
+"article": "Vijender Singh",
+"file": "img/vijender_singh.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Vijender_Singh_at_Femina_Miss_India_2014.jpg",
+"licence": "CC BY 3.0",
+"artist": "Bollywood Hungama",
+"credit": "https://www.bollywoodhungama.com/news/parties-and-events/celebs-grace-the-femina-miss-india-2014-finale/celebs-grace-the-femina-miss-india-2014-finale-9/"
+},
+"lovlina": {
+"name": "Lovlina Borgohain",
+"kind": "athlete",
+"article": "Lovlina Borgohain",
+"file": "img/lovlina.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Lovlina_Borgohain_in_August_2022.jpg",
+"licence": "GODL-India",
+"artist": "Prime Minister's Office",
+"credit": "This file or its source was published by Press Information Bureau on behalf of Prime Minister's Office, Government of India under the ID 116179. (direct link)\nT"
+},
+"nikhat_zareen": {
+"name": "Nikhat Zareen",
+"kind": "athlete",
+"article": "Nikhat Zareen",
+"file": "img/nikhat_zareen.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Nikhatzareen_Cropped.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Batthini Vinay Kumar Goud",
+"credit": "Own work"
+},
+"karnam_malleswari": {
+"name": "Karnam Malleswari",
+"kind": "athlete",
+"article": "Karnam Malleswari",
+"file": "img/karnam_malleswari.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:The_weightlifter_Karnam_Malleswari_bronze_medallist_at_the_Sydney_Olympic_Games_2000,_with_the_Olympic_flame_at_Humanyun%27s_Tomb_during_the_Olympic_Torch_Relay_2004_in_New_Delhi_on_June_10,_2004.jpg",
+"licence": "GODL-India",
+"artist": "Government of India",
+"credit": "This file or its source was published by Press Information Bureau  under the ID 1144 and CNR 5047. (direct link)\nThis tag does not indicate the copyright status"
+},
+"mirabai_chanu": {
+"name": "Mirabai Chanu",
+"kind": "athlete",
+"article": "Mirabai Chanu",
+"file": "img/mirabai_chanu.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Saikhom_Mirabai_Chanu.jpg",
+"licence": "GODL-India",
+"artist": "Ministry of Youth Affairs and Sports",
+"credit": "This file or its source was published by Press Information Bureau on behalf of Ministry of Youth Affairs and Sports, Government of India under the ID 76798 and "
+},
+"ramanathan_krishnan": {
+"name": "Ramanathan Krishnan",
+"kind": "athlete",
+"article": "Ramanathan Krishnan",
+"file": "img/ramanathan_krishnan.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:The_former_Tennis_players,_Shri_Ramanathan_Krishnan_and_Shri_Ramesh_Krishnan_called_on_the_Union_Minister_of_Youth_Affairs_and_Sports,_Dr._M.S._Gill,_in_New_Delhi_on_November_26,_2009.jpg",
+"licence": "GODL-India",
+"artist": "Ministry of Youth Affairs and Sports",
+"credit": "This file or its source was published by Press Information Bureau on behalf of Ministry of Youth Affairs and Sports, Government of India under the ID 25816 and "
+},
+"vijay_amritraj": {
+"name": "Vijay Amritraj",
+"kind": "athlete",
+"article": "Vijay Amritraj",
+"file": "img/vijay_amritraj.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:The_former_Tennis_player,_Shri_Vijay_Amritraj_calling_on_the_Minister_of_State_for_Youth_Affairs_and_Sports_(IC),_Water_Resources,_River_Development_and_Ganga_Rejuvenation,_Shri_Vijay_Goel,_in_New_Delhi_on_April_11,_2017_(cropped).jpg",
+"licence": "GODL-India",
+"artist": "Ministry of Youth Affairs and Sports",
+"credit": "This file or its source was published by Press Information Bureau on behalf of Ministry of Youth Affairs and Sports, Government of India under the ID 100925 and"
+},
+"leander_paes": {
+"name": "Leander Paes",
+"kind": "athlete",
+"article": "Leander Paes",
+"file": "img/leander_paes.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Paes_US16_(11)_(29569576630).jpg",
+"licence": "CC BY-SA 2.0",
+"artist": "si.robi",
+"credit": "Paes US16 (11)"
+},
+"mahesh_bhupathi": {
+"name": "Mahesh Bhupathi",
+"kind": "athlete",
+"article": "Mahesh Bhupathi",
+"file": "img/mahesh_bhupathi.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Mahesh_Bhupathi_US_Open_2009-2010-01-02.jpg",
+"licence": "CC BY-SA 3.0",
+"artist": "Mahesh_Bhupathi_US_Open_2009.jpg: Robbie Mendelson from Smithtown, NY, USA\nderivative work: Arteyu ?  Blame it on me !",
+"credit": "Mahesh_Bhupathi_US_Open_2009.jpg"
 }
 }
