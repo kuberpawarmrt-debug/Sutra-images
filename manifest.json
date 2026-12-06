@@ -590,5 +590,425 @@
 "licence": "CC BY-SA 3.0",
 "artist": "Marcin Białek",
 "credit": "Own work"
+},
+"pashupati": {
+"name": "Pashupati seal",
+"kind": "symbol",
+"article": "Pashupati seal",
+"file": "img/pashupati.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Shiva_Pashupati.jpg",
+"licence": "Public domain",
+"artist": "unknown Indus Valley Civilization sealmaker from Mohenjodaro archaeological site",
+"credit": "http://www.columbia.edu/itc/mealac/pritchett/00routesdata/bce_500back/indusvalley/protoshiva/protoshiva.jpg"
+},
+"harappan_decline": {
+"name": "Harappan decline",
+"kind": "event",
+"article": "Indus Valley Civilisation",
+"file": "img/harappan_decline.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Indus_Valley_Civilization,_Mature_Phase_(2600-1900_BCE).png",
+"licence": "CC BY-SA 3.0",
+"artist": "Avantiputra7",
+"credit": "Own work"
+},
+"indus_script": {
+"name": "Indus script",
+"kind": "text",
+"article": "Indus script",
+"file": "img/indus_script.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Indus_seal_impression.jpg",
+"licence": "CC BY-SA 3.0",
+"artist": "PHGCOM \n\nIndusValleySeals.JPG",
+"credit": "IndusValleySeals.JPG"
+},
+"rakhigarhi": {
+"name": "Rakhigarhi",
+"kind": "place",
+"article": "Rakhigarhi",
+"file": "img/rakhigarhi.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Rakhigarhi_Harappan_civilization.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Durgeshkushvaha",
+"credit": "Own work"
+},
+"keeladi": {
+"name": "Keeladi",
+"kind": "place",
+"article": "Keezhadi",
+"file": "img/keeladi.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Keezhady_(1).jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Ssriram mt",
+"credit": "Own work"
+},
+"mahavira": {
+"name": "Mahavira",
+"kind": "person",
+"article": "Mahavira",
+"file": "img/mahavira.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Mahavir.jpg",
+"licence": "CC BY-SA 3.0",
+"artist": "Dayodaya",
+"credit": "Own work"
+},
+"parshvanath": {
+"name": "Parsvanatha",
+"kind": "person",
+"article": "Pārśvanātha",
+"file": "img/parshvanath.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Jirawala_Parshwanath.png",
+"licence": "CC0",
+"artist": "Fawks3107",
+"credit": "Own work"
+},
+"jainism": {
+"name": "Jainism",
+"kind": "idea",
+"article": "Jainism",
+"file": "img/jainism.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Palitana.jpg",
+"licence": "GFDL",
+"artist": "Malaiya at en.wikipedia",
+"credit": "JAINA"
+},
+"first_council": {
+"name": "First Buddhist Council",
+"kind": "event",
+"article": "Buddhist councils",
+"skip": "no image"
+},
+"second_council": {
+"name": "Second Buddhist Council",
+"kind": "event",
+"article": "Buddhist councils",
+"skip": "no image"
+},
+"dhamma": {
+"name": "Asoka's dhamma",
+"kind": "idea",
+"article": "Ashoka's policy of Dhamma",
+"file": "img/dhamma.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Indian_Relief_of_Ashoka,_circa_1st_century_BC,_from_the_Amaravathi_village,_Guntur_district,_Andhra_Pradesh_(India),_in_the_Guimet_Museum_(Paris).jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Neoclassicism Enthusiast",
+"credit": "Own work"
+},
+"lion_capital": {
+"name": "Sarnath Lion Capital",
+"kind": "symbol",
+"article": "Lion Capital of Ashoka",
+"file": "img/lion_capital.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Sarnath_capital.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Chrisi1964",
+"credit": "Detail of this file:"
+},
+"third_council": {
+"name": "Third Buddhist Council",
+"kind": "event",
+"article": "Buddhist councils",
+"skip": "no image"
+},
+"seleucus": {
+"name": "Seleucus I",
+"kind": "ruler",
+"article": "Seleucus I Nicator",
+"file": "img/seleucus.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Seleukos_I_Nikator_Bronze_Roman_100BCE-100CE_Museo_Archeologico_Nazionale_Naples_AN_5590_1.jpg",
+"licence": "CC BY 4.0",
+"artist": "Allan Gluck",
+"credit": "Allan Gluck"
+},
+"megasthenes": {
+"name": "Megasthenes",
+"kind": "person",
+"article": "Megasthenes",
+"skip": "no image"
+},
+"sanchi": {
+"name": "Sanchi Stupa",
+"kind": "place",
+"article": "Sanchi Stupa",
+"file": "img/sanchi.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:East_Gateway_-_Stupa_1_-_Sanchi_Hill_2013-02-21_4398.JPG",
+"licence": "CC BY 3.0",
+"artist": "Biswarup Ganguly",
+"credit": "Own work"
+},
+"charaka": {
+"name": "Caraka",
+"kind": "person",
+"article": "Charaka",
+"file": "img/charaka.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Charak.jpg",
+"licence": "CC BY-SA 3.0",
+"artist": "Alokprasad,Balajijagadesh",
+"credit": "Own work"
+},
+"sushruta": {
+"name": "Susruta",
+"kind": "person",
+"article": "Sushruta",
+"file": "img/sushruta.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Susruta._Pen_drawing._Wellcome_V0006619.jpg",
+"licence": "CC BY 4.0",
+"artist": "",
+"credit": "https://wellcomeimages.org/indexplus/obf_images/d0/45/c210860bff03f531e5b1a2d4ce08.jpg\n\nGallery: https://wellcomeimages.org/indexplus/image/V0006619.html\nWellco"
+},
+"nagarjuna": {
+"name": "Nagarjuna",
+"kind": "person",
+"article": "Nagarjuna",
+"file": "img/nagarjuna.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Nagarjuna_with_84_mahasiddha_cropped.jpg",
+"licence": "Public domain",
+"artist": "Unknown | Recovered from Himalayan Art Resources",
+"credit": "Cropped from File:Nagarjuna with 84 mahasiddha.jpg"
+},
+"epics": {
+"name": "Ramayana and Mahabharata",
+"kind": "text",
+"article": "Agneyastra",
+"skip": "no image"
+},
+"mathura_art": {
+"name": "Mathura art",
+"kind": "idea",
+"article": "Art of Mathura",
+"file": "img/mathura_art.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Amohaasi_Bodhisattva,_Mathura.jpg",
+"licence": "CC BY 3.0",
+"artist": "Statue: Biswarup Ganguly\n\nBackground: Gary Todd",
+"credit": "This image has been extracted from another file"
+},
+"harsha": {
+"name": "Harsavardhana",
+"kind": "ruler",
+"article": "Pushyabhuti dynasty",
+"file": "img/harsha.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Harshavardhana_Circa_AD_606-647.jpg",
+"licence": "CC BY-SA 3.0",
+"artist": "CNG Coins",
+"credit": "CNG Coins Coin from CNG coins. Used with permission (CNG coin [1]).  Coin [2]"
+},
+"xuanzang": {
+"name": "Xuanzang",
+"kind": "person",
+"article": "Xuanzang",
+"file": "img/xuanzang.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Xuanzang_w.jpg",
+"licence": "Public domain",
+"artist": "Unknown authorUnknown author",
+"credit": "https://colbase.nich.go.jp/collection_items/tnm/A-10600?locale=en"
+},
+"kannauj": {
+"name": "Kannauj",
+"kind": "place",
+"article": "Kannauj",
+"file": "img/kannauj.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Goddess_Annapurna_Temple_,tirwa_town,stateUttar_Pradesh.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Nature lusty vikash",
+"credit": "Own work"
+},
+"banabhatta": {
+"name": "Banabhatta",
+"kind": "person",
+"article": "Bāṇabhaṭṭa",
+"skip": "no image"
+},
+"ellora": {
+"name": "Ellora caves",
+"kind": "place",
+"article": "Ellora Caves",
+"skip": "no image"
+},
+"mahmud": {
+"name": "Mahmud of Ghazni",
+"kind": "ruler",
+"article": "Mahmud of Ghazni",
+"file": "img/mahmud.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Mahmud_of_Ghazni,_Ghaznavid_ruler,_conquering_Qasdar_(modern_Khuzdar)_in_India,_miniature_from_the_Jami%CA%BF_al-Tawarikh_of_Rashid_al-Din_Il-Khanid_Tabriz_Ms_Or_20_f.108v.jpg",
+"licence": "Public domain",
+"artist": "1314-15",
+"credit": "[1]\n\nMahmud ibn Sebuktegin, Ghaznavid ruler, conquering Qasdar (modern Khuzdar) in India, miniature from the Jamiʿ al-Tawarikh of Rashid al-Din Il-Khanid Tabriz"
+},
+"somnath": {
+"name": "Somnath temple",
+"kind": "place",
+"article": "Somnath Temple",
+"file": "img/somnath.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Somanath_mandir_(cropped).jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "B. SurajPatro1997",
+"credit": "Own work"
+},
+"kalhana": {
+"name": "Kalhana",
+"kind": "person",
+"article": "Kalhana",
+"skip": "no image"
+},
+"khajuraho": {
+"name": "Khajuraho",
+"kind": "place",
+"article": "Khajuraho",
+"file": "img/khajuraho.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:1_Khajuraho.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "PLBechly",
+"credit": "Own work"
+},
+"alberuni": {
+"name": "Alberuni",
+"kind": "person",
+"article": "Al-Biruni",
+"file": "img/alberuni.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Ab%C5%AB_Al-Ray%E1%B8%A5%C4%81n_Al-B%C4%ABr%C5%ABn%C4%AB,_Sayr_mulhimah_min_al-Sharq_wa-al-Gharb.png",
+"licence": "Public domain",
+"artist": "Unknown authorUnknown author",
+"credit": "Scanned Photo from a book entitled Sayr mulhimah : min al-Sharq wa-al-Gharb, first translated into Arabic and published in Egypt in 1381 AH = 1961 CE. Check OCL"
+},
+"ibnbattuta": {
+"name": "Ibn Battuta",
+"kind": "person",
+"article": "Ibn Battuta",
+"file": "img/ibnbattuta.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Handmade_oil_painting_reproduction_of_Ibn_Battuta_in_Egypt,_a_painting_by_Hippolyte_Leon_Benett..jpg",
+"licence": "Public domain",
+"artist": "Léon Benett",
+"credit": "Verne, Jules (1878). Les Grands voyages et les grands voyageurs. Découverte de la Terre. Paris: J. Hetzel. Page 81 available from Gallica.Immediate source: http"
+},
+"firoz": {
+"name": "Firoz Shah Tughluq",
+"kind": "ruler",
+"article": "Firuz Shah Tughlaq",
+"skip": "no free lead image"
+},
+"lodis": {
+"name": "Lodi dynasty",
+"kind": "dynasty",
+"article": "Lodi dynasty",
+"file": "img/lodis.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Map_of_the_Lodis.png",
+"licence": "CC BY-SA 3.0",
+"artist": "Maps created from DEMIS Mapserver, which are public domain. Koba-chan\n\nTerritorial area: पाटलिपुत्र (talk), per Schwartberg Atlas p.148",
+"credit": "This image has been extracted from another file"
+},
+"agra": {
+"name": "Agra",
+"kind": "place",
+"article": "Agra",
+"file": "img/agra.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Taj_Mahal,_Agra,_India.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Yann (talk)",
+"credit": "Own work"
+},
+"bahmani": {
+"name": "Bahmani Sultanate",
+"kind": "dynasty",
+"article": "Bahmani Kingdom",
+"file": "img/bahmani.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Bahmanis_in_1390.png",
+"licence": "CC BY-SA 4.0",
+"artist": "Beylarbey",
+"credit": "This image has been extracted from another file"
+},
+"rana_sanga": {
+"name": "Rana Sanga",
+"kind": "ruler",
+"article": "Rana Sanga",
+"file": "img/rana_sanga.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Photo_of_Rana_Sanga_from_Udaipur_Museum_(From_my_Camera).jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Aristocratic 536",
+"credit": "Own work"
+},
+"humayun": {
+"name": "Humayun",
+"kind": "ruler",
+"article": "Humayun",
+"file": "img/humayun.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Contemporary_portrait_of_Humayun_seated_(made_in_Kabul_in_1550-1555).jpg",
+"licence": "Public domain",
+"artist": "Circa 1550-55 artist",
+"credit": "This image has been extracted from another file"
+},
+"shershah": {
+"name": "Sher Shah Suri",
+"kind": "ruler",
+"article": "Sher Shah Suri",
+"skip": "no free lead image"
+},
+"gt_road": {
+"name": "Grand Trunk Road",
+"kind": "place",
+"article": "Grand Trunk Road",
+"file": "img/gt_road.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Grand_Trunk_Road_Route.png",
+"licence": "CC BY-SA 4.0",
+"artist": "Lucas(CA2)",
+"credit": "Own work"
+},
+"rupee": {
+"name": "The rupee",
+"kind": "symbol",
+"article": "Indian rupee",
+"file": "img/rupee.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Banknote_of_india.png",
+"licence": "GODL-India",
+"artist": "Reserve Bank of India",
+"credit": "https://paisaboltahai.rbi.org.in"
+},
+"guru_granth": {
+"name": "Guru Granth Sahib",
+"kind": "text",
+"article": "Guru Granth Sahib",
+"file": "img/guru_granth.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Sri_Guru_Granth_Sahib_Nishan.jpg",
+"licence": "Public domain",
+"artist": "Unknown authorUnknown author",
+"credit": "http://www.sikhiwiki.org/index.php"
+},
+"aurangzeb": {
+"name": "Aurangzeb",
+"kind": "ruler",
+"article": "Aurangzeb",
+"file": "img/aurangzeb.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Aurangzeb-portrait.jpg",
+"licence": "Public domain",
+"artist": "Darbarscene.jpg: Cordanrad\nderivative work: Rani nurmai (talk)",
+"credit": "Darbarscene.jpg"
+},
+"tegh_bahadur": {
+"name": "Guru Tegh Bahadur",
+"kind": "person",
+"article": "Guru Tegh Bahadur",
+"file": "img/tegh_bahadur.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Contemporary_painting_of_Guru_Tegh_Bahadur_by_Ahsan,_ca.1667%E2%80%9368_(detail).jpg",
+"licence": "Public domain",
+"artist": "Ahsan",
+"credit": "Originally re-discovered by Dr. Trilochan Singh and published by him in his book 'Guru Tegh Bahadur: Prophet & Martyr'. Re-published in-colour in 'Sikh Heritage"
+},
+"gobind": {
+"name": "Guru Gobind Singh",
+"kind": "person",
+"article": "Guru Gobind Singh",
+"file": "img/gobind.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Painting_of_Guru_Gobind_Singh,_found_within_the_Anandpuri_Hazuri_Bir_codex_of_the_Dasam_Granth,_ca.1690%27s%E2%80%931700%27s_(detail).jpg",
+"licence": "Public domain",
+"artist": "Unknown authorUnknown author",
+"credit": "[10]"
+},
+"redfort": {
+"name": "Red Fort",
+"kind": "place",
+"article": "Red Fort",
+"file": "img/redfort.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Delhi_fort.jpg",
+"licence": "CC BY-SA 3.0",
+"artist": "PerSona77",
+"credit": "Own work"
 }
 }
