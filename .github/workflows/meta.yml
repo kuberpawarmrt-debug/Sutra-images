@@ -1,0 +1,20 @@
+name: credits
+on:
+  workflow_dispatch:
+  push:
+    paths: [meta.py, meta_in.json]
+permissions:
+  contents: write
+jobs:
+  credits:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 meta.py
+      - if: always()
+        run: |
+          git config user.name "sutra-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add credits.json img_m
+          git commit -m "Picture credits" && git push || echo "nothing new"
