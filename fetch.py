@@ -79,7 +79,7 @@ def one(row):
     return id_, rec
 
 
-todo = [r for r in lines if r[0] not in man]
+todo = [r for r in lines if r[0] not in man][:200]  # one batch of 200 entries per run
 with cf.ThreadPoolExecutor(4) as ex:
     for n, fut in enumerate(cf.as_completed([ex.submit(one, r) for r in todo]), 1):
         try:
