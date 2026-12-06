@@ -2890,5 +2890,1861 @@
 "kind": "event",
 "article": "Poona Pact",
 "skip": "no image"
+},
+"mahad": {
+"name": "Mahad satyagraha",
+"kind": "movement",
+"article": "Mahad Satyagraha",
+"file": "img/mahad.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Ambedkar_1991_stamp_of_India.jpg",
+"licence": "GODL-India",
+"artist": "India Post, Government of India",
+"credit": "[1]"
+},
+"periyar": {
+"name": "E. V. Ramasamy 'Periyar'",
+"kind": "person",
+"article": "Periyar",
+"file": "img/periyar.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:C._N._Annadurai_and_E._V._Ramasami_(cropped).JPG",
+"licence": "Public domain",
+"artist": "Unknown authorUnknown author",
+"credit": "https://4.bp.blogspot.com/_Tah3O188gGY/TB7OKEN3IbI/AAAAAAAAACY/MOqj4D_rd2g/s1600/anna-periyar.JPG"
+},
+"vaikom": {
+"name": "Vaikom satyagraha",
+"kind": "movement",
+"article": "Vaikom Satyagraha",
+"file": "img/vaikom.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:EVR_Statue,_Vaikom.JPG",
+"licence": "Public domain",
+"artist": "Georgekutty at Malayalam Wikipedia",
+"credit": "Transferred from ml.wikipedia to Commons by Sreejithk2000 using CommonsHelper."
+},
+"narayana_guru": {
+"name": "Sree Narayana Guru",
+"kind": "person",
+"article": "Narayana Guru",
+"file": "img/narayana_guru.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Narayana_Guru.jpg",
+"licence": "Public domain",
+"artist": "Unknown authorUnknown author",
+"credit": "Transferred from en.wikipedia to Commons."
+},
+"gandhi_irwin": {
+"name": "Gandhi-Irwin Pact",
+"kind": "event",
+"article": "Gandhi–Irwin Pact",
+"file": "img/gandhi_irwin.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Mahatma-Gandhi,_studio,_1931.jpg",
+"licence": "Public domain",
+"artist": "Elliott & Fry",
+"credit": "philogalichet.fr (context)"
+},
+"goi_1935": {
+"name": "Government of India Act 1935",
+"kind": "event",
+"article": "Government of India Act 1935",
+"file": "img/goi_1935.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_United_Kingdom_(1901%E2%80%931952).svg",
+"licence": "CC BY-SA 3.0",
+"artist": "Sodacan",
+"credit": "Own work"
+},
+"rbi": {
+"name": "Reserve Bank of India",
+"kind": "institution",
+"article": "Reserve Bank of India",
+"file": "img/rbi.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Seal_of_the_Reserve_Bank_of_India.svg",
+"licence": "Public domain",
+"artist": "Government of India",
+"credit": "http://rbidocs.rbi.org.in/rdocs/AnnualReport/PDFs/0RBIAN240810_F.pdfTransferred from en.wikipedia to Commons by User:Fry1989 using CommonsHelper."
+},
+"ina": {
+"name": "Indian National Army",
+"kind": "institution",
+"article": "Indian National Army",
+"file": "img/ina.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:INA_Insignia.svg",
+"licence": "Public domain",
+"artist": "Adiiitya",
+"credit": "Own work using: INA 50th anniversary First Day Cover. indphila.com. Retrieved on 2026-02-25."
+},
+"quit_india": {
+"name": "Quit India movement",
+"kind": "movement",
+"article": "Quit India Movement",
+"file": "img/quit_india.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Quit_india_Movement_Collage.png",
+"licence": "CC0",
+"artist": "Unknown authorUnknown author",
+"credit": "wikimedia commons"
+},
+"matangini": {
+"name": "Matangini Hazra",
+"kind": "person",
+"article": "Matangini Hazra",
+"file": "img/matangini.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:%22Gandhi_Buri%22_Matangini_Hazra.jpg",
+"licence": "CC BY-SA 2.5",
+"artist": "Wb archives",
+"credit": "Wb archives"
+},
+"bengal_famine_1943": {
+"name": "Bengal famine of 1943",
+"kind": "event",
+"article": "Bengal famine of 1943",
+"file": "img/bengal_famine_1943.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Dead_or_dying_children_on_a_Calcutta_street_(the_Statesman_22_August_1943).jpg",
+"licence": "Public domain",
+"artist": "The Statesman, Calcutta, India",
+"credit": "From The Statesman, Calcutta, India, 22 August 1943, reproduced in The Conquest of Famine, by W.R. Aykroyd, London: Chatto & Windus, 1974, facing page 72 (Plate"
+},
+"rin_mutiny": {
+"name": "Royal Indian Navy mutiny",
+"kind": "event",
+"article": "Royal Indian Navy mutiny",
+"skip": "no free lead image"
+},
+"cabinet_mission": {
+"name": "Cabinet Mission",
+"kind": "event",
+"article": "1946 Cabinet Mission to India",
+"file": "img/cabinet_mission.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Cabinet_mission_to_india1946.jpg",
+"licence": "Public domain",
+"artist": "Unknown authorUnknown author, British government photograph",
+"credit": "Downloaded by Fowler&fowler«Talk» 17:09, 17 March 2011 (UTC) from British library collection on Indian independence\n\nTransferred from en.wikipedia to Commons by"
+},
+"constituent_assembly": {
+"name": "Constituent Assembly",
+"kind": "institution",
+"article": "Constituent assembly",
+"file": "img/constituent_assembly.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Convenci%C3%B3n_Constituyente_Chile_4-julio-2021.jpg",
+"licence": "CC BY 4.0",
+"artist": "Cristina Dorador",
+"credit": "Sent by its author. (Sources: [1]-[2])"
+},
+"mountbatten": {
+"name": "Mountbatten Plan",
+"kind": "event",
+"article": "Partition of India",
+"file": "img/mountbatten.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Brit_IndianEmpireReligions3.jpg",
+"licence": "Public domain",
+"artist": "John George Bartholomew",
+"credit": "The Imperial Gazetteer of India, Oxford University Press, 1909.  Scanned from personal copy and annotated by me (Fowler&fowler«Talk» 04:16, 19 March 2007 (UTC))"
+},
+"partition": {
+"name": "Independence & Partition",
+"kind": "event",
+"article": "Partition of India",
+"file": "img/partition.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Brit_IndianEmpireReligions3.jpg",
+"licence": "Public domain",
+"artist": "John George Bartholomew",
+"credit": "The Imperial Gazetteer of India, Oxford University Press, 1909.  Scanned from personal copy and annotated by me (Fowler&fowler«Talk» 04:16, 19 March 2007 (UTC))"
+},
+"patel": {
+"name": "Sardar Vallabhbhai Patel",
+"kind": "person",
+"article": "Vallabhbhai Patel",
+"file": "img/patel.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Sardar_patel_(cropped).jpg",
+"licence": "Public domain",
+"artist": "Government of India work",
+"credit": "http://photodivision.gov.in/waterMarkdetails.asp?id=11604.jpg"
+},
+"ghaffar": {
+"name": "Khan Abdul Ghaffar Khan",
+"kind": "person",
+"article": "Abdul Ghaffar Khan",
+"file": "img/ghaffar.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Undated_picture_of_Bacha_Khan_1.jpg",
+"licence": "Public domain",
+"artist": "Government of Pakistan",
+"credit": "Facebook"
+},
+"sarojini": {
+"name": "Sarojini Naidu",
+"kind": "person",
+"article": "Sarojini Naidu",
+"file": "img/sarojini.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Sarojini_Naidu_in_1928.jpg",
+"licence": "Public domain",
+"artist": "Bibliothèque nationale de France",
+"credit": "This image has been extracted from another file"
+},
+"sn_bose": {
+"name": "Satyendra Nath Bose",
+"kind": "person",
+"article": "Satyendra Nath Bose",
+"file": "img/sn_bose.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:SatyenBose1925.jpg",
+"licence": "Public domain",
+"artist": "Unknown authorUnknown author",
+"credit": "Picture in Siliconeer"
+},
+"jc_bose": {
+"name": "Jagadish Chandra Bose",
+"kind": "person",
+"article": "Jagadish Chandra Bose",
+"file": "img/jc_bose.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:J.C.Bose.JPG",
+"licence": "Public domain",
+"artist": "The Birth Centenary Committee, printed by P.C. Ray",
+"credit": "Acharya Jagadis Chandra Bose, Birth Centenary"
+},
+"tata": {
+"name": "Jamsetji Tata",
+"kind": "person",
+"article": "Jamsetji Tata",
+"file": "img/tata.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Sir_J._N._Tata_(cropped).jpg",
+"licence": "CC BY 4.0",
+"artist": "Unknown Publisher",
+"credit": "https://www.paperjewels.org/postcard/sir-j-n-tata"
+},
+"vande_mataram": {
+"name": "Vande Mataram",
+"kind": "text",
+"article": "Vande Mataram",
+"file": "img/vande_mataram.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Vande_Mataram_-_Bankim_Chandra_Chatterjee_(Raag_Desh).png",
+"licence": "CC BY-SA 4.0",
+"artist": "Sebaynes",
+"credit": "Own work"
+},
+"jana_gana": {
+"name": "Jana Gana Mana",
+"kind": "text",
+"article": "Jana Gana Mana",
+"file": "img/jana_gana.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Jana_Gana_Mana_sheet_music.jpg",
+"licence": "Public domain",
+"artist": "Rabindranath Tagore",
+"credit": "http://cantorion.org/music/3820/Jana-Gana-Mana-Voice-Piano"
+},
+"integration": {
+"name": "Integration of princely states",
+"kind": "event",
+"article": "Political integration of India",
+"file": "img/integration.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:British_Indian_Empire_1909_Imperial_Gazetteer_of_India.jpg",
+"licence": "Public domain",
+"artist": "Edinburgh Geographical Institute; J. G. Bartholomew and Sons.",
+"credit": "Oxford University Press, 1909.  Scanned and reduced from personal copy by \n\nFowler&fowlerÂ«TalkÂ» 18:10, 5 August 2007 (UTC)"
+},
+"kashmir_accession": {
+"name": "Accession of Jammu & Kashmir",
+"kind": "event",
+"article": "Instrument of Accession (Jammu and Kashmir)",
+"skip": "no image"
+},
+"polo": {
+"name": "Operation Polo",
+"kind": "event",
+"article": "Indian annexation of Hyderabad",
+"file": "img/polo.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Hyderabad_state_from_the_Imperial_Gazetteer_of_India,_1909.jpg",
+"licence": "Public domain",
+"artist": "Clarendon Press",
+"credit": "This file was derived from:  Hyderabad state 1909.jpg"
+},
+"gandhi_death": {
+"name": "Assassination of Gandhi",
+"kind": "event",
+"article": "Assassination of Mahatma Gandhi",
+"file": "img/gandhi_death.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Gandhi_Smriti_Delhi.jpg",
+"licence": "CC BY-SA 2.0",
+"artist": "Wilson Loo Kok Wee",
+"credit": "Flickr: Delhi"
+},
+"constitution": {
+"name": "Constitution of India",
+"kind": "text",
+"article": "Constitution of India",
+"file": "img/constitution.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Constitution_of_India.jpg",
+"licence": "Public domain",
+"artist": "Illumination/ornamentation by Beohar Rammanohar Sinha, calligraphy by Prem Behari Narain Raizada.",
+"credit": "https://www.loc.gov/exhibits/world/images/wt0070_1s.jpg Originally from en.wikipedia; description page is/was here. Beohar Rammanohar Sinha illuminated, beautif"
+},
+"preamble": {
+"name": "The Preamble",
+"kind": "text",
+"article": "Preamble",
+"file": "img/preamble.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:UNITED_NATIONS_-_PREAMBLE_TO_THE_CHARTER_OF_THE_UNITED_NATIONS_-_NARA_-_515901.jpg",
+"licence": "Public domain",
+"artist": "Unknown authorUnknown author or not provided",
+"credit": "U.S. National Archives and Records Administration"
+},
+"republic_day": {
+"name": "Republic Day",
+"kind": "event",
+"article": "Republic Day",
+"file": "img/republic_day.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Frecce_Tricolori_2022.jpg",
+"licence": "Attribution",
+"artist": "Quirinale",
+"credit": "https://www.quirinale.it/elementi/68860"
+},
+"emblem": {
+"name": "National Emblem",
+"kind": "symbol",
+"article": "National emblem",
+"file": "img/emblem.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Emblem_of_Italy.svg",
+"licence": "Public domain",
+"artist": "F l a n k e r from the original paint of Paolo Paschetto",
+"credit": "www.quirinale.it, web site of the President of the Italian Republic."
+},
+"satyameva": {
+"name": "Satyameva Jayate",
+"kind": "symbol",
+"article": "Satyameva Jayate",
+"file": "img/satyameva.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Emblem_of_India.svg",
+"licence": "Public domain",
+"artist": "Government of India",
+"credit": "Extracted from PDF version of 'ACT NO. 50 OF 2005' (direct PDF URL THE STATE EMBLEM OF INDIA (PROHIBITION OF IMPROPER USE) ACT, 2005 ACT NO. 50 OF 2005 (2005-12"
+},
+"flag": {
+"name": "National Flag",
+"kind": "symbol",
+"article": "National flag",
+"file": "img/flag.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Flickr_-_%E2%80%A6trialsanderrors_-_Johnson%27s_new_chart_of_national_emblems,_1868.jpg",
+"licence": "Public domain",
+"artist": "Alvin Jewett Johnson",
+"credit": "This image  is available from the United States Library of Congress's Prints and Photographs division under the digital ID pga.03872.This tag does not indicate "
+},
+"anthem": {
+"name": "National anthem & song",
+"kind": "symbol",
+"article": "National anthem",
+"file": "img/anthem.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Image-Inno_di_Mameli_2.jpg",
+"licence": "Public domain",
+"artist": "Goffredo Mameli",
+"credit": "http://www.cronologia.it/storia/biografie/mameli.htm"
+},
+"national_calendar": {
+"name": "National Calendar",
+"kind": "symbol",
+"article": "Indian national calendar",
+"file": "img/national_calendar.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Gazette_notification_by_Govt._of_India.jpg",
+"licence": "EdictGov-India",
+"artist": "Amit Shah, Union Home Ministry, Govt. of India",
+"credit": "https://x.com/AmitShah/status/1811710157585531372"
+},
+"election_commission": {
+"name": "Election Commission",
+"kind": "institution",
+"article": "Election commission",
+"skip": "no image"
+},
+"election1951": {
+"name": "First general election",
+"kind": "event",
+"article": "1951–52 Indian general election",
+"file": "img/election1951.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Shri_Jawaharlal_Nehru.jpg",
+"licence": "GODL-India",
+"artist": "Prime Minister's Office",
+"credit": "https://www.pmindia.gov.in/en/former_pm/shri-jawaharlal-nehru/"
+},
+"five_year": {
+"name": "Five-Year Plans",
+"kind": "event",
+"article": "Five-Year Plans of India",
+"file": "img/five_year.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Emblem_of_India.svg",
+"licence": "Public domain",
+"artist": "Government of India",
+"credit": "Extracted from PDF version of 'ACT NO. 50 OF 2005' (direct PDF URL THE STATE EMBLEM OF INDIA (PROHIBITION OF IMPROPER USE) ACT, 2005 ACT NO. 50 OF 2005 (2005-12"
+},
+"bhakra": {
+"name": "Bhakra Nangal Dam",
+"kind": "place",
+"article": "Bhakra Dam",
+"file": "img/bhakra.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Bhakra_Dam_Aug_15_2008.JPG",
+"licence": "Public domain",
+"artist": "Original uploader was KawalSingh at en.wikipedia",
+"credit": "Transferred from en.wikipedia"
+},
+"iit": {
+"name": "IITs",
+"kind": "institution",
+"article": "Indian Institutes of Technology",
+"file": "img/iit.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:IIT_Kharagpur_2016.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Vis M",
+"credit": "Own work"
+},
+"src": {
+"name": "States reorganisation",
+"kind": "event",
+"article": "States Reorganisation Act, 1956",
+"file": "img/src.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Emblem_of_India.svg",
+"licence": "Public domain",
+"artist": "Government of India",
+"credit": "Extracted from PDF version of 'ACT NO. 50 OF 2005' (direct PDF URL THE STATE EMBLEM OF INDIA (PROHIBITION OF IMPROPER USE) ACT, 2005 ACT NO. 50 OF 2005 (2005-12"
+},
+"sriramulu": {
+"name": "Potti Sriramulu",
+"kind": "person",
+"article": "Potti Sreeramulu",
+"file": "img/sriramulu.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Potti_Sreeramulu.png",
+"licence": "Public domain",
+"artist": "Unknown authorUnknown author",
+"credit": "[1]"
+},
+"deekshabhoomi": {
+"name": "Deekshabhoomi",
+"kind": "place",
+"article": "Deekshabhoomi",
+"file": "img/deekshabhoomi.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Dheekshabhoomi_in_Nagpur.jpg",
+"licence": "CC BY 3.0",
+"artist": "Nikkul (talk)",
+"credit": "I created this work entirely by myself."
+},
+"goa_liberation": {
+"name": "Liberation of Goa",
+"kind": "event",
+"article": "Indian annexation of Goa",
+"file": "img/goa_liberation.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:IN-GDD.svg",
+"licence": "CC BY-SA 4.0",
+"artist": "Filpro (original), Sbb1413 (derived work)",
+"credit": "File:IN-DD.svg"
+},
+"nam": {
+"name": "Non-Aligned Movement",
+"kind": "institution",
+"article": "Non-Aligned Movement",
+"file": "img/nam.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:NAM_Members.svg",
+"licence": "CC BY-SA 3.0",
+"artist": "Ichwan Palongengi",
+"credit": "https://mnoal.org/nam-members/"
+},
+"war1962": {
+"name": "India-China war",
+"kind": "battle",
+"article": "China Burma India theater",
+"file": "img/war1962.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:China_Burma_India_Seal.svg",
+"licence": "Public domain",
+"artist": "Ericmetro",
+"credit": "Own work"
+},
+"shastri": {
+"name": "Lal Bahadur Shastri",
+"kind": "person",
+"article": "Lal Bahadur Shastri",
+"file": "img/shastri.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Lal_Bahadur_Shastri_(from_stamp).jpg",
+"licence": "GODL-India",
+"artist": "India Post, Government of India",
+"credit": "[1] [2]"
+},
+"war1965": {
+"name": "India-Pakistan war of 1965",
+"kind": "battle",
+"article": "India–Pakistan war of 1965",
+"file": "img/war1965.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:1965_Indo-Pak_War_DestroyedShermanTank.jpg",
+"licence": "Public domain",
+"artist": "Abhinayrathore at English Wikipedia",
+"credit": "Work of Brig. Hari Singh Deora A.V.S.M"
+},
+"green_revolution": {
+"name": "Green Revolution",
+"kind": "movement",
+"article": "Green Revolution",
+"file": "img/green_revolution.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Index-of-cereal-production-yield-and-land-use_World.svg",
+"licence": "CC BY 4.0",
+"artist": "Hannah Ritchie",
+"credit": "https://ourworldindata.org/yields-vs-land-use-how-has-the-world-produced-enough-food-for-a-growing-population"
+},
+"swaminathan": {
+"name": "M. S. Swaminathan",
+"kind": "person",
+"article": "M. S. Swaminathan",
+"file": "img/swaminathan.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Monkombu_Sambasivan_Swaminathan_-_Kolkata_2013-01-07_2674.JPG",
+"licence": "CC BY 3.0",
+"artist": "Biswarup Ganguly",
+"credit": "Own work"
+},
+"white_revolution": {
+"name": "White Revolution",
+"kind": "movement",
+"article": "White Revolution",
+"file": "img/white_revolution.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Mrplandreform1.jpg",
+"licence": "Public domain",
+"artist": "Unknown authorUnknown author",
+"credit": "Catherine Legrand, Jacques Legrand: Shah-i Iran. Creative Publishing International (farsi edition), Minnetonka, MN 1999, S. 95. IR/RR"
+},
+"kurien": {
+"name": "Verghese Kurien",
+"kind": "person",
+"article": "Verghese Kurien",
+"file": "img/kurien.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Verghese_Kurien_in_2009_(cropped).jpg",
+"licence": "GODL-India",
+"artist": "Ministry of Railways",
+"credit": "This file or its source was published by Press Information Bureau on behalf of Ministry of Railways, Government of India under the ID 22179 and CNR 25335. (dire"
+},
+"bank_nationalisation": {
+"name": "Bank nationalisation",
+"kind": "event",
+"article": "Bank Nationalisation Case",
+"file": "img/bank_nationalisation.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_Commonwealth_of_Australia.svg",
+"licence": "Public domain",
+"artist": "Sodacan",
+"credit": "Own work; Based on the painting at the National Archives of Australia -- item barcode 98430"
+},
+"war1971": {
+"name": "1971 war & Bangladesh",
+"kind": "battle",
+"article": "Bangladesh Liberation War",
+"file": "img/war1971.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:BangladeshLiberationWarMontage.jpg",
+"licence": "CC BY-SA 3.0",
+"artist": "ExcelD24",
+"credit": "Own work derived from the following:\n\nFile:A Partial View of Rayerbazar Boddhobhumi-2.JPG, public domain work in Bangladesh\nFile:Bangladesh Military Museum - 3."
+},
+"sikkim": {
+"name": "Sikkim joins India",
+"kind": "event",
+"article": "Sikkim",
+"file": "img/sikkim.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Gurudongmar_Lake_Sikkim,_India_(edit).jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Original:  Yoghya\n\nDerivative work:  UnpetitproleX",
+"credit": "This file was derived from:  Gurudongmar Lake Sikkim, India.jpg"
+},
+"pokhran1": {
+"name": "Pokhran-I",
+"kind": "event",
+"article": "Pokhran",
+"file": "img/pokhran1.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Pokhran_Fort.JPG",
+"licence": "CC BY-SA 3.0",
+"artist": "Archan dave",
+"credit": "Own work"
+},
+"homi_bhabha": {
+"name": "Homi J. Bhabha",
+"kind": "person",
+"article": "Homi J. Bhabha",
+"file": "img/homi_bhabha.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Homi_Jehangir_Bhabha_1960s.jpg",
+"licence": "Public domain",
+"artist": "Unknown (Mondadori Publishers)",
+"credit": "http://www.gettyimages.co.uk/detail/news-photo/portrait-of-a-nuclear-physicist-homi-bhabha-1960s-news-photo/141551109"
+},
+"emergency": {
+"name": "The Emergency",
+"kind": "event",
+"article": "Emergency!",
+"skip": "no image"
+},
+"jp": {
+"name": "Jayaprakash Narayan",
+"kind": "person",
+"article": "Jayaprakash Narayan",
+"file": "img/jp.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Jawaharlal_Nehru_with_Jayaprakash_Narayan_Crop.jpg",
+"licence": "Public domain",
+"artist": "Unknown authorUnknown author",
+"credit": "http://www.nehrumemorial.nic.in/en/galleries/photo-gallery/category/42-jawaharlal-nehru-with-other-indian-leaders.html"
+},
+"janata1977": {
+"name": "Janata government",
+"kind": "event",
+"article": "Janata Party",
+"skip": "no image"
+},
+"isro": {
+"name": "ISRO",
+"kind": "institution",
+"article": "ISRO",
+"file": "img/isro.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Indian_Space_Research_Organisation_Logo.svg",
+"licence": "Public domain",
+"artist": "Indian Space Research Organisation",
+"credit": "http://www.isro.org/publications/pdf/Chandra_book.pdf"
+},
+"aryabhata_sat": {
+"name": "Aryabhata satellite",
+"kind": "event",
+"article": "Aryabhata (satellite)",
+"file": "img/aryabhata_sat.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Aryabhata_Satellite.jpg",
+"licence": "Public domain",
+"artist": "ISRO",
+"credit": "https://imagine.gsfc.nasa.gov/science/toolbox/missions/aryabhata.html"
+},
+"slv3": {
+"name": "SLV-3",
+"kind": "event",
+"article": "Atlas SLV-3",
+"skip": "no image"
+},
+"kalam": {
+"name": "A. P. J. Abdul Kalam",
+"kind": "person",
+"article": "A. P. J. Abdul Kalam",
+"file": "img/kalam.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:A._P._J._Abdul_Kalam.jpg",
+"licence": "GODL-India",
+"artist": "Government of India",
+"credit": "https://newsonair.gov.in/marathi/Marathi-Main-News.aspx?id=12684 http://abdulkalam.nic.in/profile.html (Government of India) https://www.flickr.com/photos/meain"
+},
+"bluestar": {
+"name": "Operation Blue Star",
+"kind": "event",
+"article": "Operation Blue Star",
+"skip": "no image"
+},
+"bhopal": {
+"name": "Bhopal gas tragedy",
+"kind": "event",
+"article": "Bhopal disaster",
+"file": "img/bhopal.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Union_Carbide_pesticide_factory,_Bhopal,_India,_1985.jpg",
+"licence": "CC BY-SA 2.0",
+"artist": "Bhopal Medical Appeal, Martin Stott",
+"credit": "https://www.flickr.com/photos/44868727@N02/14119398488/"
+},
+"mandal": {
+"name": "Mandal Commission",
+"kind": "event",
+"article": "Mandal Commission",
+"skip": "no image"
+},
+"reforms1991": {
+"name": "1991 economic reforms",
+"kind": "event",
+"article": "Economic liberalisation in India",
+"skip": "no image"
+},
+"panchayati_raj": {
+"name": "Panchayati Raj amendments",
+"kind": "institution",
+"article": "Ministry of Panchayati Raj",
+"file": "img/panchayati_raj.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Emblem_of_India.svg",
+"licence": "Public domain",
+"artist": "Government of India",
+"credit": "Extracted from PDF version of 'ACT NO. 50 OF 2005' (direct PDF URL THE STATE EMBLEM OF INDIA (PROHIBITION OF IMPROPER USE) ACT, 2005 ACT NO. 50 OF 2005 (2005-12"
+},
+"ayodhya": {
+"name": "Ayodhya dispute",
+"kind": "event",
+"article": "Ayodhya dispute",
+"file": "img/ayodhya.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Ayodhya_disputed_site_map.png",
+"licence": "Public domain",
+"artist": "Allahabad High Court of India (Judicial orders are not under copyrights)",
+"credit": "Page No. 10 of Allahabad High Court Order of 2010 on Ayodhya dispute"
+},
+"pokhran2": {
+"name": "Pokhran-II",
+"kind": "event",
+"article": "Pokhran-II",
+"skip": "no image"
+},
+"kargil": {
+"name": "Kargil war",
+"kind": "battle",
+"article": "Kargil War",
+"file": "img/kargil.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Kargil_war.jpg",
+"licence": "GODL-India",
+"artist": "Indian Army",
+"credit": "http://indianarmy.nic.in/FlashImage/F15.jpg Archive"
+},
+"golden_quadrilateral": {
+"name": "Golden Quadrilateral",
+"kind": "event",
+"article": "Golden Quadrilateral",
+"file": "img/golden_quadrilateral.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Golden_Quadrilateral.svg",
+"licence": "CC BY-SA 3.0",
+"artist": "India_roadway_map.svg: PlaneMad\nderivative work: Abhijitsathe (talk)",
+"credit": "India_roadway_map.svg"
+},
+"rti": {
+"name": "Right to Information Act",
+"kind": "event",
+"article": "Right to Information Act, 2005",
+"file": "img/rti.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Emblem_of_India.svg",
+"licence": "Public domain",
+"artist": "Government of India",
+"credit": "Extracted from PDF version of 'ACT NO. 50 OF 2005' (direct PDF URL THE STATE EMBLEM OF INDIA (PROHIBITION OF IMPROPER USE) ACT, 2005 ACT NO. 50 OF 2005 (2005-12"
+},
+"mgnrega": {
+"name": "MGNREGA",
+"kind": "event",
+"article": "Mahatma Gandhi National Rural Employment Guarantee Act, 2005",
+"skip": "no image"
+},
+"chandrayaan1": {
+"name": "Chandrayaan-1",
+"kind": "event",
+"article": "Chandrayaan-1",
+"file": "img/chandrayaan1.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:CY1_2007_(cropped).jpg",
+"licence": "GODL-India",
+"artist": "Vikram Sarabhai Space Centre",
+"credit": "http://www.vssc.gov.in/VSSC_V4/images/chandrayaan1/spacecraft/Artist5.jpg"
+},
+"aadhaar": {
+"name": "Aadhaar",
+"kind": "institution",
+"article": "Aadhaar",
+"skip": "no image"
+},
+"mangalyaan": {
+"name": "Mangalyaan",
+"kind": "event",
+"article": "Mars Orbiter Mission",
+"file": "img/mangalyaan.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Mars_Orbiter_Mission_Over_Mars_(15237158879).jpg",
+"licence": "CC BY-SA 2.0",
+"artist": "Kevin Gill from Nashua, NH, United States",
+"credit": "Mars Orbiter Mission Over Mars"
+},
+"upi": {
+"name": "UPI",
+"kind": "institution",
+"article": "UPI",
+"skip": "no image"
+},
+"gst": {
+"name": "Goods and Services Tax",
+"kind": "event",
+"article": "Goods and Services Tax (India)",
+"file": "img/gst.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Emblem_of_India.svg",
+"licence": "Public domain",
+"artist": "Government of India",
+"credit": "Extracted from PDF version of 'ACT NO. 50 OF 2005' (direct PDF URL THE STATE EMBLEM OF INDIA (PROHIBITION OF IMPROPER USE) ACT, 2005 ACT NO. 50 OF 2005 (2005-12"
+},
+"art370": {
+"name": "Article 370 changed",
+"kind": "event",
+"article": "Article 370 of the Constitution of India",
+"file": "img/art370.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Emblem_of_India.svg",
+"licence": "Public domain",
+"artist": "Government of India",
+"credit": "Extracted from PDF version of 'ACT NO. 50 OF 2005' (direct PDF URL THE STATE EMBLEM OF INDIA (PROHIBITION OF IMPROPER USE) ACT, 2005 ACT NO. 50 OF 2005 (2005-12"
+},
+"vaccination": {
+"name": "COVID-19 vaccination drive",
+"kind": "event",
+"article": "COVID-19 vaccination in Africa",
+"file": "img/vaccination.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Covid-19_vaccination_in_Africa_(One_Dose).svg",
+"licence": "CC BY-SA 4.0",
+"artist": "TapticInfo",
+"credit": "Own work based on: BlankMap-Africa.svg"
+},
+"ensign": {
+"name": "Indian Navy ensign",
+"kind": "symbol",
+"article": "Indian Naval Ensign",
+"file": "img/ensign.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Naval_Ensign_of_India.svg",
+"licence": "Public domain",
+"artist": "Indian Navy",
+"credit": "Own work based on: https://www.thehindu.com/news/national/prime-minister-narendra-modi-unveils-indian-navys-new-ensign/article65839843.ece"
+},
+"new_parliament": {
+"name": "New Parliament building",
+"kind": "place",
+"article": "Parliament House, New Delhi",
+"file": "img/new_parliament.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Glimpses_of_the_new_Parliament_Building,_in_New_Delhi_(2).jpg",
+"licence": "GODL-India",
+"artist": "Ministry of Parliamentary Affairs",
+"credit": "This file or its source was published by Press Information Bureau on behalf of Ministry of Parliamentary Affairs, Government of India under the ID 132674. (dire"
+},
+"sengol": {
+"name": "Sengol",
+"kind": "symbol",
+"article": "Sengol",
+"skip": "no image"
+},
+"nari_shakti": {
+"name": "Women's reservation law",
+"kind": "event",
+"article": "One Hundred and Sixth Amendment of the Constitution of India",
+"file": "img/nari_shakti.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Emblem_of_India.svg",
+"licence": "Public domain",
+"artist": "Government of India",
+"credit": "Extracted from PDF version of 'ACT NO. 50 OF 2005' (direct PDF URL THE STATE EMBLEM OF INDIA (PROHIBITION OF IMPROPER USE) ACT, 2005 ACT NO. 50 OF 2005 (2005-12"
+},
+"chandrayaan3": {
+"name": "Chandrayaan-3",
+"kind": "event",
+"article": "Chandrayaan-3",
+"file": "img/chandrayaan3.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Chandrayaan-3_%E2%80%93_Image_of_Vikram_lander_on_lunar_surface_taken_by_Pragyan_rover_navcam_at_1104_IST,_30_August_2023_from_15_meters_away_(with_text).webp",
+"licence": "GODL-India",
+"artist": "Indian Space Research Organisation",
+"credit": "https://www.isro.gov.in/chandrayaan3_gallery.html"
+},
+"aditya": {
+"name": "Aditya-L1",
+"kind": "event",
+"article": "Aditya-L1",
+"file": "img/aditya.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Aditya-L1_spacecraft.jpg",
+"licence": "GODL-India",
+"artist": "Indian Space Research Organisation",
+"credit": "https://twitter.com/isro/status/1696783155318108527?t=GHnC6KAsUE_-bpe1dvAeGw&s=19"
+},
+"g20": {
+"name": "G20 New Delhi summit",
+"kind": "event",
+"article": "2023 G20 New Delhi summit",
+"file": "img/g20.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Bharat_Mandapam_Morning_View.jpg",
+"licence": "GODL-India",
+"artist": "Ministry of Culture",
+"credit": "This file or its source was published by Press Information Bureau on behalf of Ministry of Culture, Government of India under the ID 138101. (direct link)\nThis "
+},
+"new_nalanda": {
+"name": "Nalanda University",
+"kind": "institution",
+"article": "Nalanda University",
+"file": "img/new_nalanda.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Nalanda_University_at_dusk.jpg",
+"licence": "CC0",
+"artist": "Nalanda University Publicity Committee",
+"credit": "It is in the public domain on many newspapers, social media handles, press publications and articles. It was distributed by the university for free public use d"
+},
+"delhi": {
+"name": "Delhi",
+"kind": "place",
+"article": "Delhi",
+"file": "img/delhi.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Jama_Masjid_2011.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Marcin Białek",
+"credit": "Own work"
+},
+"swaraj": {
+"name": "Swaraj",
+"kind": "idea",
+"article": "Sushma Swaraj",
+"file": "img/swaraj.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Secretary_Tillerson_is_Greeted_by_Indian_Minister_of_External_Affairs_Swaraj_(24074726498)_(cropped).jpg",
+"licence": "Public domain",
+"artist": "U.S. Department of State from United States",
+"credit": "Secretary Tillerson is Greeted by Indian Minister of External Affairs Swaraj"
+},
+"sinauli": {
+"name": "Sinauli burials",
+"kind": "place",
+"article": "Sinauli",
+"file": "img/sinauli.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Sinauli_chariot_ASI.jpg",
+"licence": "GODL-India",
+"artist": "Ministry of Culture",
+"credit": "A note on Chariot Burials found at Sinauli district Baghpat U.P."
+},
+"meluhha": {
+"name": "Meluhha: Harappan trade with Mesopotamia",
+"kind": "event",
+"article": "Harappan language",
+"file": "img/meluhha.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Akkadian_cylinder_seal_with_inscription_Shu-ilishu,_interpreter_of_the_Meluhhan_language,_Louvre_Museum_AO_22310.jpg",
+"licence": "Public domain",
+"artist": "Clercq, M. de (Louis), 1836-1901",
+"credit": "Collection de Clercq : catalogue méthodique et raisonné : antiquités assyriennes, cylindres orientaux, cachets, briques, bronzes, bas-reliefs, etc.\nPublished 18"
+},
+"chanhudaro": {
+"name": "Chanhudaro",
+"kind": "place",
+"article": "Chanhudaro",
+"skip": "no image"
+},
+"gargi": {
+"name": "Gargi Vacaknavi",
+"kind": "person",
+"article": "Gārgī Vāchaknavī",
+"file": "img/gargi.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Gargi_Vachaknavi.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Sntshkumar750",
+"credit": "Own work"
+},
+"sanghamitta": {
+"name": "Sanghamitta",
+"kind": "person",
+"article": "Sanghamitta",
+"file": "img/sanghamitta.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Arhat_Sangamitta_Theri.jpg",
+"licence": "CC BY-SA 3.0",
+"artist": "MediaJet",
+"credit": "Own work"
+},
+"prabhavati": {
+"name": "Prabhavatigupta",
+"kind": "ruler",
+"article": "Prabhavatigupta",
+"file": "img/prabhavati.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Ajanta_Padmapani.jpg",
+"licence": "Public domain",
+"artist": "Unknown authorUnknown author",
+"credit": "http://www.national-geographic.ru/ngm/200801/article_168/gallery_1394/"
+},
+"didda": {
+"name": "Queen Didda",
+"kind": "ruler",
+"article": "Didda",
+"file": "img/didda.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Queen_Didda_coin.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Old India Coins",
+"credit": "https://oldindiacoins.wordpress.com/2012/02/05/kashmir-coins-didda-rani-1000ad/amp/"
+},
+"andal": {
+"name": "Antal",
+"kind": "person",
+"article": "Antal",
+"skip": "no image"
+},
+"jagannath": {
+"name": "Jagannath Temple, Puri",
+"kind": "place",
+"article": "Jagannath Temple, Puri",
+"file": "img/jagannath.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Shri_Jagannath_temple.jpg",
+"licence": "CC BY-SA 3.0",
+"artist": "Prachites",
+"credit": "Own work"
+},
+"durgavati": {
+"name": "Rani Durgavati",
+"kind": "ruler",
+"article": "Rani Durgavati",
+"file": "img/durgavati.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Rani_Durgavati.jpg",
+"licence": "Public domain",
+"artist": "Unknown Mughal artist",
+"credit": "http://www.chennaimuseum.org/draft/gallery/03/01/011/minart3.htm"
+},
+"abbakka": {
+"name": "Rani Abbakka Chowta",
+"kind": "ruler",
+"article": "Abbakka Chowta",
+"file": "img/abbakka.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Abbakka_Chowta_2023_stamp_of_India.jpg",
+"licence": "GODL-India",
+"artist": "India Post, Government of India",
+"credit": "[1]"
+},
+"chand_bibi": {
+"name": "Chand Bibi",
+"kind": "ruler",
+"article": "Chand Bibi",
+"file": "img/chand_bibi.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Chandbibi1800.jpg",
+"licence": "Public domain",
+"artist": "Unknown authorUnknown author",
+"credit": "http://www.columbia.edu/itc/mealac/pritchett/00routesdata/1500_1599/akbar/ahmadnagar/ahmadnagar.html"
+},
+"marthanda": {
+"name": "Martanda Varma",
+"kind": "ruler",
+"article": "Marthanda Varma",
+"file": "img/marthanda.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Anizham_Thirunal_Marthanda_Varma.jpg",
+"licence": "Public domain",
+"artist": "Unknown authorUnknown author",
+"credit": "http://sutmc.com/dynasty-room"
+},
+"ahilyabai": {
+"name": "Ahilyabai Holkar",
+"kind": "ruler",
+"article": "Ahilyabai Holkar",
+"file": "img/ahilyabai.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Ahilya_Bai_Holkar_2025_stamp_of_India.jpg",
+"licence": "GODL-India",
+"artist": "India Post, Government of India",
+"credit": "[1]"
+},
+"fatima": {
+"name": "Fatima Sheikh",
+"kind": "person",
+"article": "Fatima Sheikh",
+"file": "img/fatima.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Savitribai_Phule_with_Fatima_Sheikh.jpg",
+"licence": "Public domain",
+"artist": "Unknown authorUnknown author",
+"credit": "Savitribai Phule : Her Life, Her Relationships, Her Legacy - Reeta Ramamurthy Gupta - HarperCollins - 2023"
+},
+"tirot": {
+"name": "U Tirot Singh",
+"kind": "ruler",
+"article": "Tirot Sing",
+"file": "img/tirot.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Stamp_of_India_-_1988_-_Colnect_165235_-_U_Tirot_Sing.jpeg",
+"licence": "GODL-India",
+"artist": "Post of India",
+"credit": "https://colnect.com/en/stamps/stamp/165235-U_Tirot_Sing-Commemorations_1988-India"
+},
+"ghalib": {
+"name": "Mirza Ghalib",
+"kind": "person",
+"article": "Ghalib",
+"file": "img/ghalib.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Mirza_Ghalib_photograph_3.jpg",
+"licence": "Public domain",
+"artist": "Unknown authorUnknown author",
+"credit": "File:Mirza l (circa 1860-1869).jpg"
+},
+"deindustrialisation": {
+"name": "Deindustrialisation",
+"kind": "event",
+"article": "Deindustrialization",
+"file": "img/deindustrialisation.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Bethlehem_Steel.jpg",
+"licence": "CC BY 2.5",
+"artist": "Jschnalzer at English Wikipedia",
+"credit": "Transferred from en.wikipedia to Commons."
+},
+"indigo_revolt": {
+"name": "Indigo revolt",
+"kind": "movement",
+"article": "Indigo revolt",
+"file": "img/indigo_revolt.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Indigo-factory_Bengal4.jpg",
+"licence": "Public domain",
+"artist": "William Simpson",
+"credit": "http://www.bl.uk/onlinegallery/onlineex/apac/other/largeimage66601.html"
+},
+"great_famine": {
+"name": "Great Famine of 1876-78",
+"kind": "event",
+"article": "Great Famine of 1876–1878",
+"file": "img/great_famine.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:FaminesMapOfIndia1800-1885.jpg",
+"licence": "Public domain",
+"artist": "Stanford's Geog. Etab. London",
+"credit": "India: Famines map 1800-1878. Scanned from personal copy by Fowler&fowler (talk) 19:45, 15 April 2017 (UTC)"
+},
+"ravi_varma": {
+"name": "Raja Ravi Varma",
+"kind": "person",
+"article": "Raja Ravi Varma",
+"file": "img/ravi_varma.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Ravivarma1b.jpg",
+"licence": "Public domain",
+"artist": "Bhawani Ram",
+"credit": "http://www.columbia.edu/itc/mealac/pritchett/00routesdata/bce_299_200/mahabharata/ravivarma/ravivarma.html"
+},
+"phalke": {
+"name": "Dadasaheb Phalke",
+"kind": "person",
+"article": "Dadasaheb Phalke",
+"file": "img/phalke.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Phalke.jpg",
+"licence": "Public domain",
+"artist": "Palaviprabhu at English Wikipedia",
+"credit": "scanned from personal collection"
+},
+"premchand": {
+"name": "Premchand",
+"kind": "person",
+"article": "Premchand",
+"file": "img/premchand.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Premchand_in_1930s.jpg",
+"licence": "CC0",
+"artist": "KumarWPE",
+"credit": "Own work"
+},
+"amrita": {
+"name": "Amrita Sher-Gil",
+"kind": "person",
+"article": "Amrita Sher-Gil",
+"file": "img/amrita.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Amrita_Sher-Gil_2.jpg",
+"licence": "Public domain",
+"artist": "Unknown authorUnknown author  probably Umrao Singh Sher-Gil  (1870–1954)",
+"credit": "http://www.kieselbach.hu/muvesz/sher-gil_-amrita_1943"
+},
+"manipur1891": {
+"name": "Anglo-Manipur War",
+"kind": "battle",
+"article": "Anglo-Manipur War",
+"file": "img/manipur1891.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Kangla3.jpg",
+"licence": "Public domain",
+"artist": "Gazetteer of Manipur",
+"credit": "Frontline Magazine"
+},
+"gaidinliu": {
+"name": "Rani Gaidinliu",
+"kind": "person",
+"article": "Rani Gaidinliu",
+"file": "img/gaidinliu.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Rani_Gaidinliu_1996_stamp_of_India.jpg",
+"licence": "GODL-India",
+"artist": "India Post, Government of India",
+"credit": "[1]"
+},
+"aruna": {
+"name": "Aruna Asaf Ali",
+"kind": "person",
+"article": "Aruna Asaf Ali",
+"file": "img/aruna.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Aruna_Asaf_Ali_in_the_1940s.png",
+"licence": "Public domain",
+"artist": "Unknown authorUnknown author",
+"credit": "https://www.educationtimes.com/webstories/10-hidden-legends-of-the-indian-independence-movement"
+},
+"kasturba": {
+"name": "Kasturba Gandhi",
+"kind": "person",
+"article": "Kasturba Gandhi",
+"file": "img/kasturba.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Kasturba_Gandhi_1940.jpg",
+"licence": "Public domain",
+"artist": "Unknown authorUnknown author",
+"credit": "http://www.dinodia.com/photos/MKG-28040.jpg"
+},
+"bombay_plan": {
+"name": "Bombay Plan",
+"kind": "event",
+"article": "Bombay Plan",
+"skip": "no image"
+},
+"vp_singh": {
+"name": "V. P. Singh",
+"kind": "person",
+"article": "V. P. Singh",
+"file": "img/vp_singh.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Visit_of_Vishwanath_Pratap_Singh,_Indian_Minister_for_Trade,_to_the_CEC_(cropped).jpg",
+"licence": "CC BY 4.0",
+"artist": "Christian Lambiotte - European Commission",
+"credit": "https://audiovisual.ec.europa.eu/en/photo-details/P-001604~2F01-21"
+},
+"demonetisation": {
+"name": "Demonetisation",
+"kind": "event",
+"article": "2016 Indian banknote demonetisation",
+"file": "img/demonetisation.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Queue_at_Bank_to_Exchange_INR_500_and_1000_Notes_-_Salt_Lake_City_-_Kolkata_2016-11-10_02103.jpg",
+"licence": "CC BY 3.0",
+"artist": "Biswarup Ganguly",
+"credit": "Own work"
+},
+"election2024": {
+"name": "General election 2024",
+"kind": "event",
+"article": "2024 United Kingdom general election",
+"file": "img/election2024.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Sir_Keir_Starmer_Official_Portrait_(cropped).jpg",
+"licence": "OGL 3",
+"artist": "Simon Dawson / No10 Downing Street",
+"credit": "Number 10 Flickr page"
+},
+"sindoor": {
+"name": "Operation Sindoor",
+"kind": "event",
+"article": "2025 India–Pakistan conflict",
+"file": "img/sindoor.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Pakistan_India_Locator_2.png",
+"licence": "CC BY-SA 3.0",
+"artist": "Grubb at English Wikipedia",
+"credit": "Transferred from en.wikipedia to Commons."
+},
+"worldcup1983": {
+"name": "1983 Cricket World Cup",
+"kind": "match",
+"article": "1983 Cricket World Cup",
+"skip": "no image"
+},
+"kalpana": {
+"name": "Kalpana Chawla",
+"kind": "person",
+"article": "Kalpana Chawla",
+"file": "img/kalpana.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Kalpana_Chawla,_NASA_photo_portrait_in_orange_suit.jpg",
+"licence": "Public domain",
+"artist": "NASA",
+"credit": "http://science.ksc.nasa.gov/shuttle/missions/sts-107/images/high/KSC-02PD-1127.jpg\n\nhttp://spaceflight.nasa.gov/gallery/images/shuttle/sts-107/html/jsc2002e2532"
+},
+"lata": {
+"name": "Lata Mangeshkar",
+"kind": "person",
+"article": "Lata Mangeshkar",
+"file": "img/lata.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Lata_Mangeshkar_-_still_29065_crop.jpg",
+"licence": "CC BY 3.0",
+"artist": "Bollywood Hungama",
+"credit": "Launch of Lord Krishna's painting collection - Still 29065"
+},
+"it_industry": {
+"name": "India's IT industry",
+"kind": "movement",
+"article": "Information technology in India",
+"skip": "no image"
+},
+"nagaland": {
+"name": "Nagaland statehood",
+"kind": "event",
+"article": "Nagaland",
+"file": "img/nagaland.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Kapamodzu.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Suduvelu Rhakho",
+"credit": "Own work"
+},
+"assam_accord": {
+"name": "Assam Accord",
+"kind": "event",
+"article": "Assam Accord",
+"file": "img/assam_accord.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Assam_movement_symbol.svg",
+"licence": "CC BY-SA 4.0",
+"artist": "Own work",
+"credit": "various sources from the web"
+},
+"mizoram_accord": {
+"name": "Mizoram Peace Accord",
+"kind": "event",
+"article": "Mizoram Peace Accord",
+"skip": "no image"
+},
+"sucheta": {
+"name": "Sucheta Kripalani",
+"kind": "person",
+"article": "Sucheta Kripalani",
+"file": "img/sucheta.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Sucheta_Kriplani_official_portrait.gif",
+"licence": "Public domain",
+"artist": "Government of India",
+"credit": "https://lssapi.nic.in/MemberProfile/biodata_1_12/804.gif"
+},
+"attirampakkam": {
+"name": "Attirampakkam",
+"kind": "place",
+"article": "Attirampakkam",
+"skip": "no image"
+},
+"burzahom": {
+"name": "Burzahom",
+"kind": "place",
+"article": "Burzahom archaeological site",
+"file": "img/burzahom.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Black_earthenware._Pr%C3%A9-Indus_civilization._Kashmir.JPG",
+"licence": "CC0",
+"artist": "Ismoon (talk) 22:04, 21 February 2012 (UTC)",
+"credit": "Own work"
+},
+"inamgaon": {
+"name": "Inamgaon",
+"kind": "place",
+"article": "Inamgaon",
+"skip": "no image"
+},
+"banawali": {
+"name": "Banawali",
+"kind": "place",
+"article": "Banawali",
+"skip": "no image"
+},
+"daimabad": {
+"name": "Daimabad bronzes",
+"kind": "place",
+"article": "Daimabad",
+"skip": "no image"
+},
+"kosala": {
+"name": "Kosala",
+"kind": "dynasty",
+"article": "Kosala",
+"file": "img/kosala.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:The_eastern_Gangetic_plain_after_Ajatasattu%27s,_Vidudabha%27s_and_Udayana%27s_conquests.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Antiquistik",
+"credit": "Own work based on:\n\nSharma, J. P. (1968)       Republics in Ancient India, C. 1500 B.C.-500 B.C., Leiden, Netherlands:  E. J. Brill  ISBN:  978-9-004-02015-3. \n"
+},
+"avanti": {
+"name": "Avanti",
+"kind": "dynasty",
+"article": "Avanti",
+"skip": "no image"
+},
+"ujjain": {
+"name": "Ujjain",
+"kind": "place",
+"article": "Ujjain",
+"file": "img/ujjain.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Mahakaleshwar_Temple,_Ujjain.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Ashverse",
+"credit": "Own work"
+},
+"shravasti": {
+"name": "Sravasti",
+"kind": "place",
+"article": "Shravasti",
+"file": "img/shravasti.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Shobhnath_temple_(5703067291)_(cropped).jpg",
+"licence": "CC BY 2.0",
+"artist": "Varun Shiv Kapur from New Delhi, India",
+"credit": "Shobhnath temple"
+},
+"ajivikas": {
+"name": "Ajivikas",
+"kind": "movement",
+"article": "Ājīvika",
+"file": "img/ajivikas.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Four_Scenes_from_the_Life_of_the_Buddha_-_Parinirvana_-_Kushan_dynasty,_late_2nd_to_early_3rd_century_AD,_Gandhara,_schist_-_Freer_Gallery_of_Art_-_DSC05119.JPG",
+"licence": "CC0",
+"artist": "Daderot",
+"credit": "Own work"
+},
+"charvaka": {
+"name": "Carvaka",
+"kind": "idea",
+"article": "Charvaka",
+"skip": "no image"
+},
+"achaemenid": {
+"name": "Persian rule in the north-west",
+"kind": "event",
+"article": "Umayyad rule in North Africa",
+"skip": "no image"
+},
+"sulba_sutras": {
+"name": "Sulba Sutras",
+"kind": "text",
+"article": "Shulba Sutras",
+"skip": "no image"
+},
+"jatakas": {
+"name": "Jataka tales",
+"kind": "text",
+"article": "Jataka tales",
+"file": "img/jatakas.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Southern_India,_Andhra_Pradesh,_possibly_Amaravati,_Satavahana_period_-_Buddha%27s_Previous_Life_as_a_Woodpecker-_Javasakunda_Jataka_-_1970.350_-_Cleveland_Museum_of_Art_(cropped).tif",
+"licence": "CC0",
+"artist": "",
+"credit": "https://clevelandart.org/art/1970.350"
+},
+"varna": {
+"name": "Varna and jati",
+"kind": "idea",
+"article": "Varna (Hinduism)",
+"skip": "no image"
+},
+"darshanas": {
+"name": "Six schools of philosophy",
+"kind": "idea",
+"article": "Hindu philosophy",
+"skip": "no image"
+},
+"barabar": {
+"name": "Barabar caves",
+"kind": "place",
+"article": "Barabar Caves",
+"file": "img/barabar.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Lomas_Rishi_entrance.jpg",
+"licence": "CC BY 2.0",
+"artist": "Photo Dharma from Penang, Malaysia",
+"credit": "Clean up of this file:"
+},
+"didarganj": {
+"name": "Didarganj Yaksi",
+"kind": "symbol",
+"article": "Yakshini",
+"file": "img/didarganj.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Bhutesvara_Yakshis_Mathura_reliefs_2nd_century_CE_front.jpg",
+"licence": "CC BY 3.0",
+"artist": "Biswarup Ganguly",
+"credit": "Detail of"
+},
+"bharhut": {
+"name": "Bharhut stupa",
+"kind": "place",
+"article": "Bharhut",
+"file": "img/bharhut.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Bharhut_stupa_original_layout.jpg",
+"licence": "Public domain",
+"artist": "Cunningham, Alexander, Sir, 1814-1893",
+"credit": "The stūpa of Bharhut: a Buddhist monument ornamented with numerous sculptures illustrative of Buddhist legend and history in the third century B. C\n\nby Cunningh"
+},
+"amaravati": {
+"name": "Amaravati stupa",
+"kind": "place",
+"article": "Amaravati Stupa",
+"file": "img/amaravati.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:British_Museum_Asia_14.jpg",
+"licence": "CC BY-SA 3.0",
+"artist": "Gryffindor",
+"credit": "Own work"
+},
+"karle": {
+"name": "Karla caves",
+"kind": "place",
+"article": "Karla Caves",
+"file": "img/karle.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Karla_caves_Chaitya.jpg",
+"licence": "CC BY-SA 2.0",
+"artist": "Kevin Standage (kevinstandage1@googlemail.com) INDIAN TRAVEL PHOTOGRAPHY",
+"credit": "Licensed through agreement by e-mail on 5 October 2017: Kevin Standage AN INDIAN TRAVEL PHOTOGRAPHY BLOG"
+},
+"gautamiputra": {
+"name": "Gautamiputra Satakarni",
+"kind": "ruler",
+"article": "Gautamiputra Satakarni",
+"file": "img/gautamiputra.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Coinage_of_Gautamiputra_Satakarni_with_Brahmi_legend.jpg",
+"licence": "Public domain",
+"artist": "Rapson, E. J. (Edward James), 1861-1937",
+"credit": "Plate IX, reconstructed from coins 253-258\n\nPublished in 1908"
+},
+"rudradaman": {
+"name": "Rudradaman I",
+"kind": "ruler",
+"article": "Rudradaman I",
+"file": "img/rudradaman.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Rudradaman_coin.jpg",
+"licence": "CC BY-SA 3.0",
+"artist": "Uploadalt",
+"credit": "Own work, photographed at British Museum"
+},
+"menander": {
+"name": "Menander",
+"kind": "ruler",
+"article": "Menander",
+"file": "img/menander.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Menander_Chiaramonti_Inv1453.jpg",
+"licence": "Public domain",
+"artist": "",
+"credit": "Jastrow (2006)"
+},
+"ashvaghosha": {
+"name": "Asvaghosa",
+"kind": "person",
+"article": "Aśvaghoṣa",
+"file": "img/ashvaghosha.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Ashvaghosha.jpg",
+"licence": "Public domain",
+"artist": "Unknown authorUnknown author",
+"credit": "www.drbachinese.org"
+},
+"mahayana": {
+"name": "Mahayana Buddhism",
+"kind": "movement",
+"article": "Mahayana",
+"file": "img/mahayana.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Shishoin_temple_shibamata_Five_Tathagatas_2020.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Homare21",
+"credit": "Own work"
+},
+"silappatikaram": {
+"name": "Silappatikaram",
+"kind": "text",
+"article": "Cilappatikaram",
+"skip": "no image"
+},
+"tolkappiyam": {
+"name": "Tolkappiyam",
+"kind": "text",
+"article": "Tolkāppiyam",
+"skip": "no image"
+},
+"cheras": {
+"name": "Cheras",
+"kind": "dynasty",
+"article": "Chera dynasty",
+"file": "img/cheras.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Chera_country_(early_historic_south_India).jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Adapted from the maps by Y. Subbarayalu for Rajan Gurukkal",
+"credit": "Own work"
+},
+"pandyas": {
+"name": "Pandyas",
+"kind": "dynasty",
+"article": "Pandya dynasty",
+"file": "img/pandyas.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Map_of_Pandya_dynasty_at_its_apex.png",
+"licence": "CC BY 4.0",
+"artist": "Borders by Rawn3012 using GIMP",
+"credit": "This image has been extracted from another file"
+},
+"arikamedu": {
+"name": "Arikamedu",
+"kind": "place",
+"article": "Arikamedu",
+"file": "img/arikamedu.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:ChildWithBirdVirampatnamArikamedu1-2Century.jpg",
+"licence": "CC BY-SA 3.0",
+"artist": "PHGCOM",
+"credit": "self-made, photographed at the Musée Guimet"
+},
+"udayagiri": {
+"name": "Udayagiri caves",
+"kind": "place",
+"article": "Udayagiri Caves",
+"file": "img/udayagiri.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Varahavtar_Panel.jpg",
+"licence": "CC BY-SA 3.0",
+"artist": "Asitjain",
+"credit": "Own work"
+},
+"deogarh": {
+"name": "Dashavatara temple, Deogarh",
+"kind": "place",
+"article": "Dashavatara Temple, Deogarh",
+"file": "img/deogarh.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Deogarh01.jpg",
+"licence": "CC BY-SA 2.0",
+"artist": "byron aihara",
+"credit": "originally posted to Flickr as deogarh01"
+},
+"panchatantra": {
+"name": "Pancatantra",
+"kind": "text",
+"article": "Panchatantra",
+"file": "img/panchatantra.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Panchatantra_page.jpg",
+"licence": "Public domain",
+"artist": "Johannes Hertel (1915)",
+"credit": "Hathi Trust: https://hdl.handle.net/2027/pst.000002343747"
+},
+"yoga_sutras": {
+"name": "Yoga Sutras of Patanjali",
+"kind": "text",
+"article": "Yoga Sutras of Patanjali",
+"file": "img/yoga_sutras.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Yogasutra_with_Patanjali%27s_bhasya,_Sanskrit,_Devanagari_script,_random_sample_pages_f1v_f2r_f3v.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Ms Sarah Welch",
+"credit": "Own work"
+},
+"manusmriti": {
+"name": "Manusmrti",
+"kind": "text",
+"article": "Manusmriti",
+"skip": "no image"
+},
+"mahendravarman": {
+"name": "Mahendravarman I",
+"kind": "ruler",
+"article": "Mahendravarman I",
+"file": "img/mahendravarman.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Mahendravarman_I.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Chakravarthi.bharati",
+"credit": "Own work"
+},
+"aihole": {
+"name": "Aihole",
+"kind": "place",
+"article": "Aihole",
+"file": "img/aihole.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:8th_century_Durga_temple_exterior_view,_Aihole_Hindu_temples_and_monuments_3.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Ms Sarah Welch",
+"credit": "Own work"
+},
+"pattadakal": {
+"name": "Pattadakal",
+"kind": "place",
+"article": "Pattadakal",
+"file": "img/pattadakal.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Pattadakal_000.JPG",
+"licence": "CC BY-SA 3.0",
+"artist": "Nithin bolar k",
+"credit": "Own work"
+},
+"kamarupa": {
+"name": "Kamarupa",
+"kind": "dynasty",
+"article": "Kamarupa",
+"file": "img/kamarupa.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Kamarupa_map.png",
+"licence": "CC BY-SA 4.0",
+"artist": "Chaipau",
+"credit": "Own work"
+},
+"lalitaditya": {
+"name": "Lalitaditya Muktapida",
+"kind": "ruler",
+"article": "Lalitaditya Muktapida",
+"file": "img/lalitaditya.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Martanda_sun_temple.jpg",
+"licence": "CC BY-SA 3.0",
+"artist": "Shaurya",
+"credit": "Own work"
+},
+"martand": {
+"name": "Martanda Sun Temple",
+"kind": "place",
+"article": "Martand Sun Temple",
+"file": "img/martand.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Martand_Sun_Temple_Central_shrine_(6133772365).jpg",
+"licence": "CC BY 2.0",
+"artist": "Varun Shiv Kapur from New Delhi, India",
+"credit": "Central shrine"
+},
+"dharmapala": {
+"name": "Dharmapala",
+"kind": "ruler",
+"article": "Dharmapala",
+"file": "img/dharmapala.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Ho-phap_Kuyen-thien.JPG",
+"licence": "CC BY-SA 3.0",
+"artist": "Codobai",
+"credit": "Own work"
+},
+"mihira_bhoja": {
+"name": "Mihira Bhoja",
+"kind": "ruler",
+"article": "Mihira Bhoja",
+"file": "img/mihira_bhoja.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Pratihara_bhoja.JPG",
+"licence": "CC BY 2.5",
+"artist": "User:Ancientcoinsofindia1, English Wikipedia",
+"credit": "Coins of India website\n\n( Uploaded By owner Amol N. Bankar , ancientcoinsofindia@yahoo.co.in )"
+},
+"amoghavarsha": {
+"name": "Amoghavarsa I",
+"kind": "ruler",
+"article": "Kannada",
+"file": "img/amoghavarsha.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Shukla_Kannada.svg",
+"licence": "Public domain",
+"artist": "Rishu Shukla",
+"credit": "Own work"
+},
+"pampa": {
+"name": "Pampa",
+"kind": "person",
+"article": "Pampas",
+"file": "img/pampa.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:SerraGeralI.jpg",
+"licence": "Public domain",
+"artist": "Alex Pereira",
+"credit": "Own work"
+},
+"gommateshwara": {
+"name": "Gommatesvara",
+"kind": "place",
+"article": "Gommateshwara statue",
+"file": "img/gommateshwara.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Gommateshwara,_Shravanabelagola.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Kuldeep S",
+"credit": "Own work"
+},
+"nayanars": {
+"name": "Nayanars",
+"kind": "movement",
+"article": "Nayanars",
+"file": "img/nayanars.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Nalvar.JPG",
+"licence": "CC BY-SA 3.0",
+"artist": "https://www.google.com/profiles/trshash84",
+"credit": "https://picasaweb.google.com/trshash84/Thirukkarugavur#5334400551337076962"
+},
+"lingaraj": {
+"name": "Lingaraj Temple",
+"kind": "place",
+"article": "Lingaraja Temple",
+"file": "img/lingaraj.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Lingaraj_Temple_,_Bhubaneswar.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Satyakam Parthasarathy",
+"credit": "Own work"
+},
+"raja_bhoja": {
+"name": "Raja Bhoja",
+"kind": "ruler",
+"article": "Bhoja",
+"skip": "no image"
+},
+"modhera": {
+"name": "Modhera Sun Temple",
+"kind": "place",
+"article": "Sun Temple, Modhera",
+"file": "img/modhera.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Surya_mandhir.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Musafir kanya",
+"credit": "Own work"
+},
+"dilwara": {
+"name": "Dilwara temples",
+"kind": "place",
+"article": "Dilwara Temples",
+"file": "img/dilwara.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Delwada.jpg",
+"licence": "GFDL",
+"artist": "Malaiya at en.wikipedia",
+"credit": "http://www.jaina.org/calendar"
+},
+"rani_ki_vav": {
+"name": "Rani ki Vav",
+"kind": "place",
+"article": "Rani ki Vav",
+"file": "img/rani_ki_vav.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Rani_ki_vav_02.jpg",
+"licence": "CC BY-SA 3.0",
+"artist": "Bernard Gagnon",
+"credit": "Own work"
+},
+"senas": {
+"name": "Sena dynasty",
+"kind": "dynasty",
+"article": "Sena dynasty",
+"file": "img/senas.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Map_of_the_Senas.png",
+"licence": "CC BY-SA 3.0",
+"artist": "Map created from DEMIS Mapserver, which are public domain. Koba-chan",
+"credit": "This image has been extracted from another file"
+},
+"gahadavalas": {
+"name": "Gahadavalas",
+"kind": "dynasty",
+"article": "Gahadavala dynasty",
+"file": "img/gahadavalas.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Govindchandra.jpg",
+"licence": "CC BY 2.5",
+"artist": "User:Ancientcoinsofindia1, English Wikipedia",
+"credit": "Coins of India website"
+},
+"jayadeva": {
+"name": "Jayadeva",
+"kind": "person",
+"article": "Jayadeva",
+"file": "img/jayadeva.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Ancient_stone_idol_of_poet_Jayadeba_at_Akhandaleswara_Temple,_Prataparudrapura,_Odisha.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Prateek Pattanaik",
+"credit": "Own work"
+},
+"kambar": {
+"name": "Kambar",
+"kind": "person",
+"article": "Kambar",
+"skip": "no image"
+},
+"madhva": {
+"name": "Madhvacarya",
+"kind": "person",
+"article": "Madhvacharya",
+"file": "img/madhva.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Shri_Madhvacharya_Vigraha,_Pajaka,_Udupi.jpg",
+"licence": "CC0",
+"artist": "AR767",
+"credit": "Own work"
+},
+"mongols": {
+"name": "Mongol invasions",
+"kind": "event",
+"article": "Mongol conquests",
+"file": "img/mongols.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Mongol_Empire_map.gif",
+"licence": "CC BY-SA 3.0",
+"artist": "User:Astrokey44",
+"credit": "Based on the freely licenced Image:Genghis khan empire at his death.png using information from maps of the Mongol Empire in atlases and on the web such as [1], "
+},
+"rudramadevi": {
+"name": "Rudramadevi",
+"kind": "ruler",
+"article": "Rudrama Devi",
+"file": "img/rudramadevi.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Rani_Rudrama_Devi,_Warangal_Fort_Telangana,_India_-_1.jpg",
+"licence": "CC0",
+"artist": "Ms Sarah Welch",
+"credit": "Own work"
+},
+"marco_polo": {
+"name": "Marco Polo in India",
+"kind": "person",
+"article": "Marco Polo",
+"file": "img/marco_polo.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Frontispice_%C3%A9dition_de_Nuremberg_1477_(cropped).png",
+"licence": "Public domain",
+"artist": "Unknown authorUnknown author",
+"credit": "The Description of the World, Moule & Pelliot, 1938, dont la source est le frontispice en noir et blanc de la 1e édition allemande du Livre de Marco Polo (Nurem"
+},
+"alai_darwaza": {
+"name": "Alai Darwaza",
+"kind": "place",
+"article": "Alai Darwaza",
+"file": "img/alai_darwaza.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Alai_Darwaza.JPG",
+"licence": "CC BY-SA 3.0",
+"artist": "Alimallick",
+"credit": "Own work"
+},
+"hammir": {
+"name": "Hammiradeva",
+"kind": "ruler",
+"article": "Hammiradeva",
+"file": "img/hammir.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Hammir_palace,ranthambor_fort.jpg",
+"licence": "CC BY-SA 3.0",
+"artist": "Amitjls",
+"credit": "Own work"
+},
+"jnaneshwar": {
+"name": "Sant Jnanesvar",
+"kind": "person",
+"article": "Dnyaneshwar",
+"file": "img/jnaneshwar.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Dnyaneshwar2.jpg",
+"licence": "CC BY-SA 4.0",
+"artist": "Swapniladitya",
+"credit": "Own work"
+},
+"namdev": {
+"name": "Sant Namdev",
+"kind": "person",
+"article": "Namdev",
+"file": "img/namdev.jpg",
+"commons": "https://commons.wikimedia.org/wiki/File:Oleograph_of_Namdev,_ca.1920.jpg",
+"licence": "Public domain",
+"artist": "Laxman Pralhad Mule, Picture Merchant, Pandharpur",
+"credit": "[1]"
+},
+"lal_ded": {
+"name": "Lal Ded",
+"kind": "person",
+"article": "Lalleshwari",
+"skip": "no image"
 }
 }
