@@ -52,38 +52,48 @@ def commons_info(fname, width):
     return p["imageinfo"][0]
 
 
+import concurrent.futures as cf
+BUDGET = time.time() + 50 * 60
+
 lines = [l.rstrip("\n").split("\t") for l in open("list.tsv", encoding="utf8") if l.strip()]
-done = 0
-for n, (id_, kind, name) in enumerate(lines, 1):
-    if id_ in man:
-        continue
-    try:
-        title, img = lead_image(name)
-        rec = {"name": name, "kind": kind, "article": title}
-        info = commons_info(img, 500 if kind in PEOPLE else 1280) if img else None
-        if not info:
-            rec["skip"] = "no free lead image" if img else "no image"
-        else:
-            md = info.get("extmetadata", {})
-            lic = clean(md.get("LicenseShortName", {}).get("value"))
-            if re.search(r"fair use|non-free", lic, re.I):
-                rec["skip"] = "non-free: " + lic
-            else:
-                thumb = info.get("thumburl") or info["url"]
-                ext = ".png" if thumb.lower().endswith((".png", ".svg.png")) else ".jpg"
-                path = f"img/{id_}{ext}"
-                open(path, "wb").write(get(thumb))
-                rec.update(file=path, commons=info.get("descriptionurl"), licence=lic,
-                           artist=clean(md.get("Artist", {}).get("value"))[:160],
-                           credit=clean(md.get("Credit", {}).get("value"))[:160])
-                done += 1
-        man[id_] = rec
-    except Exception as e:
-        print("error", id_, name, e, file=sys.stderr)
-    if n % 50 == 0:
-        json.dump(man, open("manifest.json", "w"), ensure_ascii=False, indent=0)
-        print(n, "checked,", done, "new pictures", flush=True)
-    time.sleep(0.3)
+def one(row):
+    id_, kind, name = row
+    title, img = lead_image(name)
+    rec = {"name": name, "kind": kind, "article": title}
+    info = commons_info(img, 500 if kind in PEOPLE else 1280) if img else None
+    if not info:
+        rec["skip"] = "no free lead image" if img else "no image"
+        return id_, rec
+    md = info.get("extmetadata", {})
+    lic = clean(md.get("LicenseShortName", {}).get("value"))
+    if re.search(r"fair use|non-free", lic, re.I):
+        rec["skip"] = "non-free: " + lic
+        return id_, rec
+    thumb = info.get("thumburl") or info["url"]
+    ext = ".png" if thumb.lower().endswith((".png", ".svg.png")) else ".jpg"
+    path = f"img/{id_}{ext}"
+    open(path, "wb").write(get(thumb))
+    rec.update(file=path, commons=info.get("descriptionurl"), licence=lic,
+               artist=clean(md.get("Artist", {}).get("value"))[:160],
+               credit=clean(md.get("Credit", {}).get("value"))[:160])
+    return id_, rec
+
+
+todo = [r for r in lines if r[0] not in man]
+with cf.ThreadPoolExecutor(4) as ex:
+    for n, fut in enumerate(cf.as_completed([ex.submit(one, r) for r in todo]), 1):
+        try:
+            id_, rec = fut.result()
+            man[id_] = rec
+        except Exception as e:
+            print("error", e, file=sys.stderr)
+        if n % 25 == 0:
+            json.dump(man, open("manifest.json", "w"), ensure_ascii=False, indent=0)
+            print(len(man), "of", len(lines), "checked", flush=True)
+        if time.time() > BUDGET:
+            ex.shutdown(cancel_futures=True)
+            break
 
 json.dump(man, open("manifest.json", "w"), ensure_ascii=False, indent=0)
+open("remaining", "w").write(str(len(lines) - len(man)))
 print("finished:", sum(1 for r in man.values() if "file" in r), "pictures of", len(lines))
